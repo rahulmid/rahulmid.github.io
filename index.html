@@ -189,6 +189,34 @@ tr:last-child td{border:0}
 .q label{display:flex;gap:8px;align-items:center;font-size:.86rem;color:#c7d1e5;margin:4px 0;cursor:pointer}
 .q input{width:auto}
 
+
+/* process, DISC and PM programme */
+.dw{display:grid;grid-template-columns:1fr 70px 70px;gap:8px;align-items:center;padding:7px 10px;border-radius:10px;font-size:.88rem}
+.dw:nth-child(odd){background:rgba(255,255,255,.03)}
+.dw.hd{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:none}
+.dw label{display:flex;gap:5px;align-items:center;margin:0;font-size:.8rem;color:var(--muted);cursor:pointer}
+.dw input{width:auto;accent-color:#43e0cb}
+.dset{border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px;background:rgba(255,255,255,.025)}
+.dset h5{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);margin-bottom:6px}
+.dset.ok{border-color:rgba(67,224,203,.5)}
+.rep{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.rep .rb b{font-size:1.05rem}
+.rep ul{margin:6px 0 0 16px;font-size:.88rem;color:#c7d1e5}
+.big{font-family:Sora,Inter,sans-serif;font-size:1.5rem;font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0}
+.crs{display:flex;gap:10px;align-items:center;padding:9px 12px;margin-bottom:6px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.035);font-size:.9rem;cursor:pointer}
+.crs input{width:auto;accent-color:#43e0cb}
+.crs.done span{color:var(--muted);text-decoration:line-through}
+.qz{margin:12px 0}.qz .q{margin-bottom:12px}
+.cert{margin-top:16px;border:1px solid rgba(67,224,203,.5);border-radius:18px;padding:22px;text-align:center;background:linear-gradient(145deg,rgba(67,224,203,.12),rgba(183,140,255,.1))}
+.cert h4{font-family:Sora,Inter,sans-serif;font-size:1.25rem;margin:4px 0}
+.pstep{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.pstep{grid-template-columns:1fr}}
+.pstep ul{margin:6px 0 0 16px;font-size:.92rem;color:#c7d1e5}
+.pstep li{margin-bottom:5px}
+.tl2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0 4px}
+.tl2 div{border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:.82rem;background:rgba(255,255,255,.04)}
+.tl2 b{display:block;color:var(--accent);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .js .rv.in{opacity:1;transform:none}
@@ -385,9 +413,10 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
   <div class="wrap">
     <a class="logo" href="#top">Rahul<span>.</span>Mishra</a>
     <ul>
-      <li><a href="#value">How I add value</a></li>
+      <li><a href="#value">Value</a></li>
+      <li><a href="#process">Process</a></li>
       <li><a href="#proof">Proof</a></li>
-      <li><a href="#demos">Try the demos</a></li>
+      <li><a href="#demos">Demos</a></li>
       <li><a href="#impact">Impact</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -457,6 +486,128 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
       </ul>
     </div>
 
+  </div>
+</section>
+
+<section id="value">
+  <div class="wrap">
+    <h2 class="rv">How I add value: six actions I take</h2>
+    <p class="sub rv">Every engagement I run follows the same loop. Each step lists what I do, what you get, and where I've already done it.</p>
+    <div class="acts">
+      <div class="act rv"><div class="n">1</div><h3>Diagnose before I build</h3><p>I map your learners, courses, platforms, vendors and spend, then rank what to fix first by business impact. You get a short, prioritised action list, not a long report.</p><div class="pf"><b>Done:</b> found that engineering attrition tracked back to interviews with no behavioural assessment, and fixed that.</div></div>
+      <div class="act rv"><div class="n">2</div><h3>Build the platform and the content</h3><p>I set up the LMS, design the catalogue and write the courses myself, with SCORM, interactive video and assessments. You get a working learning environment, not a plan for one.</p><div class="pf"><b>Done:</b> built the Moodle platform iThrive for ~3,500 employees, 60+ courses at launch and 85–90% completion.</div></div>
+      <div class="act rv"><div class="n">3</div><h3>Migrate and integrate cleanly</h3><p>I own the learning-side workstream: data mapping and cleanup, SSO, test migrations, UAT, go-live and post-launch support. You get a switch-over without lost learner records.</p><div class="pf"><b>Done:</b> Cornerstone migration, ~3,500 users in 50+ countries, live ahead of schedule.</div></div>
+      <div class="act rv"><div class="n">4</div><h3>Automate the manual work</h3><p>I replace spreadsheets and chasing with workflows and reports that run themselves. You get hours back and numbers you can trust.</p><div class="pf"><b>Done:</b> a SQL-based report builder for completion, marks and time spent; an in-house HRMS (2 weeks) and a contract platform (3 weeks).</div></div>
+      <div class="act rv"><div class="n">5</div><h3>Enable people at scale</h3><p>I build trainer networks, Train-the-Trainer programmes and first-time manager pathways so capability spreads beyond me. You get a team that keeps delivering.</p><div class="pf"><b>Done:</b> 264 partner trainers governed at Xiaomi, supporting ~8,000 promoters, with ~98% pre-launch certification.</div></div>
+      <div class="act rv"><div class="n">6</div><h3>Measure and cut cost</h3><p>I track completion, scores and cost per learner, then move high-volume training from classroom or vendors to digital and in-house builds. You get savings with the evidence behind them.</p><div class="pf"><b>Done:</b> about 30% (~USD 100K a year) saved at LG by moving 700+ managers and ~12,500 promoters to digital.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2 class="rv">How I create a learning solution</h2>
+    <p class="sub rv">The seven steps I follow every time, what you get at each one, and the value it adds. Click a step, then try the planner to see it applied to your situation.</p>
+
+    <div class="demo rv" id="d-proc">
+      <div class="jr" id="pr-tabs"></div>
+      <div class="bar"><i id="pr-bar" style="width:14%"></i></div>
+      <div id="pr-out"></div>
+    </div>
+
+    <div class="demo rv" id="d-planner">
+      <h3>Learning solution planner <span class="badge">Live</span></h3>
+      <p class="why">Pick your situation and get a first-draft plan: the goal, the solution mix, a week-by-week timeline, how success is measured, and where I've done something similar.</p>
+      <div class="frm">
+        <div><label for="pl-s">Your situation</label><select id="pl-s"></select></div>
+        <div><label for="pl-n">People to reach</label><input id="pl-n" type="number" min="1" value="500"></div>
+        <div><label for="pl-w">Time available</label><select id="pl-w"><option value="8">8 weeks</option><option value="12" selected>12 weeks</option><option value="16">16 weeks</option><option value="24">24 weeks</option></select></div>
+      </div>
+      <div id="pl-out"></div>
+      <p class="note">A starting point for a conversation, not a quote. A real plan starts with step 1: talking to the people who own the business problem.</p>
+    </div>
+  </div>
+</section>
+
+<section id="proof">
+  <div class="wrap">
+    <h2 class="rv">Proof: problem, action, result</h2>
+    <p class="sub rv">Work I have already completed. Where I don't have a figure, I say so instead of inventing one.</p>
+
+    <div class="case rv"><h3>Onboarding took days of classroom time</h3>
+      <div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></div>
+
+    <div class="case rv"><h3>Training spend was tied to face-to-face delivery</h3>
+      <div class="par"><div><small>Problem</small>Sales managers and promoters depended on classroom sessions, which was expensive and slow to scale.</div><div><small>Action</small>Moved 700+ sales team managers to digital delivery and rolled out learning to ~12,500 promoters, integrated with the brand's own apps.</div><div><small>Result</small>About 30% lower training cost, roughly USD 100K a year. At Groupe SEB, moving from vendor-led to in-house online courses cut annual training spend by about 40%.</div></div></div>
+
+    <div class="case rv"><h3>Engineers kept leaving</h3>
+      <div class="par"><div><small>Problem</small>Engineering attrition was high. Interviews had no behavioural assessment, and engineers carried several projects each.</div><div><small>Action</small>Added a DISC behavioural assessment at the first interview stage, so fit with the working style was checked before hiring.</div><div><small>Result</small>Attrition fell and engineers took on several projects at once. I don't have a percentage to quote.</div></div></div>
+
+    <div class="case rv"><h3>Nobody could see who was actually learning</h3>
+      <div class="par"><div><small>Problem</small>Standard LMS reports didn't connect assignment date, score and time spent.</div><div><small>Action</small>Built a SQL-based report builder showing course completion by assigned date against marks scored and completion date, plus time spent per course. Monthly LMS reports are shared with stakeholders.</div><div><small>Result</small>One view of progress, score and effort for each learner. Try the demo below.</div></div></div>
+
+    <div class="case rv"><h3>The upgrade and the AI assistant kept waiting</h3>
+      <div class="par"><div><small>Problem</small>The Moodle upgrade and an AI assistant for learners were pending for almost a year, waiting for developers.</div><div><small>Action</small>Having built an HRMS (2 weeks) and a contract platform (3 weeks) myself, I built both in about a week. Moodle is now on 5.3, upgraded step by step on staging first with full VM and database backups for rollback.</div><div><small>Result</small>AI Buddy is live across the employee environment: Python, LangChain, RAG and ChromaDB, with an abstraction layer so the model provider can change.</div></div></div>
+
+    <div class="case rv"><h3>Product launches needed ready frontline teams</h3>
+      <div class="par"><div><small>Problem</small>Promoters had to know new products before launch day across thousands of stores.</div><div><small>Action</small>Built product e-learning with mandatory certification, plus trainer recertification, store visits and a trainer network I governed.</div><div><small>Result</small>About 98% certification completion before launches at Xiaomi, and 95–98% at Sony. These are certification measures, separate from the LMS completion figures above.</div></div></div>
+
+    <div class="case rv"><h3>A global client needed to switch LMS</h3>
+      <div class="par"><div><small>Problem</small>A Cornerstone migration for ~3,500 users in 50+ countries and ~170 courses, including the first SSO and data-mapping setup of its kind in that environment.</div><div><small>Action</small>Owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations, UAT, go-live and support.</div><div><small>Result</small>Went live ahead of schedule with positive client feedback.</div></div></div>
+  </div>
+</section>
+
+<section id="demos">
+  <div class="wrap">
+    <h2 class="rv">Try it: working demos</h2>
+    <p class="sub rv">These run in your browser. They use sample data and show the way I work. They are not real employee or client data.</p>
+
+    <div class="demo rv" id="d-plan">
+      <h3>Your first 90 days <span class="badge">Interactive</span></h3>
+      <p class="why">Pick the situation closest to yours and see the actions I would take.</p>
+      <div class="pills" id="plan-pills"></div>
+      <div id="plan-out"></div>
+    </div>
+
+    <div class="demo rv" id="d-calc">
+      <h3>Training cost-saving estimator <span class="badge">Interactive</span></h3>
+      <p class="why">A quick estimate of what moving part of your training to digital could save. Change the numbers to match your organisation.</p>
+      <div class="frm">
+        <div><label for="c-l">Learners</label><input id="c-l" type="number" min="1" value="1000"></div>
+        <div><label for="c-s">Training sessions per learner per year</label><input id="c-s" type="number" min="1" value="4"></div>
+        <div><label for="c-c">Classroom cost per learner per session (₹)</label><input id="c-c" type="number" min="0" value="1500"></div>
+        <div><label for="c-p">Share moved to digital (%)</label><input id="c-p" type="number" min="0" max="100" value="60"></div>
+        <div><label for="c-d">Digital cost per learner per session (₹)</label><input id="c-d" type="number" min="0" value="300"></div>
+      </div>
+      <div class="res3" id="calc-out"></div>
+      <p class="note">An illustration, not a quote. At LG, moving to digital cut training cost by about 30%. Your result depends on how much content can move and what your build cost is.</p>
+    </div>
+
+    <div class="demo rv" id="d-ai">
+      <h3>AI Buddy: a learning assistant over the LMS <span class="badge">Simulated</span></h3>
+      <p class="why">The real AI Buddy runs on Python, LangChain, RAG and ChromaDB over the learning platform. This version replays typical interactions with sample data, so you can see what learners get.</p>
+      <div class="pills" id="ai-pills">
+        <button class="pill" data-q="rec">Recommend my next course</button>
+        <button class="pill" data-q="quiz">Quiz me on risk management</button>
+        <button class="pill" data-q="prog">Where am I on my path?</button>
+        <button class="pill" data-q="mail">Polish this email</button>
+      </div>
+      <div class="chat" id="chat" aria-live="polite"><div class="msg b">Hi, I'm AI Buddy. Pick one of the options above to see how I help. Everything here uses sample data.</div></div>
+      <p class="note">Learner details, courses and scores shown are made up. Real recommendations use learner activity and performance signals from the LMS.</p>
+    </div>
+
+    <div class="demo rv" id="d-rep">
+      <h3>Learning report builder <span class="badge">Interactive</span></h3>
+      <p class="why">Course completion by assigned date, marks and time spent, in one view. Filter and click a column heading to sort.</p>
+      <div class="frm">
+        <div><label for="r-c">Course</label><select id="r-c"></select></div>
+        <div><label for="r-s">Status</label><select id="r-s"><option value="">All</option><option>Completed</option><option>Overdue</option><option>In progress</option></select></div>
+      </div>
+      <div class="kpis" id="rep-kpi"></div>
+      <div class="tw"><table><thead><tr id="rep-h"></tr></thead><tbody id="rep-b"></tbody></table></div>
+      <p class="note">Sample learners and figures. The real builder runs SQL against the LMS database.</p>
+    </div>
+
     <div class="demo rv" id="d-hr">
       <h3>iPeople360: in-house HRMS &amp; talent suite <span class="badge">Simulated</span></h3>
       <p class="why">I built this HRMS in-house to replace an external people platform. It is live in production, and every module here works for the real organisation. This demo replays the main flows with sample people so you can click through them.</p>
@@ -469,6 +620,69 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
       <div id="hr-body"></div>
       <div class="toast" id="hr-toast" aria-live="polite"></div>
       <p class="note">All names, requisitions and counts are made up. The real suite covers requisitions, candidate pipeline, approvals, onboarding, exit management and payroll runs, with email delivery and management reporting.</p>
+    </div>
+
+    <div class="demo rv" id="d-suite">
+      <h3>More platforms I built: working previews <span class="badge">Simulated</span></h3>
+      <p class="why">Click through previews of the AI contract platform, the learning-journey assistant and the 360° assessment report. People, contracts and scores are made up.</p>
+      <div class="pills" id="suite-tabs">
+        <button class="pill on" data-t="clm">AI contract platform</button>
+        <button class="pill" data-t="journey">Learning-journey assistant</button>
+        <button class="pill" data-t="assess">360° report</button>
+      </div>
+
+      <div class="sp on" id="sp-clm">
+        <div class="pills"><button class="pill" data-c="review">1. Run AI review</button><button class="pill" data-c="extract">2. Extract key terms</button><button class="pill" data-c="compare">3. Compare with previous version</button></div>
+        <div id="clm-sum" class="proofline" style="display:none"></div>
+        <div id="clm-clauses" style="margin-top:12px"></div>
+        <div id="clm-terms"></div>
+        <p class="sub2">Approval and e-signature</p>
+        <div class="cstp" id="clm-steps"></div>
+        <div id="clm-act"></div>
+        <ul class="log" id="clm-log"></ul>
+        <p class="note">The real platform drafts and reviews contracts, flags risky clauses, extracts terms, compares versions, runs approvals and e-signature (signer authentication, OTP, timestamps and an audit trail of who signed, when and which version), and monitors renewals and expiry. It is used by about 25–30 people across Legal, Sales and Finance. The contract and companies here are fictional.</p>
+      </div>
+
+      <div class="sp" id="sp-journey">
+        <p class="why" style="margin-bottom:10px">One assistant across the whole learner journey. Click a stage to see what it does there.</p>
+        <div class="jr" id="jr-tabs"></div>
+        <div class="bar"><i id="jr-bar" style="width:14%"></i></div>
+        <div id="jr-out"></div>
+        <p class="note">The real AI Buddy covers course discovery, recommendations, assessment generation and evaluation, progress tracking, feedback, development guidance and workplace writing support. The conversations and data shown are samples.</p>
+      </div>
+
+      <div class="sp" id="sp-assess">
+        <div>
+          <div>
+            <p class="sub2">360° development report (sample)</p>
+            <label for="as-p">Sample learner</label>
+            <select id="as-p"><option value="0">Sample engineer A</option><option value="1">Sample engineer B</option><option value="2">Sample engineer C</option></select>
+            <div id="as-out" style="margin-top:12px"></div>
+          </div>
+        </div>
+        <p class="note">I built a 564-question assessment pool across seven engineering tracks that produces a 360° development report and roadmap. The full DISC tool is in its own demo below.</p>
+      </div>
+    </div>
+
+    <div class="demo rv" id="d-disc">
+      <h3>DISC behavioural assessment <span class="badge">Live</span></h3>
+      <p class="why">A working version of the assessment tool. In each of the 12 sets, pick the word that is <b>most</b> like you and the one that is <b>least</b> like you. You get a profile and a short report you can copy. It runs in your browser and nothing is sent anywhere.</p>
+      <div class="bar"><i id="dq-bar" style="width:0%"></i></div>
+      <div id="dq-wrap"></div>
+      <div class="pills" style="margin-top:14px"><button class="pill on" id="dq-submit">See my profile</button><button class="pill" id="dq-reset">Start again</button></div>
+      <div class="toast" id="dq-msg" aria-live="polite"></div>
+      <div id="dq-res"></div>
+      <p class="note">This is a simplified version I built to show how the process works, not the standardised commercial instrument. Treat results as a conversation starter, never as the only basis for a hiring or promotion decision. At Flatworld, a DISC assessment at the first interview stage helped fix engineering attrition.</p>
+    </div>
+
+    <div class="demo rv" id="d-pm">
+      <h3>Project Management Skills Enhancement Programme <span class="badge">Live</span></h3>
+      <p class="why">Four phases and 26 courses. Complete the courses in a phase, pass its assessment to unlock the next phase, and finish with a certificate and a development report. Course titles here are illustrative.</p>
+      <div class="kpis" id="pm-kpi"></div>
+      <div class="jr" id="pm-tabs"></div>
+      <div id="pm-body"></div>
+      <div id="pm-cert"></div>
+      <p class="note">In the real programme I designed, 25 project managers completed all four phases with an average assessment score above 85%. Here the pass mark is 3 of 4 questions per phase assessment.</p>
     </div>
   </div>
 </section>
@@ -557,151 +771,6 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
         </ul>
       </div>
 
-    </div>
-  </div>
-</section>
-
-
-<section id="value">
-  <div class="wrap">
-    <h2 class="rv">How I add value: six actions I take</h2>
-    <p class="sub rv">Every engagement I run follows the same loop. Each step lists what I do, what you get, and where I've already done it.</p>
-    <div class="acts">
-      <div class="act rv"><div class="n">1</div><h3>Diagnose before I build</h3><p>I map your learners, courses, platforms, vendors and spend, then rank what to fix first by business impact. You get a short, prioritised action list, not a long report.</p><div class="pf"><b>Done:</b> found that engineering attrition tracked back to interviews with no behavioural assessment, and fixed that.</div></div>
-      <div class="act rv"><div class="n">2</div><h3>Build the platform and the content</h3><p>I set up the LMS, design the catalogue and write the courses myself, with SCORM, interactive video and assessments. You get a working learning environment, not a plan for one.</p><div class="pf"><b>Done:</b> built the Moodle platform iThrive for ~3,500 employees, 60+ courses at launch and 85–90% completion.</div></div>
-      <div class="act rv"><div class="n">3</div><h3>Migrate and integrate cleanly</h3><p>I own the learning-side workstream: data mapping and cleanup, SSO, test migrations, UAT, go-live and post-launch support. You get a switch-over without lost learner records.</p><div class="pf"><b>Done:</b> Cornerstone migration, ~3,500 users in 50+ countries, live ahead of schedule.</div></div>
-      <div class="act rv"><div class="n">4</div><h3>Automate the manual work</h3><p>I replace spreadsheets and chasing with workflows and reports that run themselves. You get hours back and numbers you can trust.</p><div class="pf"><b>Done:</b> a SQL-based report builder for completion, marks and time spent; an in-house HRMS (2 weeks) and a contract platform (3 weeks).</div></div>
-      <div class="act rv"><div class="n">5</div><h3>Enable people at scale</h3><p>I build trainer networks, Train-the-Trainer programmes and first-time manager pathways so capability spreads beyond me. You get a team that keeps delivering.</p><div class="pf"><b>Done:</b> 264 partner trainers governed at Xiaomi, supporting ~8,000 promoters, with ~98% pre-launch certification.</div></div>
-      <div class="act rv"><div class="n">6</div><h3>Measure and cut cost</h3><p>I track completion, scores and cost per learner, then move high-volume training from classroom or vendors to digital and in-house builds. You get savings with the evidence behind them.</p><div class="pf"><b>Done:</b> about 30% (~USD 100K a year) saved at LG by moving 700+ managers and ~12,500 promoters to digital.</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="proof">
-  <div class="wrap">
-    <h2 class="rv">Proof: problem, action, result</h2>
-    <p class="sub rv">Work I have already completed. Where I don't have a figure, I say so instead of inventing one.</p>
-
-    <div class="case rv"><h3>Onboarding took days of classroom time</h3>
-      <div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></div>
-
-    <div class="case rv"><h3>Training spend was tied to face-to-face delivery</h3>
-      <div class="par"><div><small>Problem</small>Sales managers and promoters depended on classroom sessions, which was expensive and slow to scale.</div><div><small>Action</small>Moved 700+ sales team managers to digital delivery and rolled out learning to ~12,500 promoters, integrated with the brand's own apps.</div><div><small>Result</small>About 30% lower training cost, roughly USD 100K a year. At Groupe SEB, moving from vendor-led to in-house online courses cut annual training spend by about 40%.</div></div></div>
-
-    <div class="case rv"><h3>Engineers kept leaving</h3>
-      <div class="par"><div><small>Problem</small>Engineering attrition was high. Interviews had no behavioural assessment, and engineers carried several projects each.</div><div><small>Action</small>Added a DISC behavioural assessment at the first interview stage, so fit with the working style was checked before hiring.</div><div><small>Result</small>Attrition fell and engineers took on several projects at once. I don't have a percentage to quote.</div></div></div>
-
-    <div class="case rv"><h3>Nobody could see who was actually learning</h3>
-      <div class="par"><div><small>Problem</small>Standard LMS reports didn't connect assignment date, score and time spent.</div><div><small>Action</small>Built a SQL-based report builder showing course completion by assigned date against marks scored and completion date, plus time spent per course. Monthly LMS reports are shared with stakeholders.</div><div><small>Result</small>One view of progress, score and effort for each learner. Try the demo below.</div></div></div>
-
-    <div class="case rv"><h3>The upgrade and the AI assistant kept waiting</h3>
-      <div class="par"><div><small>Problem</small>The Moodle upgrade and an AI assistant for learners were pending for almost a year, waiting for developers.</div><div><small>Action</small>Having built an HRMS (2 weeks) and a contract platform (3 weeks) myself, I built both in about a week. Moodle is now on 5.3, upgraded step by step on staging first with full VM and database backups for rollback.</div><div><small>Result</small>AI Buddy is live across the employee environment: Python, LangChain, RAG and ChromaDB, with an abstraction layer so the model provider can change.</div></div></div>
-
-    <div class="case rv"><h3>Product launches needed ready frontline teams</h3>
-      <div class="par"><div><small>Problem</small>Promoters had to know new products before launch day across thousands of stores.</div><div><small>Action</small>Built product e-learning with mandatory certification, plus trainer recertification, store visits and a trainer network I governed.</div><div><small>Result</small>About 98% certification completion before launches at Xiaomi, and 95–98% at Sony. These are certification measures, separate from the LMS completion figures above.</div></div></div>
-
-    <div class="case rv"><h3>A global client needed to switch LMS</h3>
-      <div class="par"><div><small>Problem</small>A Cornerstone migration for ~3,500 users in 50+ countries and ~170 courses, including the first SSO and data-mapping setup of its kind in that environment.</div><div><small>Action</small>Owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations, UAT, go-live and support.</div><div><small>Result</small>Went live ahead of schedule with positive client feedback.</div></div></div>
-  </div>
-</section>
-
-<section id="demos">
-  <div class="wrap">
-    <h2 class="rv">Try it: working demos</h2>
-    <p class="sub rv">These run in your browser. They use sample data and show the way I work. They are not real employee or client data.</p>
-
-    <div class="demo rv" id="d-plan">
-      <h3>Your first 90 days <span class="badge">Interactive</span></h3>
-      <p class="why">Pick the situation closest to yours and see the actions I would take.</p>
-      <div class="pills" id="plan-pills"></div>
-      <div id="plan-out"></div>
-    </div>
-
-    <div class="demo rv" id="d-calc">
-      <h3>Training cost-saving estimator <span class="badge">Interactive</span></h3>
-      <p class="why">A quick estimate of what moving part of your training to digital could save. Change the numbers to match your organisation.</p>
-      <div class="frm">
-        <div><label for="c-l">Learners</label><input id="c-l" type="number" min="1" value="1000"></div>
-        <div><label for="c-s">Training sessions per learner per year</label><input id="c-s" type="number" min="1" value="4"></div>
-        <div><label for="c-c">Classroom cost per learner per session (₹)</label><input id="c-c" type="number" min="0" value="1500"></div>
-        <div><label for="c-p">Share moved to digital (%)</label><input id="c-p" type="number" min="0" max="100" value="60"></div>
-        <div><label for="c-d">Digital cost per learner per session (₹)</label><input id="c-d" type="number" min="0" value="300"></div>
-      </div>
-      <div class="res3" id="calc-out"></div>
-      <p class="note">An illustration, not a quote. At LG, moving to digital cut training cost by about 30%. Your result depends on how much content can move and what your build cost is.</p>
-    </div>
-
-    <div class="demo rv" id="d-ai">
-      <h3>AI Buddy: a learning assistant over the LMS <span class="badge">Simulated</span></h3>
-      <p class="why">The real AI Buddy runs on Python, LangChain, RAG and ChromaDB over the learning platform. This version replays typical interactions with sample data, so you can see what learners get.</p>
-      <div class="pills" id="ai-pills">
-        <button class="pill" data-q="rec">Recommend my next course</button>
-        <button class="pill" data-q="quiz">Quiz me on risk management</button>
-        <button class="pill" data-q="prog">Where am I on my path?</button>
-        <button class="pill" data-q="mail">Polish this email</button>
-      </div>
-      <div class="chat" id="chat" aria-live="polite"><div class="msg b">Hi, I'm AI Buddy. Pick one of the options above to see how I help. Everything here uses sample data.</div></div>
-      <p class="note">Learner details, courses and scores shown are made up. Real recommendations use learner activity and performance signals from the LMS.</p>
-    </div>
-
-    <div class="demo rv" id="d-rep">
-      <h3>Learning report builder <span class="badge">Interactive</span></h3>
-      <p class="why">Course completion by assigned date, marks and time spent, in one view. Filter and click a column heading to sort.</p>
-      <div class="frm">
-        <div><label for="r-c">Course</label><select id="r-c"></select></div>
-        <div><label for="r-s">Status</label><select id="r-s"><option value="">All</option><option>Completed</option><option>Overdue</option><option>In progress</option></select></div>
-      </div>
-      <div class="kpis" id="rep-kpi"></div>
-      <div class="tw"><table><thead><tr id="rep-h"></tr></thead><tbody id="rep-b"></tbody></table></div>
-      <p class="note">Sample learners and figures. The real builder runs SQL against the LMS database.</p>
-    </div>
-
-    <div class="demo rv" id="d-suite">
-      <h3>More platforms I built: working previews <span class="badge">Simulated</span></h3>
-      <p class="why">Click through previews of the AI contract platform, the learning-journey assistant and the assessment tools. People, contracts and scores are made up.</p>
-      <div class="pills" id="suite-tabs">
-        <button class="pill on" data-t="clm">AI contract platform</button>
-        <button class="pill" data-t="journey">Learning-journey assistant</button>
-        <button class="pill" data-t="assess">Assessments &amp; DISC</button>
-      </div>
-
-      <div class="sp on" id="sp-clm">
-        <div class="pills"><button class="pill" data-c="review">1. Run AI review</button><button class="pill" data-c="extract">2. Extract key terms</button><button class="pill" data-c="compare">3. Compare with previous version</button></div>
-        <div id="clm-sum" class="proofline" style="display:none"></div>
-        <div id="clm-clauses" style="margin-top:12px"></div>
-        <div id="clm-terms"></div>
-        <p class="sub2">Approval and e-signature</p>
-        <div class="cstp" id="clm-steps"></div>
-        <div id="clm-act"></div>
-        <ul class="log" id="clm-log"></ul>
-        <p class="note">The real platform drafts and reviews contracts, flags risky clauses, extracts terms, compares versions, runs approvals and e-signature (signer authentication, OTP, timestamps and an audit trail of who signed, when and which version), and monitors renewals and expiry. It is used by about 25–30 people across Legal, Sales and Finance. The contract and companies here are fictional.</p>
-      </div>
-
-      <div class="sp" id="sp-journey">
-        <p class="why" style="margin-bottom:10px">One assistant across the whole learner journey. Click a stage to see what it does there.</p>
-        <div class="jr" id="jr-tabs"></div>
-        <div class="bar"><i id="jr-bar" style="width:14%"></i></div>
-        <div id="jr-out"></div>
-        <p class="note">The real AI Buddy covers course discovery, recommendations, assessment generation and evaluation, progress tracking, feedback, development guidance and workplace writing support. The conversations and data shown are samples.</p>
-      </div>
-
-      <div class="sp" id="sp-assess">
-        <div class="two">
-          <div>
-            <p class="sub2">360° development report (sample)</p>
-            <label for="as-p">Sample learner</label>
-            <select id="as-p"><option value="0">Sample engineer A</option><option value="1">Sample engineer B</option><option value="2">Sample engineer C</option></select>
-            <div id="as-out" style="margin-top:12px"></div>
-          </div>
-          <div>
-            <p class="sub2">DISC style quick check (illustrative)</p>
-            <div id="disc-q"></div>
-            <button class="pill" id="disc-go">Show my style</button>
-            <div id="disc-out" style="margin-top:12px"></div>
-          </div>
-        </div>
-        <p class="note">I built a 564-question assessment pool across seven engineering tracks that produces a 360° development report and roadmap, and a DISC behavioural assessment pipeline, now used at the first interview stage. This quick check is a conversation starter, not a verdict, and is not the assessment I run.</p>
-      </div>
     </div>
   </div>
 </section>
@@ -1184,24 +1253,190 @@ var PLANS = {
       '<div class="proofline"><b>Overall ' + avg + '%.</b> Strengths: ' + TR[idx[0]] + ', ' + TR[idx[1]] + '. Gaps: ' + TR[lo[0]] + ', ' + TR[lo[1]] + '.<br><b>Roadmap:</b> weeks 1–2 targeted modules on ' + TR[lo[0]] + '; weeks 3–4 practice tasks on ' + TR[lo[1]] + ' with peer review; week 6 reassess from the same question pool.</div>';
   }
   $('as-p').addEventListener('change', asDraw); asDraw();
-  var DQ = [
-    ['In a new project, you first…', ['take charge and set the direction', "rally people and share the vision", "check what the team needs and steady the pace", 'study the requirements and plan the details']],
-    ['Under a tight deadline, you…', ['cut to the essentials and push', "keep the team's energy up", 'stay calm and support others', 'double-check quality before shipping']],
-    ['In a disagreement, you…', ['state your view directly', 'talk it through and find common ground', 'listen and avoid escalating', 'bring data and facts']],
-    ['You are happiest when…', ['you win a hard challenge', 'you are collaborating and recognised', 'the team is stable and supportive', 'work is accurate and well organised']]];
-  $('disc-q').innerHTML = DQ.map(function (q, i) {
-    return '<div class="q"><b>' + q[0] + '</b>' + q[1].map(function (o, k) { return '<label><input type="radio" name="dq' + i + '" value="' + k + '"> ' + o + '</label>'; }).join('') + '</div>';
-  }).join('');
-  var DN = ['Dominance', 'Influence', 'Steadiness', 'Conscientiousness'];
-  var DT = ['Direct and results-driven. Works well on fast decisions; pair with colleagues who check detail.', 'Energetic and people-focused. Works well in collaboration; give clear priorities and follow-through support.', 'Calm and dependable. Works well in stable teams; give notice before big changes.', 'Careful and analytical. Works well where accuracy matters; agree when "good enough" is enough.'];
-  $('disc-go').addEventListener('click', function () {
-    var c = [0, 0, 0, 0], n = 0;
-    DQ.forEach(function (q, i) { var r = document.querySelector('input[name="dq' + i + '"]:checked'); if (r) { c[+r.value]++; n++; } });
-    if (n < DQ.length) { $('disc-out').innerHTML = '<div class="proofline">Answer all four questions first.</div>'; return; }
-    var top = c.indexOf(Math.max.apply(null, c));
-    $('disc-out').innerHTML = c.map(function (v, i) { return '<div class="row"><span>' + DN[i] + '</span><div class="bar"><i style="width:' + (v / 4 * 100) + '%"></i></div><b style="font-size:.8rem">' + v + '/4</b></div>'; }).join('') +
-      '<div class="proofline"><b>Leading style: ' + DN[top] + '.</b> ' + DT[top] + '</div>';
+})();
+
+
+/* ---------- process, planner, DISC, PM programme ---------- */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); };
+
+  /* ===== process stepper ===== */
+  var PR = [
+    { t: 'Understand the need', d: ['Meet the business owner and department heads', 'Separate the real business problem from the training request', 'Check the data: performance, attrition, completion, audits'], g: 'A one-page need statement with success measures agreed up front.', v: 'You stop paying for courses that do not move a number.', p: 'The engineering attrition fix started from the attrition problem, not a course request.' },
+    { t: 'Analyse audience and constraints', d: ['Size and location of the audience, devices, time and language', 'Existing platforms, integrations and sign-in', 'Budget, vendors and deadlines'], g: 'An audience profile and a list of constraints that shape the format.', v: 'The right format for the people and the budget.', p: 'Moving ~12,500 promoters and 700+ managers to digital delivery at LG cut training cost by about 30%.' },
+    { t: 'Design the solution', d: ['Write learning objectives tied to on-the-job tasks', 'Choose the blend: e-learning, video, classroom, coaching, job aids', 'Storyboard the content and plan the assessments'], g: 'Storyboards, an assessment plan and a build schedule.', v: 'Learning built around what people must do, not what is easy to teach.', p: 'A two-to-three-day classroom induction became a ~5-hour self-paced module, cutting onboarding time by 25%.' },
+    { t: 'Build with experts', d: ['Work with subject-matter experts to get content right', 'Build SCORM courses, interactive video and assessments', 'Set up the course, tracking and reports on the LMS'], g: 'Working modules on the platform, ready for testing.', v: 'Content that is accurate, tracked and reusable.', p: '200+ learning assets built over time, including a 26-course PM programme.' },
+    { t: 'Pilot and improve', d: ['Run a pilot or user acceptance testing with real users', 'Check tracking, scores and reports work end to end', 'Fix what the pilot shows before the wider launch'], g: 'A tested solution and a short fix list closed out.', v: 'Problems are found with ten people, not ten thousand.', p: 'Cornerstone migration for ~3,500 users across 50+ countries went live ahead of schedule.' },
+    { t: 'Launch and enable', d: ['Assign learning and communicate the why', 'Train trainers and managers to reinforce it', 'Send reminders and run support'], g: 'A launch plan, trained trainers and managers, and live support.', v: 'People actually complete it, and managers back it up.', p: '~98% certification completion before launches at Xiaomi through a governed trainer network.' },
+    { t: 'Measure and improve', d: ['Track completion, scores and time spent', 'Look for changes in behaviour and business results', 'Review monthly and improve the next version'], g: 'Reports stakeholders can use and a list of improvements.', v: 'Proof of value, and a solution that gets better over time.', p: 'A SQL report builder for LMS reporting; certified stores sold more premium products at Sony and Groupe SEB (an association, not a proven cause).' }
+  ];
+  var pt = $('pr-tabs');
+  PR.forEach(function (x, i) { var b = document.createElement('button'); b.textContent = (i + 1) + '. ' + x.t; b.dataset.i = i; pt.appendChild(b); });
+  function prShow(i) {
+    Array.prototype.forEach.call(pt.children, function (c, k) { c.classList.toggle('on', k === i); c.classList.toggle('dn', k < i); });
+    $('pr-bar').style.width = ((i + 1) / PR.length * 100) + '%';
+    var x = PR[i];
+    $('pr-out').innerHTML = '<div class="pstep"><div><p class="sub2">What I do</p><ul>' + x.d.map(function (d) { return '<li>' + d + '</li>'; }).join('') + '</ul></div>' +
+      '<div><p class="sub2">What you get</p><p style="font-size:.92rem;color:#c7d1e5">' + x.g + '</p><p class="sub2">Value to your organisation</p><p style="font-size:.92rem;color:#c7d1e5">' + x.v + '</p></div></div>' +
+      '<div class="proofline"><b>Where I\'ve done this:</b> ' + x.p + '</div>';
+  }
+  pt.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) prShow(+b.dataset.i); });
+  prShow(0);
+
+  /* ===== planner ===== */
+  var SC = {
+    'We are launching a new product': { goal: 'Frontline teams can explain and sell the product from launch day.', mix: ['Product e-learning (SCORM) with short demo videos', 'Mandatory certification quiz before selling', 'Trainer briefing and store visits', 'Quick-reference job aids'], m: ['Reaction: learner feedback on the course', 'Learning: certification score and completion before launch', 'Behaviour: store-visit checks on demonstrations', 'Results: product movement in certified versus uncertified stores'], proof: 'Xiaomi: ~98% certification completion before launches. Sony: 95–98%.' },
+    'New joiners take too long to become productive': { goal: 'New joiners are ready for their role sooner, with less trainer time.', mix: ['Self-paced induction module (about five hours)', 'Manager checklist for the first 30 days', 'Buddy support and a short role-specific pathway'], m: ['Reaction: new-joiner feedback', 'Learning: induction assessment scores', 'Behaviour: manager check at 30 days', 'Results: time to productivity and onboarding days'], proof: 'Induction redesigned from a two-to-three-day classroom to ~5 hours: onboarding time down 25%.' },
+    'We lose people we have just hired': { goal: 'Hire for fit with the work and the way the team operates, and keep people.', mix: ['DISC behavioural assessment at the first interview stage', 'Manager guidance on how each style works best', 'A review of how many projects each person carries'], m: ['Reaction: interviewer and candidate feedback', 'Learning: managers can read and use the profiles', 'Behaviour: workload balance across projects', 'Results: attrition in the first year'], proof: 'Engineering attrition fell after adding DISC at the first interview stage (no percentage available).' },
+    'Our managers need to lead better': { goal: 'First-time managers lead, coach and give feedback with confidence.', mix: ['Short live sessions (45 minutes) over four weeks', 'Practice: coaching conversations, delegation, feedback', 'Manager-peer groups and a follow-up check'], m: ['Reaction: session feedback', 'Learning: practice assessments', 'Behaviour: 360 feedback and manager observations', 'Results: team engagement and retention'], proof: 'Four-week first-time manager programme for 15 managers, in 45-minute sessions.' },
+    'We need compliance or security training': { goal: 'Everyone completes role-based training and the evidence stands up to audit.', mix: ['Role-based course with scenario questions', 'Assessment with a pass mark', 'Automatic reminders and completion records for auditors'], m: ['Reaction: short pulse survey', 'Learning: assessment pass rate', 'Behaviour: incident and policy-breach trends', 'Results: audit findings'], proof: 'ISO 27001 and HIPAA training built; supported an audit cycle with zero compliance gaps.' },
+    'Our LMS is underused or hard to report on': { goal: 'Learners use the platform and leaders can see progress without manual exports.', mix: ['Catalogue clean-up and clear learning paths', 'Single sign-on and assigned learning', 'Custom reports on completion, score and time spent'], m: ['Reaction: learner feedback on the platform', 'Learning: completion and scores by department', 'Behaviour: repeat logins and self-enrolments', 'Results: reporting time saved'], proof: 'iThrive: ~3,500 employees, 14 verticals, ~85–90% course completion, plus a SQL report builder.' }
+  };
+  var PH = [['Understand the need', .10], ['Analyse audience', .10], ['Design', .20], ['Build', .30], ['Pilot and fix', .10], ['Launch and enable', .10], ['Measure and improve', .10]];
+  var sel = $('pl-s');
+  Object.keys(SC).forEach(function (k) { var o = document.createElement('option'); o.textContent = k; sel.appendChild(o); });
+  function weeks(W) {
+    var extra = Math.max(W - PH.length, 0), al = PH.map(function (p) { return { b: 1 + Math.floor(extra * p[1]), f: extra * p[1] - Math.floor(extra * p[1]) }; });
+    var used = al.reduce(function (a, x) { return a + x.b; }, 0), idx = al.map(function (x, i) { return i; }).sort(function (a, b) { return al[b].f - al[a].f; });
+    for (var k = 0; used < W && k < idx.length; k++, used++) al[idx[k]].b++;
+    var st = 1; return al.map(function (x, i) { var a = st, b = st + x.b - 1; st = b + 1; return [PH[i][0], a === b ? 'Week ' + a : 'Weeks ' + a + '–' + b]; });
+  }
+  function plan() {
+    var s = SC[sel.value], n = Math.max(parseInt($('pl-n').value, 10) || 1, 1), W = +$('pl-w').value;
+    var appr = n <= 50 ? 'a small cohort: live sessions with practice and coaching' : n <= 500 ? 'a blend: self-paced e-learning, with manager-led reinforcement' : 'scaled digital delivery on the LMS, with train-the-trainer cascade and tracked completion';
+    $('pl-out').innerHTML = '<div class="rep"><div class="rb"><span>Goal</span><div style="font-size:.9rem;margin-top:4px">' + s.goal + '</div></div>' +
+      '<div class="rb"><span>Approach for ' + n.toLocaleString('en-IN') + ' people</span><div style="font-size:.9rem;margin-top:4px">' + appr + '</div></div></div>' +
+      '<div class="rep"><div class="rb"><span>Solution mix</span><ul>' + s.mix.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="rb"><span>How we will measure it</span><ul>' + s.m.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div></div>' +
+      '<p class="sub2">Timeline: ' + W + ' weeks</p><div class="tl2">' + weeks(W).map(function (x) { return '<div><b>' + x[1] + '</b>' + x[0] + '</div>'; }).join('') + '</div>' +
+      '<div class="proofline"><b>Where I\'ve done something similar:</b> ' + s.proof + '</div>';
+  }
+  ['pl-s', 'pl-n', 'pl-w'].forEach(function (id) { $(id).addEventListener('input', plan); $(id).addEventListener('change', plan); });
+  plan();
+
+  /* ===== DISC tool ===== */
+  var WD = {
+    D: ['Decisive', 'Competitive', 'Direct', 'Bold', 'Driven', 'Assertive', 'Forceful', 'Determined', 'Independent', 'Results-focused', 'Daring', 'Takes charge'],
+    I: ['Enthusiastic', 'Sociable', 'Persuasive', 'Optimistic', 'Expressive', 'Inspiring', 'Lively', 'Charming', 'Talkative', 'Friendly', 'Animated', 'Fun-loving'],
+    S: ['Patient', 'Supportive', 'Calm', 'Loyal', 'Consistent', 'Good listener', 'Steady', 'Accommodating', 'Reliable', 'Gentle', 'Team player', 'Agreeable'],
+    C: ['Precise', 'Analytical', 'Careful', 'Systematic', 'Accurate', 'Logical', 'Cautious', 'Orderly', 'Detail-oriented', 'Questioning', 'Disciplined', 'Thorough']
+  };
+  var LET = ['D', 'I', 'S', 'C'];
+  var SETS = [];
+  for (var i = 0; i < 12; i++) {
+    var arr = LET.map(function (l) { return { l: l, w: WD[l][i] }; }), r = i % 4;
+    SETS.push(arr.slice(r).concat(arr.slice(0, r)));
+  }
+  var PROF = {
+    D: { n: 'Dominance', tag: 'Direct, decisive and results-focused', s: ['Takes decisions quickly', 'Drives pace and results', 'Comfortable with challenge'], c: ['Be brief and direct', 'Lead with the outcome', 'Offer choices, not long processes'], u: 'Under pressure: may become impatient or blunt.', g: 'Grow by slowing down to listen and checking the team is with you.', r: 'Works well leading turnarounds, launches and fast decisions.' },
+    I: { n: 'Influence', tag: 'Enthusiastic, persuasive and people-focused', s: ['Builds energy and rapport', 'Persuades and presents well', 'Brings people together'], c: ['Be positive and personal', 'Make time to talk it through', 'Confirm decisions in writing'], u: 'Under pressure: may lose focus on detail or follow-through.', g: 'Grow by using simple checklists and agreeing clear deadlines.', r: 'Works well in facilitation, partnerships and change adoption.' },
+    S: { n: 'Steadiness', tag: 'Calm, supportive and dependable', s: ['Reliable and consistent', 'Good listener and team player', 'Keeps teams steady'], c: ['Give notice of changes', 'Be patient and sincere', 'Explain the reason behind a request'], u: 'Under pressure: may avoid conflict or resist sudden change.', g: 'Grow by speaking up earlier and practising saying no.', r: 'Works well in support, operations and team-building roles.' },
+    C: { n: 'Conscientiousness', tag: 'Careful, analytical and accurate', s: ['High quality and accuracy', 'Plans and analyses well', 'Spots risks early'], c: ['Provide data and detail', 'Allow time to think', 'Be precise and consistent'], u: 'Under pressure: may over-analyse or become critical.', g: 'Grow by agreeing what "good enough" looks like and deciding with the information at hand.', r: 'Works well in quality, compliance, analytics and design roles.' }
+  };
+  var wrap = $('dq-wrap');
+  function dBuild() {
+    wrap.innerHTML = SETS.map(function (set, i) {
+      return '<div class="dset" id="ds' + i + '"><h5>Set ' + (i + 1) + ' of 12</h5><div class="dw hd"><span>Word</span><span>Most</span><span>Least</span></div>' +
+        set.map(function (o, k) { return '<div class="dw"><span>' + o.w + '</span><label><input type="radio" name="m' + i + '" value="' + k + '"> Most</label><label><input type="radio" name="l' + i + '" value="' + k + '"> Least</label></div>'; }).join('') + '</div>';
+    }).join('');
+    $('dq-res').innerHTML = ''; $('dq-msg').textContent = ''; dProg();
+  }
+  function pick(i, name) { var r = document.querySelector('input[name="' + name + i + '"]:checked'); return r ? +r.value : -1; }
+  function dProg() {
+    var done = 0;
+    for (var i = 0; i < 12; i++) { var m = pick(i, 'm'), l = pick(i, 'l'), ok = m > -1 && l > -1 && m !== l; if (ok) done++; $('ds' + i).classList.toggle('ok', ok); }
+    $('dq-bar').style.width = (done / 12 * 100) + '%'; return done;
+  }
+  wrap.addEventListener('change', function (e) {
+    var t = e.target; if (t.type !== 'radio') return;
+    var i = +t.name.slice(1), other = t.name[0] === 'm' ? 'l' : 'm', o = document.querySelector('input[name="' + other + i + '"]:checked');
+    if (o && o.value === t.value) o.checked = false;
+    dProg();
   });
+  var lastText = '';
+  $('dq-submit').addEventListener('click', function () {
+    if (dProg() < 12) { $('dq-msg').textContent = 'Please choose a different Most and Least word in every set (' + dProg() + ' of 12 done).'; return; }
+    $('dq-msg').textContent = '';
+    var sc = { D: 0, I: 0, S: 0, C: 0 };
+    for (var i = 0; i < 12; i++) { sc[SETS[i][pick(i, 'm')].l]++; sc[SETS[i][pick(i, 'l')].l]--; }
+    var pct = {}; LET.forEach(function (l) { pct[l] = Math.round((sc[l] + 12) / 24 * 100); });
+    var rank = LET.slice().sort(function (a, b) { return sc[b] - sc[a]; }), P1 = PROF[rank[0]], P2 = PROF[rank[1]];
+    lastText = 'DISC profile (simplified demo)\nPrimary: ' + P1.n + ' (' + pct[rank[0]] + '%)\nSecondary: ' + P2.n + ' (' + pct[rank[1]] + '%)\n' + LET.map(function (l) { return PROF[l].n + ': ' + pct[l] + '%'; }).join('\n') + '\nStrengths: ' + P1.s.join('; ') + '\nBest way to communicate: ' + P1.c.join('; ') + '\n' + P1.u + '\n' + P1.g;
+    $('dq-res').innerHTML = '<div class="big">' + P1.n + ' + ' + P2.n + '</div><p style="color:#c7d1e5;margin-bottom:10px">' + P1.tag + ', with a strong secondary style of ' + P2.n.toLowerCase() + '.</p>' +
+      LET.map(function (l) { return '<div class="row"><span>' + PROF[l].n + '</span><div class="bar"><i style="width:' + pct[l] + '%"></i></div><b style="font-size:.8rem">' + pct[l] + '%</b></div>'; }).join('') +
+      '<div class="rep"><div class="rb"><span>Strengths</span><ul>' + P1.s.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="rb"><span>How to work with you</span><ul>' + P1.c.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>' +
+      '<div class="rb"><span>Under pressure and growth</span><p style="font-size:.88rem;color:#c7d1e5;margin-top:6px">' + P1.u + '<br>' + P1.g + '</p></div>' +
+      '<div class="rb"><span>Where you add most</span><p style="font-size:.88rem;color:#c7d1e5;margin-top:6px">' + P1.r + ' Your ' + P2.n.toLowerCase() + ' side adds: ' + P2.s[0].toLowerCase() + '.</p></div></div>' +
+      '<div class="pills" style="margin-top:12px"><button class="pill" id="dq-copy">Copy summary</button></div><div class="toast" id="dq-copied"></div>';
+    $('dq-res').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  $('dq-res').addEventListener('click', function (e) {
+    if (e.target.id !== 'dq-copy') return;
+    var m = $('dq-copied');
+    try { navigator.clipboard.writeText(lastText).then(function () { m.textContent = 'Copied.'; }, function () { m.textContent = 'Copy was blocked. Select the text above to copy it.'; }); }
+    catch (er) { m.textContent = 'Copy was blocked. Select the text above to copy it.'; }
+  });
+  $('dq-reset').addEventListener('click', dBuild);
+  dBuild();
+
+  /* ===== PM Skills Enhancement Programme ===== */
+  var PH4 = [
+    { n: 'Foundations', c: ['Project basics and lifecycle', 'Roles and stakeholders', 'Business case and objectives', 'Defining scope', 'Work breakdown structure', 'Communication basics', 'Project tools and documentation'],
+      q: [['What best describes a project?', ['Any recurring daily operation', 'A temporary effort with a defined goal and end date', "A department's yearly budget"], 1], ['Who should agree the project scope?', ['Only the newest team member', 'Nobody; scope stays flexible', 'The sponsor and key stakeholders'], 2], ['A work breakdown structure is used to…', ['Record meeting minutes', 'Split the work into smaller manageable pieces', 'Rank team performance'], 1], ['A stakeholder register helps you…', ['Track who is affected and how to engage them', 'Run payroll', 'Track software licences'], 0]] },
+    { n: 'Planning', c: ['Schedule planning', 'Estimation techniques', 'Resource planning', 'Budget and cost control', 'Risk identification', 'Quality planning', 'Procurement and vendors'],
+      q: [['Using similar past projects to estimate effort is called…', ['Zero-based budgeting', 'Analogous estimation', 'Random guessing'], 1], ['The critical path is…', ['The cheapest route through the plan', 'The path with the most meetings', 'The longest chain of dependent tasks, which sets the minimum duration'], 2], ['A good risk register lists…', ['Risk, likelihood, impact, owner and response', 'Only the risk name', 'Only costs'], 0], ['A contingency reserve is held for…', ['Unapproved scope additions', 'Identified risks', 'Team celebrations'], 1]] },
+    { n: 'Delivery', c: ['Agile and Scrum essentials', 'Managing the team', 'Tracking progress', 'Change control', 'Issue and risk response', 'Status reporting'],
+      q: [['In Scrum, who prioritises the backlog?', ['The Scrum Master', 'The Product Owner', 'The tester'], 1], ['A change request should be…', ['Done immediately', 'Ignored', 'Assessed for impact and approved before work starts'], 2], ['A useful status report shows…', ['Progress against plan, risks and decisions needed', 'Only completed tasks', 'Every detail of every task'], 0], ['The schedule slips by a week. First step?', ['Add people at once', 'Hide it until the next review', 'Find the cause and impact, then weigh options'], 2]] },
+    { n: 'Leadership', c: ['Leading without authority', 'Stakeholder management', 'Negotiation and conflict', 'Coaching your team', 'Decision-making', 'Closing and lessons learned'],
+      q: [['Leading without authority works best by…', ['Giving firm orders', 'Building trust and shared goals', 'Avoiding all conflict'], 1], ['Two team members are in conflict. Best approach?', ['Hear both sides, agree interests, find options', 'Take a side quickly', 'Wait for it to pass'], 0], ['Lessons-learned reviews should happen…', ['Only when a project fails', 'Never', 'At closing and at key milestones'], 2], ['Coaching differs from instructing because it…', ['Gives exact steps to follow', 'Asks questions so the person finds the answer', 'Avoids feedback'], 1]] }
+  ];
+  var PM = { cur: 0, done: PH4.map(function (p) { return p.c.map(function () { return false; }); }), quiz: PH4.map(function () { return false; }), score: PH4.map(function () { return null; }) };
+  var passed = function (i) { return PM.score[i] !== null && PM.score[i] >= 3; };
+  var unlocked = function (i) { return i === 0 || passed(i - 1); };
+  function pmDraw() {
+    var total = 26, cc = 0; PM.done.forEach(function (d) { d.forEach(function (x) { if (x) cc++; }); });
+    var ps = PM.score.filter(function (x) { return x !== null && x >= 3; }), pc = ps.length;
+    var avg = pc ? Math.round(ps.reduce(function (a, b) { return a + b; }, 0) / pc / 4 * 100) : 0;
+    $('pm-kpi').innerHTML = '<div class="rb"><span>Courses complete</span><b>' + cc + ' / ' + total + '</b></div><div class="rb"><span>Phases passed</span><b>' + pc + ' / 4</b></div><div class="rb"><span>Average assessment score</span><b>' + (pc ? avg + '%' : '–') + '</b></div><div class="rb"><span>Overall progress</span><b>' + Math.round((cc + pc * 0) / total * 100) + '%</b></div>';
+    $('pm-tabs').innerHTML = PH4.map(function (p, i) { return '<button data-p="' + i + '" class="' + (i === PM.cur ? 'on ' : '') + (passed(i) ? 'dn ' : '') + '"' + (unlocked(i) ? '' : ' style="opacity:.45"') + '>' + (unlocked(i) ? '' : '🔒 ') + 'Phase ' + (i + 1) + ': ' + p.n + (passed(i) ? ' ✓' : '') + '</button>'; }).join('');
+    var i = PM.cur, P = PH4[i];
+    if (!unlocked(i)) { $('pm-body').innerHTML = '<div class="proofline">Pass the Phase ' + i + ' assessment to unlock this phase.</div>'; }
+    else {
+      var n = PM.done[i].filter(Boolean).length, all = n === P.c.length, h = '';
+      h += '<div class="bar"><i style="width:' + Math.round(n / P.c.length * 100) + '%"></i></div><p style="font-size:.82rem;color:var(--muted);margin-bottom:10px">' + n + ' of ' + P.c.length + ' courses complete in this phase</p>';
+      h += P.c.map(function (c, k) { return '<label class="crs' + (PM.done[i][k] ? ' done' : '') + '"><input type="checkbox" data-k="' + k + '"' + (PM.done[i][k] ? ' checked' : '') + '><span>' + (k + 1) + '. ' + c + '</span></label>'; }).join('');
+      h += '<div class="pills" style="margin-top:10px"><button class="pill" id="pm-all">Complete all courses (demo shortcut)</button>' + (all && !passed(i) ? '<button class="pill on" id="pm-take">' + (PM.quiz[i] ? 'Retake' : 'Take') + ' the phase assessment</button>' : '') + '</div>';
+      if (PM.quiz[i] && !passed(i) && all) {
+        h += '<form class="qz" id="pm-form">' + P.q.map(function (q, qi) { return '<div class="q"><b>' + (qi + 1) + '. ' + q[0] + '</b>' + q[1].map(function (o, oi) { return '<label><input type="radio" name="pq' + qi + '" value="' + oi + '"> ' + o + '</label>'; }).join('') + '</div>'; }).join('') + '<button class="pill on" type="submit">Submit assessment</button> <span id="pm-qm" style="font-size:.85rem;color:#ff9a9a"></span></form>';
+      }
+      if (PM.score[i] !== null) h += '<div class="proofline"><b>Phase ' + (i + 1) + ' score: ' + PM.score[i] + '/4 (' + PM.score[i] / 4 * 100 + '%).</b> ' + (passed(i) ? (i < 3 ? 'Passed. Phase ' + (i + 2) + ' is unlocked.' : 'Passed. You have completed the programme.') : 'Not passed yet. Review the courses and retake.') + '</div>';
+      $('pm-body').innerHTML = h;
+    }
+    var certEl = $('pm-cert');
+    if (pc === 4) {
+      var lowest = PM.score.indexOf(Math.min.apply(null, PM.score));
+      certEl.innerHTML = '<div class="cert"><div class="tag" style="display:block">Certificate of completion (sample)</div><h4>PM Skills Enhancement Programme</h4><p style="color:#c7d1e5">All four phases completed · average assessment score ' + avg + '%</p></div>' +
+        '<div class="rep"><div class="rb"><span>Development report: score by phase</span>' + PH4.map(function (p, k) { return '<div class="row" style="grid-template-columns:110px 1fr 40px"><span>' + p.n + '</span><div class="bar"><i style="width:' + PM.score[k] / 4 * 100 + '%"></i></div><b style="font-size:.8rem">' + PM.score[k] / 4 * 100 + '%</b></div>'; }).join('') + '</div>' +
+        '<div class="rb"><span>Suggested next step</span><p style="font-size:.88rem;color:#c7d1e5;margin-top:6px">Strengthen <b>' + PH4[lowest].n + '</b> through a live project assignment with a mentor, then reassess in six weeks.</p></div></div>';
+    } else certEl.innerHTML = '';
+  }
+  $('pm-tabs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var i = +b.dataset.p; if (!unlocked(i)) return; PM.cur = i; pmDraw(); });
+  $('pm-body').addEventListener('change', function (e) { var t = e.target; if (t.dataset.k !== undefined) { PM.done[PM.cur][+t.dataset.k] = t.checked; PM.quiz[PM.cur] = false; pmDraw(); } });
+  $('pm-body').addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.id === 'pm-all') { PM.done[PM.cur] = PM.done[PM.cur].map(function () { return true; }); pmDraw(); }
+    else if (t.id === 'pm-take') { PM.quiz[PM.cur] = true; pmDraw(); }
+  });
+  $('pm-body').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var i = PM.cur, P = PH4[i], sc = 0, miss = false;
+    P.q.forEach(function (q, qi) { var r = document.querySelector('input[name="pq' + qi + '"]:checked'); if (!r) miss = true; else if (+r.value === q[2]) sc++; });
+    if (miss) { $('pm-qm').textContent = 'Answer all four questions.'; return; }
+    PM.score[i] = sc; PM.quiz[i] = false; if (passed(i) && i < 3) PM.cur = i + 1; pmDraw();
+  });
+  pmDraw();
 })();
 
 </script>
