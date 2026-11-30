@@ -518,6 +518,40 @@ nav ul a.on{color:var(--text)}
 #pal-list li[aria-selected=true]{background:rgba(67,224,203,.14);outline:1px solid rgba(67,224,203,.4)}
 .pal-hint{padding:10px 20px;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line)}
 .tw[tabindex]:focus-visible{outline:3px solid #7ea6ff}
+
+/* v8 design pass */
+.bg{inset:0 0 -180px 0}
+h2,h2.splitw{line-height:1.2}
+.splitw .w{padding-bottom:.14em}
+.btn{contain:paint}
+.btn.primary::after{left:0;width:40%;transform:translateX(-180%) skewX(-20deg);animation:sweep2 4.5s ease-in-out infinite}
+@keyframes sweep2{0%,60%{transform:translateX(-180%) skewX(-20deg)}100%{transform:translateX(420%) skewX(-20deg)}}
+@media(prefers-reduced-motion:reduce){.btn.primary::after{animation:none;display:none}}
+.pr4{margin-bottom:26px!important}
+#process,#impact,#skills{background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.035) 14%,rgba(255,255,255,.035) 86%,rgba(255,255,255,0));border-top:0}
+@media(min-width:900px){
+ .stats{grid-template-columns:repeat(3,1fr)}
+ .skills{grid-template-columns:repeat(6,1fr)}
+ .skills>*{grid-column:span 2}
+ .skills>*:nth-child(n+4){grid-column:span 3}
+}
+.stats>*{display:flex;flex-direction:column}
+.prev{margin-top:14px;font-size:.84rem;color:var(--muted,#9fb0d0);letter-spacing:.01em}
+.prev b{color:var(--text);font-weight:600}
+.prev i{font-style:normal;opacity:.4;margin:0 .45em}
+.cform{display:grid;grid-template-columns:1fr 1.7fr;gap:14px 18px;align-items:start;max-width:860px;margin:22px auto 0;text-align:left}
+.cform label{display:block;margin-bottom:6px;text-align:left;font-size:.85rem;color:var(--muted,#9fb0d0)}
+.cform input,.cform textarea{width:100%;min-height:52px}
+.cform textarea{min-height:104px}
+.cform .btn{grid-column:1/-1;justify-self:center;min-width:260px}
+@media(max-width:700px){.cform{grid-template-columns:1fr}}
+@media print{header,.mbar,#rail,.bg,.grain,#tour,#pal,#toast{display:none!important}body{background:#fff;color:#000}h2,h1{color:#000;-webkit-text-fill-color:#000;background:none}}
+
+.btn.primary::after{display:none!important;animation:none!important}
+.btn.primary{background:linear-gradient(100deg,transparent 42%,rgba(255,255,255,.55) 50%,transparent 58%) no-repeat,var(--grad);background-size:250% 100%,100% 100%;background-position:130% 0,0 0;animation:sweep3 4.5s ease-in-out infinite}
+@keyframes sweep3{0%,60%{background-position:130% 0,0 0}100%{background-position:-30% 0,0 0}}
+@media(prefers-reduced-motion:reduce){.btn.primary{animation:none;background:var(--grad)}}
+.note{text-align:inherit}.cform+.note{text-align:center}
 </style>
 </head>
 <body>
@@ -585,6 +619,7 @@ nav ul a.on{color:var(--text)}
       </div>
     </div>
     <p class="built">Built in-house: AI Buddy on the LMS · an HRMS in 2 weeks · a contract platform in 3 weeks</p>
+    <p class="prev">18+ years across <b>Flatworld</b><i>/</i><b>Xiaomi</b><i>/</i><b>LG Electronics</b><i>/</i><b>Groupe SEB</b><i>/</i><b>Sony India</b></p>
   </div>
 </header>
 
@@ -1008,7 +1043,7 @@ nav ul a.on{color:var(--text)}
       <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a>
       <a class="btn" href="mailto:rahulmishrafinds@gmail.com">rahulmishrafinds@gmail.com</a>
       <button class="btn" id="copy-mail" type="button">Copy email</button>
-      <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">linkedin.com/in/rahulmishra121</a>
+      <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">LinkedIn profile</a>
     </div>
     <form class="frm cform" id="cform">
       <div><label for="cf-n">Your name</label><input id="cf-n" autocomplete="name"></div>
