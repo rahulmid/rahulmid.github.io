@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Mishra | Learning &amp; Development Leader</title>
+<meta name="description" content="Rahul Mishra: L&amp;D and Learning Operations leader with 18+ years across Cornerstone, Moodle, instructional design, national trainer networks and AI-enabled learning. Based in Bengaluru.">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:title" content="Rahul Mishra | Learning &amp; Development Leader">
+<meta property="og:description" content="18+ years in L&amp;D: learning operations, Cornerstone and Moodle, instructional design, national trainer networks, AI-enabled learning.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#101a2e; --card:#131f36; --line:#22314f;
+  --text:#e8edf6; --muted:#9aa8c2; --accent:#3dd6c3; --accent2:#7aa7ff;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:700;letter-spacing:.3px}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+@media(max-width:760px){nav ul{display:none}}
+/* hero */
+.hero{padding:96px 0 72px;background:radial-gradient(900px 400px at 85% -10%,rgba(61,214,195,.14),transparent 60%),radial-gradient(700px 380px at 0% 0%,rgba(122,167,255,.12),transparent 60%)}
+.eyebrow{color:var(--accent);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+h1{font-size:clamp(2.3rem,6vw,3.8rem);line-height:1.1;margin:14px 0 18px;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:680px;color:var(--muted);font-size:1.12rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--card);transition:.2s}
+.btn:hover{border-color:var(--accent);transform:translateY(-1px)}
+.btn.primary{background:var(--accent);color:#06211d;border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chip{font-size:.8rem;color:var(--muted);border:1px solid var(--line);padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.02)}
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;letter-spacing:-.01em;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:34px;max-width:640px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.stat b{display:block;font-size:2rem;color:var(--accent);letter-spacing:-.01em}
+.stat span{color:var(--muted);font-size:.92rem}
+/* about */
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:36px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.about p{color:#c7d1e5;margin-bottom:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.panel h3{font-size:1rem;margin-bottom:12px}
+.panel li{list-style:none;color:var(--muted);font-size:.93rem;padding:6px 0;border-bottom:1px dashed var(--line)}
+.panel li:last-child{border:0}
+/* timeline */
+.tl{position:relative;padding-left:26px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:30px}
+.job::before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job .when{color:var(--accent);font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.job h3{font-size:1.2rem;margin:2px 0}
+.job .org{color:var(--muted);font-size:.92rem;margin-bottom:8px}
+.job ul{padding-left:18px;color:#c7d1e5;font-size:.95rem}
+.job li{margin:4px 0}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.2s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin-bottom:8px;font-weight:600}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem}
+.card .res{margin-top:12px;color:var(--text);font-size:.9rem;border-top:1px dashed var(--line);padding-top:10px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skills .panel p{color:var(--muted);font-size:.92rem}
+/* contact */
+.contact{text-align:center}
+.contact .lead{margin:0 auto}
+.contact .cta{justify-content:center}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center;border-top:1px solid var(--line)}
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Rahul<span>.</span>Mishra</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Selected work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Learning &amp; Development · Learning Operations · Bengaluru</div>
+    <h1>I build learning that <em>runs well</em> and <em>moves the business</em>.</h1>
+    <p class="lead">L&amp;D leader with 18+ years across national trainer networks, Cornerstone and Moodle platforms, instructional design and AI-enabled learning. I've worked from the shop floor to the platform backend, so I know how learning actually gets delivered.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:rahulmishrafinds@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="#work">See selected work</a>
+    </div>
+    <div class="chips">
+      <span class="chip">Cornerstone implementation &amp; migration</span>
+      <span class="chip">Moodle LMS</span>
+      <span class="chip">Instructional design</span>
+      <span class="chip">AI-enabled learning</span>
+      <span class="chip">Trainer networks</span>
+      <span class="chip">Leadership development</span>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <h2>About</h2>
+      <p class="sub">Practitioner first, platform builder second.</p>
+      <p>I started on a BPO floor training voice and accent, then moved through Sony, Groupe SEB, LG and Xiaomi, building and leading frontline capability across thousands of stores and promoters. Today I run learning solutions at Flatworld Solutions, a global IT, BPO and AI services company.</p>
+      <p>I combine hands-on instructional design and facilitation with platform work: implementing and migrating Cornerstone, building a Moodle-based learning platform from scratch, and wrapping it with an AI learning assistant. I like turning learning data into decisions the business can act on.</p>
+    </div>
+    <div class="panel rv">
+      <h3>At a glance</h3>
+      <ul>
+        <li>18+ years in L&amp;D</li>
+        <li>Currently: Instructional Design Manager, Flatworld Solutions</li>
+        <li>PG Diploma in Instructional Design (SCDL, Symbiosis)</li>
+        <li>Certified Expert Facilitator · Google Project Management · Six Sigma Yellow Belt</li>
+        <li>Based in Bengaluru, India</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="wrap">
+    <h2 class="rv">Impact in numbers</h2>
+    <p class="sub rv">Figures from programmes I led or delivered. Each is a different measure and is described as such.</p>
+    <div class="stats">
+      <div class="stat rv"><b data-n="3500" data-suffix="">0</b><span>employees on the iThrive Moodle platform I built, across ~14 departments</span></div>
+      <div class="stat rv"><b>85–90%</b><span>course completion on iThrive</span></div>
+      <div class="stat rv"><b data-n="50" data-suffix="+">0</b><span>countries in the Cornerstone client environment I migrated (~3,500 users, ~170 courses)</span></div>
+      <div class="stat rv"><b>~98%</b><span>mandatory product-certification completion among Xiaomi promoters before launches</span></div>
+      <div class="stat rv"><b>~30%</b><span>training-cost reduction at LG (~USD 100K a year) by moving to digital delivery</span></div>
+      <div class="stat rv"><b>25%</b><span>cut in onboarding time after redesigning induction into a ~5-hour self-paced module</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="rv">Experience</h2>
+    <p class="sub rv">From frontline trainer to national learning leader to platform builder.</p>
+    <div class="tl">
+
+      <div class="job rv">
+        <div class="when">Jun 2021 – Present</div>
+        <h3>Instructional Design Manager, Learning Solutions</h3>
+        <div class="org">Flatworld Solutions · Bengaluru · Global IT, BPO and AI services</div>
+        <ul>
+          <li>Built and run the Moodle-based iThrive learning platform for ~3,500 employees, with 60+ courses at launch and 200+ learning assets over time.</li>
+          <li>Led the functional implementation and migration of a Cornerstone environment for a global client.</li>
+          <li>Created an AI learning assistant on top of the LMS, and led AIME, a CEO-sponsored AI literacy programme.</li>
+          <li>Developed first-time manager and Train-the-Trainer programmes, plus a 26-course project management pathway.</li>
+        </ul>
+      </div>
+
+      <div class="job rv">
+        <div class="when">Dec 2018 – Dec 2020</div>
+        <h3>National Training Manager, Learning &amp; Design</h3>
+        <div class="org">Xiaomi Technologies India</div>
+        <ul>
+          <li>Led ~25 direct reports and a governed network of 264 partner-hired in-store trainers supporting ~8,000 promoters.</li>
+          <li>Built product e-learning with mandatory certification, integrated with Xiaomi's apps via single sign-on.</li>
+        </ul>
+      </div>
+
+      <div class="job rv">
+        <div class="when">Jan 2018 – Oct 2018</div>
+        <h3>Regional Training Manager, Learning &amp; Design</h3>
+        <div class="org">LG Electronics India · North India</div>
+        <ul>
+          <li>Moved 700+ sales managers from classroom to digital learning and rolled out to ~12,500 promoters, cutting training cost by ~30%.</li>
+          <li>Certified 25+ subject-matter experts as trainers and onboarded partner teams to cascade learning locally.</li>
+        </ul>
+      </div>
+
+      <div class="job rv">
+        <div class="when">Feb 2016 – Jan 2018</div>
+        <h3>Training Manager, Learning &amp; Design</h3>
+        <div class="org">Groupe SEB India · National retail and service learning</div>
+        <ul>
+          <li>Built a nationwide team of 30–35 trainers supporting ~4,000 retail employees across multiple brands.</li>
+          <li>Led the Cornerstone LMS implementation and connected learning with sales data to guide promoter deployment.</li>
+          <li>Led launch-readiness learning for the Tefal India introduction.</li>
+        </ul>
+      </div>
+
+      <div class="job rv">
+        <div class="when">Jan 2013 – Jan 2016</div>
+        <h3>Senior Sales Trainer, Learning &amp; Design</h3>
+        <div class="org">Sony India · North India</div>
+        <ul>
+          <li>Selected Moodle and designed a learning solution inside the sales-tracking application, with 95–98% promoter completion of launch certifications.</li>
+          <li>Created a sales pitch and objection-handling approach that received CEO-level recognition.</li>
+          <li>Built SCORM product learning with Articulate Storyline, Powtoon and GoAnimate.</li>
+        </ul>
+      </div>
+
+      <div class="job rv">
+        <div class="when">Dec 2007 – Jan 2013</div>
+        <h3>Voice &amp; Accent Trainer / Customer Service Representative</h3>
+        <div class="org">Kairotic BPO Services · Dehradun</div>
+        <ul>
+          <li>Trained agents on US mortgage-collections calls, using call reviews to diagnose real communication gaps.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2 class="rv">Selected work</h2>
+    <p class="sub rv">Projects that show how I connect learning design, technology and business outcomes.</p>
+    <div class="grid">
+
+      <div class="card rv">
+        <span class="tag">AI + Learning</span>
+        <h3>AI Buddy: a learning assistant over the LMS</h3>
+        <p>A personal assistant that sits on top of the learning platform. It helps with course discovery, recommendations, assessment generation, progress tracking and workplace writing support. Built with Python, LangChain, RAG and ChromaDB, with a provider-abstraction layer so the underlying model can change.</p>
+        <div class="res">Deployed as a standard desktop widget across the employee environment.</div>
+      </div>
+
+      <div class="card rv">
+        <span class="tag">Platform</span>
+        <h3>iThrive: Moodle learning platform</h3>
+        <p>Designed and built the central learning environment without an external LMS vendor, including identity integration with Microsoft Entra ID. Covers induction, soft skills, project management, compliance and specialist business content.</p>
+        <div class="res">~3,500 learners · ~14 departments · 85–90% course completion.</div>
+      </div>
+
+      <div class="card rv">
+        <span class="tag">Implementation</span>
+        <h3>Cornerstone migration for a global client</h3>
+        <p>Owned the functional workstream: data mapping and cleanup, user and course structures, SSO and user-feed coordination, test migrations, UAT, go-live and post-launch support.</p>
+        <div class="res">~3,500 users · 50+ countries · ~170 courses · live ahead of schedule.</div>
+      </div>
+
+      <div class="card rv">
+        <span class="tag">Capability</span>
+        <h3>Project management programme with a 360° report</h3>
+        <p>A 26-course programme across four phased learning paths, backed by a 564-question assessment pool that produces an individual development report rather than a simple pass/fail.</p>
+        <div class="res">25 project managers completed all four phases, averaging above 85%.</div>
+      </div>
+
+      <div class="card rv">
+        <span class="tag">Automation</span>
+        <h3>In-house HRMS and AI contract platform</h3>
+        <p>Built an HRMS to replace an external people platform for ~3,500 employees, and an AI-powered contract lifecycle platform with clause review, comparison, approvals and e-signature with an audit trail.</p>
+        <div class="res">Reduced external-tool dependency and manual process effort.</div>
+      </div>
+
+      <div class="card rv">
+        <span class="tag">Culture</span>
+        <h3>AIME: AI For My Excellence</h3>
+        <p>CEO-sponsored AI literacy initiative that moves employees from isolated prompts to structured, contextual and responsible use of AI in daily work. Delivered twice monthly across three offices.</p>
+        <div class="res">Included facilitator onboarding and internal programme communications.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="rv">Skills &amp; credentials</h2>
+    <p class="sub rv">The toolkit behind the work.</p>
+    <div class="skills">
+      <div class="panel rv"><h3>Learning strategy &amp; leadership</h3><p>L&amp;D operating models, TNA and capability frameworks, first-time manager programmes, Train-the-Trainer, national trainer networks, vendor and stakeholder management.</p></div>
+      <div class="panel rv"><h3>Learning technology</h3><p>Cornerstone OnDemand, Moodle (design, administration, integration), SCORM, xAPI, assessments, certification and learning analytics.</p></div>
+      <div class="panel rv"><h3>Authoring &amp; media</h3><p>Articulate 360 (Storyline, Rise), Camtasia, Vyond, Powtoon, Synthesia, storyboarding and interactive video.</p></div>
+      <div class="panel rv"><h3>AI &amp; automation</h3><p>Claude, LangChain, RAG, embeddings, ChromaDB, Python, .NET Core, Moodle REST API, HR and workflow automation.</p></div>
+      <div class="panel rv"><h3>Credentials</h3><p>PG Diploma in Instructional Design (SCDL, Symbiosis, 2023) · B.Sc. Medical Microbiology · Certified Expert Facilitator · Google Project Management Specialization · Six Sigma Yellow Belt · CPTD (in progress)</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap rv">
+    <h2>Let's talk</h2>
+    <p class="lead">I'm open to senior learning operations and L&amp;D leadership roles. If you're building or running learning at scale, I'd like to hear about it.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:rahulmishrafinds@gmail.com">rahulmishrafinds@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">linkedin.com/in/rahulmishra121</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Rahul Mishra · Bengaluru, India</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+var rv = document.querySelectorAll('.rv');
+if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      var n = e.target.querySelector('[data-n]');
+      if (n) count(n);
+      io.unobserve(e.target);
+    });
+  }, { threshold: .15 });
+  rv.forEach(function (el) { io.observe(el); });
+} else {
+  rv.forEach(function (el) { el.classList.add('in'); var n = el.querySelector('[data-n]'); if (n) n.textContent = Number(n.dataset.n).toLocaleString('en-IN') + (n.dataset.suffix || ''); });
+}
+function count(el) {
+  var end = +el.dataset.n, suf = el.dataset.suffix || '', t0 = null, dur = 1200;
+  function step(t) {
+    if (!t0) t0 = t;
+    var p = Math.min((t - t0) / dur, 1);
+    el.textContent = Math.round(end * p).toLocaleString('en-IN') + (p === 1 ? suf : '');
+    if (p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+</script>
+</body>
+</html>
