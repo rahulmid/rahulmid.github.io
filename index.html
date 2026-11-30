@@ -425,6 +425,7 @@ section,.demo{scroll-margin-top:76px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #7ea6ff;outline-offset:3px;border-radius:8px}
 h1 em,.hero h1 em{background:none!important;-webkit-text-fill-color:currentColor!important;color:#6ff0dc!important;animation:none!important}
 button.btn{font:inherit;cursor:pointer}
+button.btn:not(.primary){color:var(--text)}
 .built{margin-top:22px;color:#c7d1e5;font-size:.95rem}
 .linkbtn{background:none;border:0;color:var(--accent);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
 .nav-toggle{display:none;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);font:inherit;border-radius:10px;padding:8px 14px;min-height:44px;cursor:pointer}
@@ -461,6 +462,61 @@ details.more[open] summary{background:rgba(67,224,203,.12)}
   .hero{padding:64px 0 48px}
 }
 @media(prefers-reduced-data:reduce){.o,.grain{display:none}}
+
+/* ---- v7: interaction layer ---- */
+.btn[type=submit],.cform .btn{color:var(--text)}
+.sub{line-height:1.7}
+.linkbtn{line-height:inherit;min-height:0!important;display:inline;padding:0!important}
+.hero h1{font-size:clamp(2.2rem,5vw,3.3rem)}
+.hv{display:none}
+@media(min-width:1100px){
+  .hero .wrap>*:not(.hv){max-width:590px}
+  .hv{display:block;position:absolute;right:24px;top:6px;width:340px;perspective:900px}
+}
+.hv-in{border-radius:22px;padding:16px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(150deg,rgba(255,255,255,.1),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 30px 80px -30px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.18);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.hv-top{display:flex;gap:6px;align-items:center;margin-bottom:12px;font-size:.8rem;color:var(--muted)}
+.hv-top i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.22)}.hv-top span{margin-left:8px;letter-spacing:.06em;text-transform:uppercase}
+.hv-steps{list-style:none;display:grid;gap:8px}
+.hv-steps li{padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);opacity:.45;transition:opacity .4s,border-color .4s,background .4s,transform .4s;font-size:.875rem}
+.hv-steps li b{display:block;font-size:.875rem;color:#dbe4f6}.hv-steps li span{color:var(--muted);font-size:.875rem;line-height:1.4;display:block;margin-top:2px}
+.hv-steps li.done{opacity:.85}.hv-steps li.done b::after{content:" \2713";color:#43e0cb}
+.hv-steps li.act{opacity:1;border-color:rgba(67,224,203,.7);background:rgba(67,224,203,.1);transform:translateX(-4px)}
+.hv-bar{height:4px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:12px;overflow:hidden}.hv-bar i{display:block;height:100%;width:0;background:var(--grad);transition:width .5s}
+.kbtn{display:none;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted);font:inherit;font-size:.875rem;border-radius:999px;padding:6px 12px;cursor:pointer;margin-left:auto;margin-right:18px}
+.kbtn:hover{color:var(--text);border-color:rgba(67,224,203,.5)}
+kbd,.k2{font:inherit;font-size:.8rem;border:1px solid var(--line);border-radius:6px;padding:1px 6px;background:rgba(255,255,255,.06);color:#c7d1e5}
+@media(min-width:761px){.kbtn{display:inline-flex}}
+.hint2{color:var(--muted);font-size:.875rem;margin-left:10px}
+.labtools{margin:-6px 0 14px}
+@media(max-width:760px){.hint2{display:none}}
+/* rail */
+.rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:30;display:none;flex-direction:column;gap:6px}
+@media(min-width:1280px){.rail{display:flex}}
+.rail a{position:relative;display:flex;align-items:center;justify-content:flex-end;width:44px;height:26px}
+.rail a i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.25);transition:transform .25s,background .25s}
+.rail a span{position:absolute;right:34px;white-space:nowrap;font-size:.8rem;padding:3px 10px;border-radius:999px;background:rgba(11,18,32,.92);border:1px solid var(--line);opacity:0;transform:translateX(6px);pointer-events:none;transition:.2s}
+.rail a:hover span,.rail a:focus-visible span{opacity:1;transform:none}
+.rail a.on i{background:var(--accent);transform:scale(1.6);box-shadow:0 0 14px rgba(67,224,203,.8)}
+nav ul a.on{color:var(--text)}
+/* heading word reveal */
+.js h2.splitw{background:none;-webkit-text-fill-color:initial;color:inherit}
+.js h2.splitw .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-right:0}
+.js h2.splitw .w>span{display:inline-block;transform:translateY(110%);transition:transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--k)*70ms);background:linear-gradient(180deg,#fff,#aebbdc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.js h2.splitw.in .w>span{transform:none}
+/* rhythm */
+#process,#impact,#skills{background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0) 60%);border-top:1px solid rgba(255,255,255,.06)}
+/* toast + palette */
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);z-index:90;background:rgba(11,18,32,.96);border:1px solid rgba(67,224,203,.6);border-radius:999px;padding:10px 18px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+#pal{position:fixed;inset:0;z-index:95;display:flex;align-items:flex-start;justify-content:center;padding:12vh 16px 16px;background:rgba(4,8,16,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pal-box{width:min(620px,100%);border-radius:20px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(160deg,rgba(24,36,64,.98),rgba(11,18,32,.98));box-shadow:0 40px 100px rgba(0,0,0,.6);overflow:hidden}
+#pal-in{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--text);font:inherit;font-size:1.05rem;padding:18px 20px;min-height:56px;outline:none}
+#pal-list{list-style:none;max-height:min(50vh,380px);overflow:auto;padding:8px}
+#pal-list li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;cursor:pointer;min-height:44px}
+#pal-list li small{color:var(--muted);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+#pal-list li[aria-selected=true]{background:rgba(67,224,203,.14);outline:1px solid rgba(67,224,203,.4)}
+.pal-hint{padding:10px 20px;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line)}
+.tw[tabindex]:focus-visible{outline:3px solid #7ea6ff}
 </style>
 </head>
 <body>
@@ -490,6 +546,7 @@ details.more[open] summary{background:rgba(67,224,203,.12)}
   <div class="wrap">
     <a class="logo" href="#top">Rahul<span>.</span>Mishra</a>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">Menu</button>
+    <button class="kbtn" id="pal-open" type="button" aria-label="Open quick navigation">Jump <kbd id="kbd">Ctrl K</kbd></button>
     <ul id="nav-links">
       <li><a href="#builder">AI builder</a></li>
       <li><a href="#process">How I work</a></li>
@@ -512,6 +569,19 @@ details.more[open] summary{background:rgba(67,224,203,.12)}
     <div class="cta">
       <button class="btn primary" id="tour-start" type="button">Take the 5-minute tour</button>
       <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
+    <div class="hv" aria-hidden="true">
+      <div class="hv-in" id="hv">
+        <div class="hv-top"><i></i><i></i><i></i><span>Approval flow · sample</span></div>
+        <ol class="hv-steps">
+          <li><b>1 · Request</b><span>“I need VPN access for the Pune project”</span></li>
+          <li><b>2 · Guardrails</b><span>Attack scan clear · personal data masked</span></li>
+          <li><b>3 · AI drafts</b><span>From approved source KB-03 · proposal only</span></li>
+          <li><b>4 · Human decides</b><span>Approver reads the evidence and gives a reason</span></li>
+          <li><b>5 · Logged</b><span>Who, what, when. Reversible.</span></li>
+        </ol>
+        <div class="hv-bar"><i></i></div>
+      </div>
     </div>
     <p class="built">Built in-house: AI Buddy on the LMS · an HRMS in 2 weeks · a contract platform in 3 weeks</p>
   </div>
@@ -636,6 +706,7 @@ details.more[open] summary{background:rgba(67,224,203,.12)}
     <h2 class="rv">Demo lab: working tools</h2>
     <p class="sub rv">Pick one. Everything runs in your browser on sample data, not real employee or client data. Not sure where to start? <button class="linkbtn" id="tour-start2" type="button">Take the 5-minute tour</button></p>
     <div class="labnav rv" id="labnav"><div class="lg"><span>AI builder</span><button type="button" class="pill" data-d="d-cop" aria-pressed="false">Copilot and approvals</button><button type="button" class="pill" data-d="d-guard" aria-pressed="false">Security guardrails</button><button type="button" class="pill" data-d="d-tri" aria-pressed="false">Train, support or automate?</button><button type="button" class="pill" data-d="d-roi" aria-pressed="false">Time and cost freed</button></div><div class="lg"><span>Learning design</span><button type="button" class="pill" data-d="d-planner" aria-pressed="false">Solution planner</button><button type="button" class="pill" data-d="d-plan" aria-pressed="false">First 90 days</button><button type="button" class="pill" data-d="d-calc" aria-pressed="false">Training cost estimator</button><button type="button" class="pill" data-d="d-disc" aria-pressed="false">DISC assessment</button><button type="button" class="pill" data-d="d-pm" aria-pressed="false">PM skills programme</button></div><div class="lg"><span>Platforms and data</span><button type="button" class="pill" data-d="d-ai" aria-pressed="false">AI Buddy</button><button type="button" class="pill" data-d="d-rep" aria-pressed="false">Report builder</button><button type="button" class="pill" data-d="d-hr" aria-pressed="false">HRMS</button><button type="button" class="pill" data-d="d-suite" aria-pressed="false">CLM, journey and 360°</button></div></div>
+    <div class="labtools rv"><button class="linkbtn" id="lab-copy" type="button">Copy link to this demo</button> <span class="hint2">Press <kbd class="k2">Ctrl K</kbd> to jump to any demo.</span></div>
     <div id="labbody">
     <div class="demo rv" id="d-cop">
       <h3>Workflow copilot with a human approval queue <span class="badge">Live</span></h3>
@@ -935,6 +1006,7 @@ details.more[open] summary{background:rgba(67,224,203,.12)}
       <a class="btn primary" href="mailto:rahulmishrafinds@gmail.com?subject=20-minute%20intro%20call&amp;body=Hi%20Rahul%2C%0A%0AI%27d%20like%2020%20minutes%20to%20talk%20about%3A%0A">Book 20 minutes</a>
       <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a>
       <a class="btn" href="mailto:rahulmishrafinds@gmail.com">rahulmishrafinds@gmail.com</a>
+      <button class="btn" id="copy-mail" type="button">Copy email</button>
       <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">linkedin.com/in/rahulmishra121</a>
     </div>
     <form class="frm cform" id="cform">
@@ -949,10 +1021,20 @@ details.more[open] summary{background:rgba(67,224,203,.12)}
 </main>
 <footer>© <span id="yr"></span> Rahul Mishra · Bengaluru, India · <a href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener" style="text-decoration:underline">CV (PDF)</a> · <a href="mailto:rahulmishrafinds@gmail.com" style="text-decoration:underline">Email</a> · <a href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener" style="text-decoration:underline">LinkedIn</a></footer>
 
-<div class="mbar" aria-label="Quick actions"><a class="btn primary" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">CV</a><a class="btn" href="mailto:rahulmishrafinds@gmail.com">Email</a><a class="btn" href="#lab">Demos</a></div>
+<div class="mbar" role="region" aria-label="Quick actions"><a class="btn primary" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">CV</a><a class="btn" href="mailto:rahulmishrafinds@gmail.com">Email</a><a class="btn" href="#lab">Demos</a></div>
 <div id="tour" role="dialog" aria-label="Guided tour" hidden>
   <div class="tt"><b id="tour-n"></b><p id="tour-t"></p></div>
   <div class="tb"><button type="button" class="pill" id="tour-b">Back</button><button type="button" class="pill on" id="tour-x">Next</button><button type="button" class="pill" id="tour-e" aria-label="End tour">End</button></div>
+</div>
+
+<div class="rail" id="rail" role="navigation" aria-label="Sections"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="pal" role="dialog" aria-modal="true" aria-label="Quick navigation" hidden>
+  <div class="pal-box">
+    <input id="pal-in" type="text" placeholder="Jump to a section, demo or action" autocomplete="off" aria-controls="pal-list" aria-label="Search sections, demos and actions">
+    <ul id="pal-list" role="listbox" aria-label="Results"></ul>
+    <p class="pal-hint">Up and down to move · Enter to open · Esc to close</p>
+  </div>
 </div>
 
 <script>
@@ -1203,16 +1285,6 @@ var PLANS = {
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
   var links = {};
   Array.prototype.forEach.call(document.querySelectorAll('nav ul a'), function (a) { links[a.getAttribute('href')] = a; });
-  if ('IntersectionObserver' in window) {
-    var so = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        Object.keys(links).forEach(function (k) { links[k].classList.remove('on'); });
-        var a = links['#' + e.target.id]; if (a) a.classList.add('on');
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    Array.prototype.forEach.call(document.querySelectorAll('section[id]'), function (x) { so.observe(x); });
-  }
 
   /* marquee loop */
   var tr = document.querySelector('.marq .track');
@@ -1752,7 +1824,7 @@ var PLANS = {
   }
   var body = $('labbody'); if (!body) return;
   var demos = Array.prototype.slice.call(body.querySelectorAll(':scope > .demo'));
-  var btns = Array.prototype.slice.call(document.querySelectorAll('#labnav button'));
+  var btns = Array.prototype.slice.call(document.querySelectorAll('#labnav button[data-d]'));
   function show(id) {
     var found = false;
     demos.forEach(function (d) { var on = d.id === id; d.hidden = !on; if (on) { found = true; d.classList.add('in'); } });
@@ -1760,7 +1832,7 @@ var PLANS = {
     return found;
   }
   show('d-cop');
-  $('labnav').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) show(b.dataset.d); });
+  $('labnav').addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) show(b.dataset.d); });
   document.addEventListener('click', function (e) { var a = e.target.closest('[data-lab]'); if (a) show(a.dataset.lab); });
   if (location.hash && /^#d-/.test(location.hash) && show(location.hash.slice(1))) setTimeout(function () { $('lab').scrollIntoView(); }, 50);
 
@@ -1798,6 +1870,120 @@ var PLANS = {
     var sub = encodeURIComponent('20-minute intro call' + (n ? ' with ' + n : ''));
     var bd = encodeURIComponent('Hi Rahul,\n\nThe problem I would like to talk about:\n' + (p || '(please describe)') + '\n\n' + (n ? 'Regards,\n' + n : ''));
     location.href = 'mailto:rahulmishrafinds@gmail.com?subject=' + sub + '&body=' + bd;
+  });
+})();
+
+
+/* ---------- v7: interaction layer ---------- */
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var MAIL = 'rahulmishrafinds@gmail.com';
+  var toastT;
+  function toast(t) { var e = $('toast'); e.textContent = t; e.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { e.classList.remove('on'); }, 2200); }
+  function copy(text, msg) {
+    var done = function () { toast(msg); }, fail = function () { toast('Copy was blocked. Select it manually.'); };
+    try { navigator.clipboard.writeText(text).then(done, fail); } catch (e) { fail(); }
+  }
+
+  /* table wrappers: keyboard scrollable regions */
+  Array.prototype.forEach.call(document.querySelectorAll('.tw'), function (t) {
+    t.setAttribute('tabindex', '0'); t.setAttribute('role', 'region');
+    var h = t.parentNode.querySelector('h3'); t.setAttribute('aria-label', (h ? h.textContent.replace(/\s+/g, ' ').trim() : 'Data') + ' table');
+  });
+
+  /* hero approval flow */
+  var hv = $('hv');
+  if (hv) {
+    var li = hv.querySelectorAll('li'), bar = hv.querySelector('.hv-bar i'), n = 0, timer = 0, vis = true;
+    var paint = function (k) { Array.prototype.forEach.call(li, function (x, j) { x.classList.toggle('done', j < k); x.classList.toggle('act', j === k); }); bar.style.width = Math.min((k + 1) / li.length * 100, 100) + '%'; };
+    if (reduce) { Array.prototype.forEach.call(li, function (x) { x.classList.add('done'); }); bar.style.width = '100%'; }
+    else {
+      var tick = function () { if (vis && !document.hidden) { paint(n); n = (n + 1) % (li.length + 1); if (n === 0) { Array.prototype.forEach.call(li, function (x) { x.classList.remove('done', 'act'); }); } } timer = setTimeout(tick, n === 0 ? 2300 : 1500); };
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { vis = es[0].isIntersecting; }).observe(hv);
+      setTimeout(tick, 2800);
+      if (fine) {
+        document.querySelector('.hero').addEventListener('mousemove', function (e) { var r = hv.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; hv.style.setProperty('--ry', (x * 8).toFixed(2) + 'deg'); hv.style.setProperty('--rx', (-y * 8).toFixed(2) + 'deg'); }, { passive: true });
+        document.querySelector('.hero').addEventListener('mouseleave', function () { hv.style.setProperty('--ry', '0deg'); hv.style.setProperty('--rx', '0deg'); });
+      }
+    }
+  }
+
+  /* heading word reveal */
+  if (!reduce) Array.prototype.forEach.call(document.querySelectorAll('section h2.rv'), function (h) {
+    if (h.children.length) return;
+    var words = h.textContent.trim().split(/\s+/); h.setAttribute('aria-label', h.textContent.trim());
+    h.innerHTML = words.map(function (w, k) { return '<span class="w" aria-hidden="true"><span style="--k:' + k + '">' + w.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</span></span>'; }).join(' ');
+    h.classList.add('splitw');
+  });
+
+  /* section spy: nav links + rail */
+  var SEC = [['about', 'About'], ['builder', 'AI builder'], ['process', 'How I work'], ['proof', 'Proof'], ['impact', 'Impact'], ['lab', 'Demo lab'], ['experience', 'Experience'], ['skills', 'Skills'], ['contact', 'Contact']];
+  var rail = $('rail');
+  rail.innerHTML = SEC.map(function (x) { return '<a href="#' + x[0] + '" aria-label="' + x[1] + '"><span>' + x[1] + '</span><i></i></a>'; }).join('');
+  var navA = {}; Array.prototype.forEach.call(document.querySelectorAll('nav ul a'), function (a) { navA[a.getAttribute('href')] = a; });
+  var railA = rail.querySelectorAll('a'), bgEl = document.querySelector('.bg'), tk = false;
+  function spy() {
+    tk = false;
+    var cur = '', y = 140;
+    SEC.forEach(function (x) { var e = $(x[0]); if (e && e.getBoundingClientRect().top <= y) cur = x[0]; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) cur = 'contact';
+    Object.keys(navA).forEach(function (k) { navA[k].classList.toggle('on', k === '#' + cur || (cur === 'impact' && k === '#proof')); });
+    Array.prototype.forEach.call(railA, function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + cur); });
+    if (bgEl && !reduce) bgEl.style.transform = 'translate3d(0,' + (-Math.min(scrollY * .06, 120)).toFixed(1) + 'px,0)';
+  }
+  addEventListener('scroll', function () { if (!tk) { tk = true; requestAnimationFrame(spy); } }, { passive: true }); spy();
+
+  /* demo deep links */
+  var lb = $('labnav');
+  lb.addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) try { history.replaceState(null, '', '#' + b.dataset.d); } catch (x) {} });
+  $('lab-copy').addEventListener('click', function () {
+    var cur = lb.querySelector('button[aria-pressed=true]'); var id = cur ? cur.dataset.d : 'd-cop';
+    copy(location.href.split('#')[0] + '#' + id, 'Link to this demo copied');
+  });
+  $('copy-mail').addEventListener('click', function () { copy(MAIL, 'Email address copied'); });
+
+  /* command palette */
+  var mac = /Mac|iPhone|iPad/.test(navigator.platform || ''); var kk = mac ? '⌘ K' : 'Ctrl K';
+  $('kbd').textContent = kk; Array.prototype.forEach.call(document.querySelectorAll('.k2'), function (k) { k.textContent = kk; });
+  var items = [];
+  SEC.forEach(function (x) { items.push({ t: x[1], g: 'Section', f: function () { $(x[0]).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); } }); });
+  Array.prototype.forEach.call(lb.querySelectorAll('button[data-d]'), function (b) {
+    items.push({ t: b.textContent, g: 'Demo', f: function () { b.click(); setTimeout(function () { $(b.dataset.d).scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }, 40); } });
+  });
+  items.push({ t: 'Take the 5-minute tour', g: 'Action', f: function () { $('tour-start').click(); } });
+  items.push({ t: 'Download CV (PDF)', g: 'Action', f: function () { window.open('Rahul_Mishra_CV.pdf', '_blank', 'noopener'); } });
+  items.push({ t: 'Copy email address', g: 'Action', f: function () { copy(MAIL, 'Email address copied'); } });
+  items.push({ t: 'Open LinkedIn', g: 'Action', f: function () { window.open('https://www.linkedin.com/in/rahulmishra121', '_blank', 'noopener'); } });
+  var pal = $('pal'), pin = $('pal-in'), pl = $('pal-list'), sel = 0, shown = [], prev = null;
+  function draw() {
+    var q = pin.value.toLowerCase().split(/\s+/).filter(Boolean);
+    shown = items.filter(function (it) { var h = (it.t + ' ' + it.g).toLowerCase(); return q.every(function (w) { return h.indexOf(w) > -1; }); });
+    if (sel >= shown.length) sel = 0;
+    pl.innerHTML = shown.length ? shown.map(function (it, i) { return '<li role="option" id="po' + i + '" data-i="' + i + '" aria-selected="' + (i === sel) + '"><span>' + it.t.replace(/&/g, '&amp;') + '</span><small>' + it.g + '</small></li>'; }).join('') : '<li aria-selected="false">No match</li>';
+    pin.setAttribute('aria-activedescendant', shown.length ? 'po' + sel : '');
+    var a = pl.querySelector('[aria-selected=true]'); if (a && a.scrollIntoView) a.scrollIntoView({ block: 'nearest' });
+  }
+  function open() { prev = document.activeElement; pal.hidden = false; pin.value = ''; sel = 0; draw(); pin.focus(); document.body.style.overflow = 'hidden'; }
+  function close() { pal.hidden = true; document.body.style.overflow = ''; if (prev && prev.focus) prev.focus(); }
+  function run(i) { var it = shown[i]; if (!it) return; close(); setTimeout(it.f, 60); }
+  $('pal-open').addEventListener('click', open);
+  pin.addEventListener('input', function () { sel = 0; draw(); });
+  pl.addEventListener('click', function (e) { var l = e.target.closest('li[data-i]'); if (l) run(+l.dataset.i); });
+  pl.addEventListener('mousemove', function (e) { var l = e.target.closest('li[data-i]'); if (l && +l.dataset.i !== sel) { sel = +l.dataset.i; draw(); } });
+  pal.addEventListener('mousedown', function (e) { if (e.target === pal) close(); });
+  pal.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { e.preventDefault(); close(); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); sel = (sel + 1) % Math.max(shown.length, 1); draw(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); sel = (sel - 1 + shown.length) % Math.max(shown.length, 1); draw(); }
+    else if (e.key === 'Enter') { e.preventDefault(); run(sel); }
+    else if (e.key === 'Tab') { e.preventDefault(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    var tag = (e.target.tagName || '').toLowerCase(), typing = tag === 'input' || tag === 'textarea' || tag === 'select';
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); pal.hidden ? open() : close(); }
+    else if (e.key === '/' && !typing && pal.hidden) { e.preventDefault(); open(); }
   });
 })();
 
