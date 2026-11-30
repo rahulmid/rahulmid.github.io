@@ -83,9 +83,9 @@ h2{font-size:1.9rem;letter-spacing:-.01em;margin-bottom:8px}
 .contact .cta{justify-content:center}
 footer{padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center;border-top:1px solid var(--line)}
 /* reveal */
-.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -151,9 +151,9 @@ footer{padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center;bord
     <h2 class="rv">Impact in numbers</h2>
     <p class="sub rv">Figures from programmes I led or delivered. Each is a different measure and is described as such.</p>
     <div class="stats">
-      <div class="stat rv"><b data-n="3500" data-suffix="">0</b><span>employees on the iThrive Moodle platform I built, across ~14 departments</span></div>
+      <div class="stat rv"><b data-n="3500" data-suffix="">3,500</b><span>employees on the iThrive Moodle platform I built, across ~14 departments</span></div>
       <div class="stat rv"><b>85–90%</b><span>course completion on iThrive</span></div>
-      <div class="stat rv"><b data-n="50" data-suffix="+">0</b><span>countries in the Cornerstone client environment I migrated (~3,500 users, ~170 courses)</span></div>
+      <div class="stat rv"><b data-n="50" data-suffix="+">50+</b><span>countries in the Cornerstone client environment I migrated (~3,500 users, ~170 courses)</span></div>
       <div class="stat rv"><b>~98%</b><span>mandatory product-certification completion among Xiaomi promoters before launches</span></div>
       <div class="stat rv"><b>~30%</b><span>training-cost reduction at LG (~USD 100K a year) by moving to digital delivery</span></div>
       <div class="stat rv"><b>25%</b><span>cut in onboarding time after redesigning induction into a ~5-hour self-paced module</span></div>
@@ -314,6 +314,7 @@ footer{padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center;bord
 <footer>© <span id="yr"></span> Rahul Mishra · Bengaluru, India</footer>
 
 <script>
+document.documentElement.classList.add('js');
 document.getElementById('yr').textContent = new Date().getFullYear();
 var rv = document.querySelectorAll('.rv');
 if ('IntersectionObserver' in window) {
