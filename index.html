@@ -148,6 +148,47 @@ tr:last-child td{border:0}
 .proofline b{color:var(--accent)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
 
+
+/* platform previews */
+.sp{display:none}.sp.on{display:block}
+.board{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:10px;overflow-x:auto;padding-bottom:6px;margin-bottom:16px}
+.colm{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:150px}
+.colm h5{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between}
+.colm h5 em{font-style:normal;color:var(--accent)}
+.cand{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:10px;padding:9px 10px;margin-bottom:8px;font-size:.85rem}
+.cand b{display:block}.cand span{display:block;color:var(--muted);font-size:.78rem;margin-bottom:6px}
+.cand .ok{color:var(--accent);margin:0}
+.mv{cursor:pointer;font:inherit;font-size:.76rem;color:var(--text);background:rgba(126,166,255,.14);border:1px solid rgba(126,166,255,.4);padding:4px 10px;border-radius:999px;margin-right:6px}
+.mv:hover{background:rgba(126,166,255,.28)}
+.mv.y{background:rgba(67,224,203,.15);border-color:rgba(67,224,203,.5)}
+.mv.n{background:rgba(255,122,122,.12);border-color:rgba(255,122,122,.45)}
+.ap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;background:rgba(255,255,255,.035);font-size:.88rem}
+.ap span{display:block;color:var(--muted);font-size:.78rem}
+.sub2{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px;font-weight:600}
+.cl{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;background:rgba(255,255,255,.035);font-size:.9rem}
+.cl h5{font-size:.82rem;color:var(--accent2);margin-bottom:4px}
+.cl .sg{margin-top:8px;font-size:.84rem;color:#c7d1e5}
+.rk{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:99px;margin-right:6px;font-weight:700}
+.rk.high{background:rgba(255,122,122,.16);color:#ff9a9a}.rk.med{background:rgba(255,190,90,.16);color:#ffc878}.rk.low{background:rgba(67,224,203,.14);color:var(--accent)}
+.cl.hl-high{border-color:rgba(255,122,122,.5)}.cl.hl-med{border-color:rgba(255,190,90,.45)}
+.cl del{color:#ff9a9a}.cl ins{color:var(--accent);text-decoration:none}
+.cstp{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 14px}
+.cstp i{font-style:normal;font-size:.78rem;padding:6px 12px;border-radius:99px;border:1px solid var(--line);color:var(--muted);background:rgba(255,255,255,.04)}
+.cstp i.done{border-color:rgba(67,224,203,.6);color:var(--accent);background:rgba(67,224,203,.1)}
+.cstp i.cur{border-color:var(--accent2);color:var(--text);background:rgba(126,166,255,.18)}
+.log{font-size:.8rem;color:var(--muted);margin-top:10px}.log li{margin-left:16px;margin-bottom:4px}
+.jr{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.jr button{cursor:pointer;font:inherit;font-size:.82rem;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:8px 14px;border-radius:99px}
+.jr button.on{color:var(--text);border-color:var(--accent);background:linear-gradient(120deg,rgba(67,224,203,.18),rgba(126,166,255,.18))}
+.jr button.dn{color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.row{display:grid;grid-template-columns:150px 1fr 40px;gap:10px;align-items:center;font-size:.84rem;margin:5px 0}
+.row .bar{margin:0}
+.q{margin-bottom:12px;font-size:.9rem}.q b{display:block;margin-bottom:6px}
+.q label{display:flex;gap:8px;align-items:center;font-size:.86rem;color:#c7d1e5;margin:4px 0;cursor:pointer}
+.q input{width:auto}
+
 /* reveal */
 .js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
 .js .rv.in{opacity:1;transform:none}
@@ -292,6 +333,30 @@ input,select,textarea{background:rgba(255,255,255,.05);border-color:rgba(255,255
 footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));border-top:0}
 @media(prefers-reduced-motion:reduce){.o,.track,h1 em,.fl,.btn.primary::after,.caret{animation:none}.js .hl{opacity:1;transform:none}#intro{display:none!important}}
 
+
+/* hrms demo */
+.kan{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kcol{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:10px;min-height:150px}
+.kcol h5{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin-bottom:8px}
+.kc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:9px 10px;margin-bottom:8px;font-size:.82rem;animation:pop .35s ease}
+.kc small{display:block;color:var(--muted);font-size:.72rem}
+.kc button,.mini{margin-top:6px;cursor:pointer;font:inherit;font-size:.75rem;color:var(--accent);background:none;border:1px solid rgba(67,224,203,.45);border-radius:999px;padding:3px 10px}
+.kc button:hover,.mini:hover{background:rgba(67,224,203,.12)}
+@keyframes pop{from{opacity:0;transform:scale(.94)}}
+.ai{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:11px 14px;margin-bottom:8px;border:1px solid rgba(255,255,255,.09);border-radius:12px;background:rgba(255,255,255,.035);font-size:.9rem}
+.ai small{display:block;color:var(--muted);font-size:.76rem}
+.ai .acts2{display:flex;gap:6px;align-items:center}
+.mini.no{color:#ff9a9a;border-color:rgba(255,122,122,.45)}
+.mini.no:hover{background:rgba(255,122,122,.1)}
+.chk{display:flex;gap:10px;align-items:center;padding:9px 12px;margin-bottom:6px;border:1px solid rgba(255,255,255,.09);border-radius:10px;background:rgba(255,255,255,.035);cursor:pointer;font-size:.9rem}
+.chk input{width:auto;accent-color:#43e0cb}
+.chk.done span{color:var(--muted);text-decoration:line-through}
+.stp{display:flex;gap:10px;align-items:center;padding:8px 0;color:var(--muted);font-size:.9rem}
+.stp i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:.7rem;flex:none}
+.stp.on{color:var(--text)}
+.stp.on i{background:var(--grad);color:#04131a;border-color:transparent}
+.toast{margin-top:12px;font-size:.85rem;color:var(--accent);min-height:1.2em}
+.cvlink{color:var(--accent)!important}
 </style>
 </head>
 <body>
@@ -326,6 +391,7 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
       <li><a href="#impact">Impact</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><a class="cvlink" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">CV</a></li>
     </ul>
   </div>
 </nav>
@@ -339,6 +405,7 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
     <div class="cta">
       <a class="btn primary" href="#demos">Try the demos</a>
       <a class="btn" href="#proof">See the proof</a>
+      <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV</a>
       <a class="btn" href="mailto:rahulmishrafinds@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">LinkedIn</a>
     </div>
@@ -388,6 +455,20 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
         <li>Certified Expert Facilitator · Google Project Management · Six Sigma Yellow Belt</li>
         <li>Based in Bengaluru, India</li>
       </ul>
+    </div>
+
+    <div class="demo rv" id="d-hr">
+      <h3>iPeople360: in-house HRMS &amp; talent suite <span class="badge">Simulated</span></h3>
+      <p class="why">I built this HRMS in-house to replace an external people platform. It is live in production, and every module here works for the real organisation. This demo replays the main flows with sample people so you can click through them.</p>
+      <div class="pills" id="hr-tabs">
+        <button class="pill on" data-t="hire">Hiring pipeline</button>
+        <button class="pill" data-t="appr">Approvals</button>
+        <button class="pill" data-t="onb">Onboarding &amp; exit</button>
+        <button class="pill" data-t="pay">Payroll run</button>
+      </div>
+      <div id="hr-body"></div>
+      <div class="toast" id="hr-toast" aria-live="polite"></div>
+      <p class="note">All names, requisitions and counts are made up. The real suite covers requisitions, candidate pipeline, approvals, onboarding, exit management and payroll runs, with email delivery and management reporting.</p>
     </div>
   </div>
 </section>
@@ -574,6 +655,54 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
       <div class="tw"><table><thead><tr id="rep-h"></tr></thead><tbody id="rep-b"></tbody></table></div>
       <p class="note">Sample learners and figures. The real builder runs SQL against the LMS database.</p>
     </div>
+
+    <div class="demo rv" id="d-suite">
+      <h3>More platforms I built: working previews <span class="badge">Simulated</span></h3>
+      <p class="why">Click through previews of the AI contract platform, the learning-journey assistant and the assessment tools. People, contracts and scores are made up.</p>
+      <div class="pills" id="suite-tabs">
+        <button class="pill on" data-t="clm">AI contract platform</button>
+        <button class="pill" data-t="journey">Learning-journey assistant</button>
+        <button class="pill" data-t="assess">Assessments &amp; DISC</button>
+      </div>
+
+      <div class="sp on" id="sp-clm">
+        <div class="pills"><button class="pill" data-c="review">1. Run AI review</button><button class="pill" data-c="extract">2. Extract key terms</button><button class="pill" data-c="compare">3. Compare with previous version</button></div>
+        <div id="clm-sum" class="proofline" style="display:none"></div>
+        <div id="clm-clauses" style="margin-top:12px"></div>
+        <div id="clm-terms"></div>
+        <p class="sub2">Approval and e-signature</p>
+        <div class="cstp" id="clm-steps"></div>
+        <div id="clm-act"></div>
+        <ul class="log" id="clm-log"></ul>
+        <p class="note">The real platform drafts and reviews contracts, flags risky clauses, extracts terms, compares versions, runs approvals and e-signature (signer authentication, OTP, timestamps and an audit trail of who signed, when and which version), and monitors renewals and expiry. It is used by about 25–30 people across Legal, Sales and Finance. The contract and companies here are fictional.</p>
+      </div>
+
+      <div class="sp" id="sp-journey">
+        <p class="why" style="margin-bottom:10px">One assistant across the whole learner journey. Click a stage to see what it does there.</p>
+        <div class="jr" id="jr-tabs"></div>
+        <div class="bar"><i id="jr-bar" style="width:14%"></i></div>
+        <div id="jr-out"></div>
+        <p class="note">The real AI Buddy covers course discovery, recommendations, assessment generation and evaluation, progress tracking, feedback, development guidance and workplace writing support. The conversations and data shown are samples.</p>
+      </div>
+
+      <div class="sp" id="sp-assess">
+        <div class="two">
+          <div>
+            <p class="sub2">360° development report (sample)</p>
+            <label for="as-p">Sample learner</label>
+            <select id="as-p"><option value="0">Sample engineer A</option><option value="1">Sample engineer B</option><option value="2">Sample engineer C</option></select>
+            <div id="as-out" style="margin-top:12px"></div>
+          </div>
+          <div>
+            <p class="sub2">DISC style quick check (illustrative)</p>
+            <div id="disc-q"></div>
+            <button class="pill" id="disc-go">Show my style</button>
+            <div id="disc-out" style="margin-top:12px"></div>
+          </div>
+        </div>
+        <p class="note">I built a 564-question assessment pool across seven engineering tracks that produces a 360° development report and roadmap, and a DISC behavioural assessment pipeline, now used at the first interview stage. This quick check is a conversation starter, not a verdict, and is not the assessment I run.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -596,13 +725,14 @@ footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));borde
     <h2>Let's talk</h2>
     <p class="lead">I'm open to senior learning operations and L&amp;D leadership roles and to client work. Send me one learning problem and I'll reply with the first three actions I'd take.</p>
     <div class="cta">
-      <a class="btn primary" href="mailto:rahulmishrafinds@gmail.com">rahulmishrafinds@gmail.com</a>
+      <a class="btn primary" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a>
+      <a class="btn" href="mailto:rahulmishrafinds@gmail.com">rahulmishrafinds@gmail.com</a>
       <a class="btn" href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener">linkedin.com/in/rahulmishra121</a>
     </div>
   </div>
 </section>
 
-<footer>© <span id="yr"></span> Rahul Mishra · Bengaluru, India</footer>
+<footer>© <span id="yr"></span> Rahul Mishra · Bengaluru, India · <a href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener" style="text-decoration:underline">CV (PDF)</a></footer>
 
 <script>
 document.documentElement.classList.add('js');
@@ -894,6 +1024,184 @@ var PLANS = {
       b.addEventListener('mouseleave', function () { b.style.transform = ''; });
     });
   }
+})();
+
+
+/* iPeople360 HRMS demo */
+(function () {
+  var body = document.getElementById('hr-body'), tabs = document.getElementById('hr-tabs'), toast = document.getElementById('hr-toast');
+  var stages = ['Applied', 'Screening', 'Interview', 'Offer', 'Joined'];
+  var cands = [['Candidate A', 'Instructional Designer', 0], ['Candidate B', 'Instructional Designer', 1], ['Candidate C', 'LMS Administrator', 2], ['Candidate D', 'Learning Manager', 3], ['Candidate E', 'LMS Administrator', 0], ['Candidate F', 'Instructional Designer', 1]].map(function (c) { return { n: c[0], r: c[1], s: c[2] }; });
+  var approvals = [{ t: 'Leave: 2 days', w: 'Employee B', st: '' }, { t: 'Requisition: Instructional Designer, 1 position', w: 'L&D Manager', st: '' }, { t: 'Training nomination: Stakeholder Management', w: 'Employee C', st: '' }];
+  var people = ['Employee A (new joiner)'];
+  var lists = { onb: ['Offer accepted and documents verified', 'Email and system accounts created', 'LMS access and induction course assigned', 'Equipment and desk allocated', 'Day-one orientation completed', 'Manager 30-day check-in scheduled'],
+                exit: ['Resignation submitted', 'Manager and HR approval', 'Knowledge transfer plan agreed', 'Assets returned', 'System access revoked', 'Final settlement processed'] };
+  var checks = {}, mode = 'onb', tab = 'hire', person = 0;
+  function say(m) { toast.textContent = m; }
+  function render() {
+    if (tab === 'hire') {
+      body.innerHTML = '<div class="kan">' + stages.map(function (st, i) {
+        return '<div class="kcol"><h5>' + st + '</h5>' + cands.filter(function (c) { return c.s === i; }).map(function (c) {
+          var idx = cands.indexOf(c);
+          return '<div class="kc"><b>' + c.n + '</b><small>' + c.r + '</small>' + (i < 4 ? '<button data-adv="' + idx + '">Advance →</button>' : '<small>Onboarding started</small>') + '</div>';
+        }).join('') + '</div>';
+      }).join('') + '</div>';
+    } else if (tab === 'appr') {
+      var pend = approvals.filter(function (a) { return !a.st; }).length;
+      body.innerHTML = '<div style="margin-bottom:10px;color:var(--muted);font-size:.88rem">' + pend + ' pending</div>' +
+        approvals.map(function (a, i) {
+          return '<div class="ai"><div>' + a.t + '<small>Requested by ' + a.w + '</small></div><div class="acts2">' +
+            (a.st ? '<span class="st ' + (a.st === 'Approved' ? 'c' : 'o') + '">' + a.st + '</span>' : '<button class="mini" data-ap="' + i + '">Approve</button><button class="mini no" data-rj="' + i + '">Reject</button>') + '</div></div>';
+        }).join('') +
+        '<div class="frm" style="margin-top:14px"><div><label for="hr-lt">New leave request</label><select id="hr-lt"><option>Casual leave</option><option>Sick leave</option><option>Earned leave</option></select></div>' +
+        '<div><label for="hr-ld">Days</label><input id="hr-ld" type="number" min="1" max="10" value="1"></div><div style="display:flex"><button class="pill on" id="hr-sub" style="align-self:end">Submit request</button></div></div>';
+    } else if (tab === 'onb') {
+      var key = mode + person; checks[key] = checks[key] || [];
+      var L = lists[mode], done = checks[key].length;
+      body.innerHTML = '<div class="pills"><button class="pill' + (mode === 'onb' ? ' on' : '') + '" data-m="onb">Onboarding</button><button class="pill' + (mode === 'exit' ? ' on' : '') + '" data-m="exit">Exit management</button></div>' +
+        '<div class="frm"><div><label for="hr-p">Employee</label><select id="hr-p">' + people.map(function (p, i) { return '<option value="' + i + '"' + (i === person ? ' selected' : '') + '>' + p + '</option>'; }).join('') + '</select></div></div>' +
+        '<div class="bar"><i style="width:' + Math.round(done / L.length * 100) + '%"></i></div><div style="font-size:.82rem;color:var(--muted);margin-bottom:10px">' + done + ' of ' + L.length + ' steps complete</div>' +
+        L.map(function (x, i) { var on = checks[key].indexOf(i) > -1; return '<label class="chk' + (on ? ' done' : '') + '"><input type="checkbox" data-c="' + i + '"' + (on ? ' checked' : '') + '><span>' + x + '</span></label>'; }).join('');
+    } else {
+      body.innerHTML = '<p style="color:var(--muted);font-size:.9rem;margin-bottom:12px">Sample run for 120 employees. Each step runs on the approved attendance and leave data.</p>' +
+        ['Pull attendance and approved leave', 'Calculate earnings and deductions', 'Flag exceptions for review', 'Generate payslips', 'Lock the run and email payslips'].map(function (x, i) { return '<div class="stp" id="ps' + i + '"><i>' + (i + 1) + '</i>' + x + '</div>'; }).join('') +
+        '<button class="pill on" id="hr-run" style="margin-top:12px">Run sample payroll</button><div id="hr-pr" style="margin-top:12px;font-size:.9rem"></div>';
+    }
+  }
+  tabs.addEventListener('click', function (e) { var b = e.target.closest('.pill'); if (!b) return; tab = b.dataset.t; Array.prototype.forEach.call(tabs.children, function (c) { c.classList.toggle('on', c === b); }); say(''); render(); });
+  body.addEventListener('click', function (e) {
+    var t = e.target;
+    if (t.dataset.adv) { var c = cands[+t.dataset.adv]; c.s++; if (c.s === 4) { people.push(c.n + ' (new joiner)'); say(c.n + ' joined. An onboarding checklist was created in Onboarding & exit.'); } else say(c.n + ' moved to ' + stages[c.s] + '.'); render(); }
+    else if (t.dataset.ap) { approvals[+t.dataset.ap].st = 'Approved'; say('Approved. The requester is notified by email.'); render(); }
+    else if (t.dataset.rj) { approvals[+t.dataset.rj].st = 'Rejected'; say('Rejected. The requester is notified by email.'); render(); }
+    else if (t.id === 'hr-sub') { var d = document.getElementById('hr-ld').value || 1, ty = document.getElementById('hr-lt').value; approvals.push({ t: ty + ': ' + d + (d == 1 ? ' day' : ' days'), w: 'You', st: '' }); say('Request submitted and routed to the manager for approval.'); render(); }
+    else if (t.dataset.m) { mode = t.dataset.m; render(); }
+    else if (t.id === 'hr-run') {
+      t.disabled = true; var i = 0, pr = document.getElementById('hr-pr'); pr.textContent = '';
+      Array.prototype.forEach.call(body.querySelectorAll('.stp'), function (x) { x.classList.remove('on'); });
+      (function next() { if (i > 4) { pr.innerHTML = '<b style="color:var(--accent)">Run complete.</b> 120 payslips generated, 3 exceptions flagged for review. Sample data.'; t.disabled = false; return; }
+        document.getElementById('ps' + i).classList.add('on'); i++; setTimeout(next, 650); })();
+    }
+  });
+  body.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.dataset.c !== undefined) { var key = mode + person, a = checks[key], v = +t.dataset.c, k = a.indexOf(v); if (k > -1) a.splice(k, 1); else a.push(v); render(); }
+    else if (t.id === 'hr-p') { person = +t.value; render(); }
+  });
+  render();
+})();
+
+
+/* ---------- platform previews ---------- */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var tabs = $('suite-tabs');
+  tabs.addEventListener('click', function (e) {
+    var b = e.target.closest('.pill'); if (!b) return;
+    Array.prototype.forEach.call(tabs.children, function (c) { c.classList.toggle('on', c === b); });
+    ['clm', 'journey', 'assess'].forEach(function (k) { $('sp-' + k).classList.toggle('on', k === b.dataset.t); });
+  });
+  function bubble(box, html) {
+    var d = document.createElement('div'); d.className = 'msg b'; d.innerHTML = '…'; box.appendChild(d); box.scrollTop = box.scrollHeight;
+    setTimeout(function () { d.innerHTML = html; box.scrollTop = box.scrollHeight; }, 500);
+  }
+
+  /* Contract platform */
+  var CL = [
+    { h: 'Term and renewal', t: 'This Agreement renews automatically for successive 12-month terms unless either party gives notice 90 days before the renewal date.', r: 'med', s: 'Auto-renewal with a long notice window. Set a reminder 120 days before renewal.' },
+    { h: 'Payment', t: 'The Client shall pay each invoice within 90 days of receipt.', r: 'med', s: 'Net-90 is long. Propose net-30 or net-45.' },
+    { h: 'Liability', t: "The Supplier's liability under this Agreement is unlimited for all claims.", v1: "The Supplier's liability under this Agreement is limited to the fees paid in the previous 12 months.", r: 'high', s: 'Uncapped liability. Cap it at the fees paid in the previous 12 months.' },
+    { h: 'Termination', t: "Only the Client may terminate this Agreement for convenience, on 30 days' notice.", r: 'high', s: 'One-sided right. Make termination for convenience mutual.' },
+    { h: 'Confidentiality', t: "Each party shall keep the other party's confidential information secret and use it only for this Agreement.", r: 'low', s: 'Standard mutual clause. No issues found.' },
+    { h: 'Governing law', t: 'This Agreement is governed by the laws of India, with courts at Bengaluru.', r: 'low', s: 'Acceptable. No issues found.' }];
+  var cs = { review: false, terms: false, compare: false };
+  var steps = ['Draft', 'Legal review', 'Finance', 'Sales head', 'E-signature', 'Executed'], si = 0, logs = [], OTP = '482913';
+  function clDraw() {
+    var cnt = { high: 0, med: 0, low: 0 };
+    $('clm-clauses').innerHTML = CL.map(function (c) {
+      cnt[c.r]++;
+      var text = c.t;
+      if (cs.compare && c.v1) text = '<del>' + c.v1 + '</del><br><ins>' + c.t + '</ins>';
+      return '<div class="cl ' + (cs.review ? 'hl-' + c.r : '') + '"><h5>' + c.h + '</h5>' + text +
+        (cs.review ? '<div class="sg"><span class="rk ' + c.r + '">' + { high: 'High risk', med: 'Medium', low: 'OK' }[c.r] + '</span>' + c.s + '</div>' : '') + '</div>';
+    }).join('');
+    var sm = $('clm-sum'); sm.style.display = cs.review ? 'block' : 'none';
+    sm.innerHTML = '<b>AI review:</b> ' + cnt.high + ' high-risk, ' + cnt.med + ' medium and ' + cnt.low + ' clean clauses. Fix the high-risk clauses before approval.';
+    $('clm-terms').innerHTML = cs.terms ? '<p class="sub2">Extracted key terms</p><div class="tw"><table><tbody>' +
+      [['Parties', 'Acme Corp (Client) and Northwind Services (Supplier), fictional'], ['Effective date', '1 Jan 2027'], ['Term', '12 months, auto-renews'], ['Annual value', '₹24,00,000'], ['Payment terms', '90 days'], ['Renewal notice', '90 days; reminder set for 120 days before'], ['Next renewal', '1 Jan 2028 (reminder: 3 Sep 2027)'], ['Governing law', 'India, Bengaluru courts']]
+        .map(function (r) { return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td></tr>'; }).join('') + '</tbody></table></div>' : '';
+    $('clm-steps').innerHTML = steps.map(function (x, i) { return '<i class="' + (i < si ? 'done' : i === si ? 'cur' : '') + '">' + (i < si ? '✓ ' : '') + x + '</i>'; }).join('');
+    var act = $('clm-act');
+    if (si === 4) act.innerHTML = '<div class="frm" style="max-width:380px"><div><label for="otp">Signer OTP (sample: ' + OTP + ')</label><input id="otp" inputmode="numeric" maxlength="6" placeholder="6-digit code"></div></div><button class="mv y" id="otp-go">Verify and sign</button> <span id="otp-msg" style="font-size:.8rem;color:#ff9a9a"></span>';
+    else if (si < 4) act.innerHTML = '<button class="mv y" id="step-go">Approve: ' + steps[si] + ' →</button>';
+    else act.innerHTML = '<span class="st c">Executed · version v2 · fully signed</span> <button class="mv" id="clm-reset">Restart demo</button>';
+    $('clm-log').innerHTML = logs.map(function (l) { return '<li>' + l + '</li>'; }).join('');
+  }
+  function stamp() { return new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }); }
+  $('sp-clm').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.c === 'review') cs.review = true;
+    else if (b.dataset.c === 'extract') cs.terms = true;
+    else if (b.dataset.c === 'compare') cs.compare = !cs.compare;
+    else if (b.id === 'step-go') { logs.push(steps[si] + ' approved · ' + stamp()); si++; }
+    else if (b.id === 'otp-go') {
+      if ($('otp').value === OTP) { logs.push('E-signature · signer verified by OTP · version v2 · ' + stamp()); si++; }
+      else { $('otp-msg').textContent = 'Incorrect code. Try the sample code.'; return; }
+    } else if (b.id === 'clm-reset') { si = 0; logs = []; }
+    clDraw();
+  });
+  clDraw();
+
+  /* Learning journey */
+  var J = [
+    ['Join', 'Greets the new joiner, reads their role and department, and opens the right pathway.', 'I just joined as a Business Analyst.', "Welcome! I've opened your induction and the Business Analysis pathway.", 'Role, department, join date'],
+    ['Onboard', 'Guides the self-paced induction and answers questions using the learning content.', 'Where do I find the leave policy?', "It's in Induction, section 3. Want me to open it?", 'Course content, induction progress'],
+    ['Discover', 'Finds courses and recommends the next one from activity and performance signals.', 'What should I learn next?', 'Your scores are strong in communication. Try Stakeholder Management next (about 40 minutes).', 'Completed courses, scores, role'],
+    ['Learn', 'Explains ideas in context and helps with emails, grammar and clearer workplace writing.', 'Make this clearer: "send report asap"', 'Could you please send the report by end of day today? Thank you.', 'Course content, your draft text'],
+    ['Assess', 'Generates assessments from course content, evaluates answers and gives feedback.', 'Quiz me on risk management.', 'Three questions ready. You scored 2/3; review likelihood versus impact.', 'Course content, your answers'],
+    ['Certify', 'Tracks mandatory certification and nudges before deadlines.', 'Am I up to date?', 'Data Privacy certification is due in 6 days. About 20 minutes left to finish.', 'Assignments, due dates, completion'],
+    ['Grow', 'Summarises progress and suggests the next pathway.', 'How am I doing?', "You're 65% through the Project Management pathway. Leadership is the next phase.", 'Pathway progress, assessment trends']];
+  var jt = $('jr-tabs');
+  J.forEach(function (j, i) { var b = document.createElement('button'); b.textContent = (i + 1) + '. ' + j[0]; b.dataset.i = i; jt.appendChild(b); });
+  function jShow(i) {
+    Array.prototype.forEach.call(jt.children, function (c, k) { c.classList.toggle('on', k === i); c.classList.toggle('dn', k < i); });
+    $('jr-bar').style.width = ((i + 1) / J.length * 100) + '%';
+    var j = J[i];
+    $('jr-out').innerHTML = '<div class="two"><div><p class="sub2">What the assistant does</p><p style="font-size:.93rem;color:#c7d1e5">' + j[1] + '</p><p class="sub2">Data it uses</p><p style="font-size:.9rem;color:#c7d1e5">' + j[4] + '</p></div>' +
+      '<div class="chat" style="min-height:140px"><div class="msg u">' + j[2] + '</div><div class="msg b">' + j[3] + '</div></div></div>';
+  }
+  jt.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) jShow(+b.dataset.i); });
+  jShow(0);
+
+  /* Assessments */
+  var TR = ['Foundations', 'Design', 'Analysis', 'Tools', 'Quality and standards', 'Collaboration', 'Problem solving'];
+  var PS = [[82, 64, 71, 58, 76, 88, 69], [55, 72, 48, 81, 62, 59, 77], [91, 85, 66, 74, 52, 70, 83]];
+  function asDraw() {
+    var d = PS[+$('as-p').value], idx = d.map(function (v, i) { return i; }).sort(function (a, b) { return d[b] - d[a]; });
+    var avg = Math.round(d.reduce(function (a, b) { return a + b; }, 0) / d.length);
+    var lo = idx.slice(-2).reverse();
+    $('as-out').innerHTML = TR.map(function (t, i) { return '<div class="row"><span>' + t + '</span><div class="bar"><i style="width:' + d[i] + '%"></i></div><b style="font-size:.8rem">' + d[i] + '</b></div>'; }).join('') +
+      '<div class="proofline"><b>Overall ' + avg + '%.</b> Strengths: ' + TR[idx[0]] + ', ' + TR[idx[1]] + '. Gaps: ' + TR[lo[0]] + ', ' + TR[lo[1]] + '.<br><b>Roadmap:</b> weeks 1–2 targeted modules on ' + TR[lo[0]] + '; weeks 3–4 practice tasks on ' + TR[lo[1]] + ' with peer review; week 6 reassess from the same question pool.</div>';
+  }
+  $('as-p').addEventListener('change', asDraw); asDraw();
+  var DQ = [
+    ['In a new project, you first…', ['take charge and set the direction', "rally people and share the vision", "check what the team needs and steady the pace", 'study the requirements and plan the details']],
+    ['Under a tight deadline, you…', ['cut to the essentials and push', "keep the team's energy up", 'stay calm and support others', 'double-check quality before shipping']],
+    ['In a disagreement, you…', ['state your view directly', 'talk it through and find common ground', 'listen and avoid escalating', 'bring data and facts']],
+    ['You are happiest when…', ['you win a hard challenge', 'you are collaborating and recognised', 'the team is stable and supportive', 'work is accurate and well organised']]];
+  $('disc-q').innerHTML = DQ.map(function (q, i) {
+    return '<div class="q"><b>' + q[0] + '</b>' + q[1].map(function (o, k) { return '<label><input type="radio" name="dq' + i + '" value="' + k + '"> ' + o + '</label>'; }).join('') + '</div>';
+  }).join('');
+  var DN = ['Dominance', 'Influence', 'Steadiness', 'Conscientiousness'];
+  var DT = ['Direct and results-driven. Works well on fast decisions; pair with colleagues who check detail.', 'Energetic and people-focused. Works well in collaboration; give clear priorities and follow-through support.', 'Calm and dependable. Works well in stable teams; give notice before big changes.', 'Careful and analytical. Works well where accuracy matters; agree when "good enough" is enough.'];
+  $('disc-go').addEventListener('click', function () {
+    var c = [0, 0, 0, 0], n = 0;
+    DQ.forEach(function (q, i) { var r = document.querySelector('input[name="dq' + i + '"]:checked'); if (r) { c[+r.value]++; n++; } });
+    if (n < DQ.length) { $('disc-out').innerHTML = '<div class="proofline">Answer all four questions first.</div>'; return; }
+    var top = c.indexOf(Math.max.apply(null, c));
+    $('disc-out').innerHTML = c.map(function (v, i) { return '<div class="row"><span>' + DN[i] + '</span><div class="bar"><i style="width:' + (v / 4 * 100) + '%"></i></div><b style="font-size:.8rem">' + v + '/4</b></div>'; }).join('') +
+      '<div class="proofline"><b>Leading style: ' + DN[top] + '.</b> ' + DT[top] + '</div>';
+  });
 })();
 
 </script>
