@@ -603,6 +603,22 @@ html[data-theme=light] .hv-steps li b{color:#0e1a30}
 html[data-theme=light] .hv-steps li.done{opacity:.9}.hv-steps li.done b::after{color:#0a8f80}
 html[data-theme=light] .hv-steps li.act{opacity:1;border-color:rgba(10,143,128,.75);background:rgba(10,143,128,.09)}
 html[data-theme=light] .hv-bar{background:rgba(15,23,42,.1)}
+
+/* v10 featured case studies */
+.ph{margin:34px 0 6px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.ktag{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);font-weight:700;margin-bottom:4px}
+.kp{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)}
+.kp .hlt{font-size:.8rem;font-weight:600}
+
+/* v10 light-theme text fixes */
+html[data-theme=light] :is(.about p,.job ul,.act .pf,.par div,.plan li,.proofline,.cl .sg,.q label,.rep ul,.pstep ul,.pp,.qi label,.built){color:var(--muted)}
+html[data-theme=light] .proofline{background:rgba(10,143,128,.08);border-color:rgba(10,143,128,.3)}
+html[data-theme=light] :is(.typed,.hv-steps li b){color:var(--text)}
+html[data-theme=light] :is(.st.o,.rk.high,.cl del,.mini.no,.chk2 .bl){color:#b42318}
+html[data-theme=light] :is(.rk.med,.chk2 .wn){color:#8a5a00}
+html[data-theme=light] .rk.high{background:rgba(180,35,24,.1);border-color:rgba(180,35,24,.4)}
+html[data-theme=light] .rk.med{background:rgba(138,90,0,.1);border-color:rgba(138,90,0,.4)}
+html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
 </style>
 </head>
 <body>
@@ -746,8 +762,25 @@ html[data-theme=light] .hv-bar{background:rgba(15,23,42,.1)}
 <section id="proof">
   <div class="wrap">
     <h2 class="rv">Proof: problem, action, result</h2>
-    <p class="sub rv">Work I have already completed. Where I don't have a figure, I say so instead of inventing one.</p>
+    <p class="sub rv">Work I have already completed, with the human control built into each. Where I don't have a figure, I say so instead of inventing one.</p>
 
+    <h3 class="ph rv">Featured builds</h3>
+    <div class="case rv"><span class="ktag">AI product</span><h3>AI Buddy: a personalised learning assistant</h3>
+      <div class="par"><div><small>What it does</small>Gives employees personalised learning recommendations, writing help, assessment support and feedback on their learning progress, on top of the company LMS.</div><div><small>Human control</small>Personal data is redacted before it reaches the AI. Names, email addresses and contact details are replaced with anonymised stand-ins, so the model never sees the real ones.</div><div><small>Scale and result</small>About 3,500 employees have access. Adoption is an estimated 80 to 90%; I have not audited it.</div></div>
+      <p class="kp"><span class="hlt">~3,500 employees</span> <span class="hlt">80–90% est. adoption</span> <span class="hlt">PII redaction</span> </p></div>
+    <div class="case rv"><span class="ktag">Rapid build</span><h3>In-house HRMS, built in two weeks</h3>
+      <div class="par"><div><small>What it does</small>Runs core HR processes in one platform, replacing Zoho People.</div><div><small>Human control</small>Leave transactions, attendance corrections and employee-data changes need approval from the HR and Administration teams. They keep the authority; the system does not decide.</div><div><small>Scale and result</small>Designed for about 3,500 employees. Replacing Zoho People saves roughly ₹15–20 lakh a year (my estimate).</div></div>
+      <p class="kp"><span class="hlt">2 weeks to build</span> <span class="hlt">~3,500 employees</span> <span class="hlt">~₹15–20 lakh saved a year</span> </p></div>
+    <div class="case rv"><span class="ktag">Enterprise AI</span><h3>AI-powered contract lifecycle platform</h3>
+      <div class="par"><div><small>What it does</small>Drafts and reviews contracts, flags risky clauses, compares versions, runs approvals and e-signature.</div><div><small>Human control</small>AI flags the risks; Legal reviews every flagged clause and approves the final version before execution. Signing uses signer authentication, OTP verification, timestamps and an audit trail.</div><div><small>Scale and result</small>Used by about 25 to 30 people across Legal, Sales and Finance. Built in three weeks.</div></div>
+      <p class="kp"><span class="hlt">3 weeks to build</span> <span class="hlt">25–30 users</span> <span class="hlt">Legal approves every contract</span> </p></div>
+    <div class="case rv"><span class="ktag">AI adoption</span><h3>AIME: AI for My Excellence</h3>
+      <div class="par"><div><small>What it does</small>A CEO-sponsored AI literacy programme, delivered twice a month across three offices.</div><div><small>Human control</small>Impact is measured, not assumed: a value and impact report tracks AI proficiency, active usage, productivity improvement and session participation.</div><div><small>Scale and result</small>About 3,500 employees have access to AI tools. I am not quoting percentage gains here until I have the report in hand.</div></div>
+      <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">3 offices</span> </p></div>
+    <div class="case rv"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
+      <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone, delivered under Flatworld's name. I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
+      <p class="kp"><span class="hlt">50+ countries</span> <span class="hlt">~3,500 users</span> <span class="hlt">170+ courses</span> <span class="hlt">Ahead of schedule</span> </p></div>
+    <h3 class="ph rv">Earlier work</h3>
     <div class="case rv"><h3>Onboarding took days of classroom time</h3>
       <div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></div>
 
@@ -757,7 +790,7 @@ html[data-theme=light] .hv-bar{background:rgba(15,23,42,.1)}
     <div class="case rv"><h3>Engineers kept leaving</h3>
       <div class="par"><div><small>Problem</small>Engineering attrition was high. Interviews had no behavioural assessment, and engineers carried several projects each.</div><div><small>Action</small>Added a DISC behavioural assessment at the first interview stage, so fit with the working style was checked before hiring.</div><div><small>Result</small>Attrition fell and engineers took on several projects at once. I don't have a percentage to quote.</div></div></div>
 
-    <details class="more rv"><summary>Show 4 more examples</summary>
+    <details class="more rv"><summary>Show 3 more examples</summary>
     <div class="case rv"><h3>Nobody could see who was actually learning</h3>
       <div class="par"><div><small>Problem</small>Standard LMS reports didn't connect assignment date, score and time spent.</div><div><small>Action</small>Built a SQL-based report builder showing course completion by assigned date against marks scored and completion date, plus time spent per course. Monthly LMS reports are shared with stakeholders.</div><div><small>Result</small>One view of progress, score and effort for each learner. Try the demo below.</div></div></div>
 
@@ -767,8 +800,6 @@ html[data-theme=light] .hv-bar{background:rgba(15,23,42,.1)}
     <div class="case rv"><h3>Product launches needed ready frontline teams</h3>
       <div class="par"><div><small>Problem</small>Promoters had to know new products before launch day across thousands of stores.</div><div><small>Action</small>Built product e-learning with mandatory certification, plus trainer recertification, store visits and a trainer network I governed.</div><div><small>Result</small>About 98% certification completion before launches at Xiaomi, and 95–98% at Sony. These are certification measures, separate from the LMS completion figures above.</div></div></div>
 
-    <div class="case rv"><h3>A global client needed to switch LMS</h3>
-      <div class="par"><div><small>Problem</small>A Cornerstone migration for ~3,500 users in 50+ countries and ~170 courses, including the first SSO and data-mapping setup of its kind in that environment.</div><div><small>Action</small>Owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations, UAT, go-live and support.</div><div><small>Result</small>Went live ahead of schedule with positive client feedback.</div></div></div>
 </details>
   </div>
 </section>
