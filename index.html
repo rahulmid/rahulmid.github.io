@@ -619,6 +619,73 @@ html[data-theme=light] :is(.rk.med,.chk2 .wn){color:#8a5a00}
 html[data-theme=light] .rk.high{background:rgba(180,35,24,.1);border-color:rgba(180,35,24,.4)}
 html[data-theme=light] .rk.med{background:rgba(138,90,0,.1);border-color:rgba(138,90,0,.4)}
 html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
+
+/* v11 less text, more clicks */
+.ico{color:var(--accent);flex:0 0 auto}
+.rb{display:flex;flex-direction:column;gap:6px}
+.rb span{color:var(--text);font-weight:600;font-size:.95rem}
+.cta2{margin:14px 0 4px}
+details.more>summary{cursor:pointer}
+details.more .demo{margin-top:10px}
+.ftabs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0 16px}
+.ft{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:16px 14px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));color:var(--text);cursor:pointer;min-height:0!important;font:inherit;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s}
+.ft b{font-family:Sora,Inter,sans-serif;font-size:1.7rem;line-height:1.1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:6px}
+.ft span{font-size:.8rem;color:var(--muted);line-height:1.35;min-height:2.2em}
+.ft strong{font-size:.92rem;margin-top:6px}
+.ft:hover{transform:translateY(-3px);border-color:var(--accent)}
+.ft[aria-selected=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 18px 40px -22px var(--accent);background:linear-gradient(145deg,rgba(67,224,203,.14),rgba(126,166,255,.08))}
+.fpanel{animation:fp .35s ease}
+.fpanel[hidden]{display:none}
+@keyframes fp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:900px){.ftabs{grid-template-columns:repeat(2,1fr)}.ftabs .ft:last-child{grid-column:1/-1}}
+html[data-theme=light] .ft{background:linear-gradient(145deg,rgba(255,255,255,.95),rgba(255,255,255,.7));border-color:rgba(15,23,42,.12)}
+html[data-theme=light] .ft[aria-selected=true]{background:linear-gradient(145deg,rgba(10,143,128,.1),rgba(47,95,208,.06))}
+.job .more-b{margin-top:2px;background:none;border:0;color:var(--accent);font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;padding:6px 0;min-height:0!important}
+.job .more-b:hover{text-decoration:underline}
+.job ul li.xtra{display:none}
+.job.open ul li.xtra{display:list-item}
+.xall{margin:0 0 18px}
+@media(prefers-reduced-motion:reduce){.fpanel{animation:none}}
+
+.cta2{margin:16px 0 8px!important}
+#builder details.more{margin:12px 0}
+.elist{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.ecase{border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.015));padding:0 16px}
+.ecase summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:600;position:relative;font-size:.98rem}
+.ecase summary::-webkit-details-marker{display:none}
+.ecase summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);color:var(--accent);font-size:1.3rem;transition:transform .25s}
+.ecase[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.ecase .par{grid-template-columns:1fr;gap:10px;padding:0 0 16px}
+@media(max-width:820px){.elist{grid-template-columns:1fr}}
+html[data-theme=light] .ecase{background:rgba(255,255,255,.8);border-color:rgba(15,23,42,.12)}
+
+.vid{display:grid;grid-template-columns:1.5fr 1fr;gap:22px;align-items:center;margin:20px 0 6px;padding:14px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.015))}
+.vid video{width:100%;display:block;border-radius:12px;background:#000;aspect-ratio:16/9}
+.vcap{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.vcap b{font-family:Sora,Inter,sans-serif;font-size:1.15rem}
+.vcap span{color:var(--muted);font-size:.95rem}
+@media(max-width:820px){.vid{grid-template-columns:1fr}}
+html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(15,23,42,.12)}
+
+/* v11 mobile compaction */
+@media(max-width:700px){
+  section{padding:48px 0}
+  .lg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-right:-20px;padding-right:20px;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .lg::-webkit-scrollbar{display:none}
+  .lg>span{width:auto;flex:none;padding-right:4px}
+  .lg .pill{flex:none;white-space:nowrap}
+  .stats{grid-template-columns:1fr 1fr;gap:10px}
+  .stat{padding:14px}
+  .stat b{font-size:1.5rem}
+  .stat span{font-size:.8rem}
+  .elist{gap:8px}
+  .ft{padding:12px 10px}
+  .ft b{font-size:1.35rem}
+  .rep{grid-template-columns:1fr 1fr}
+  .rb{padding:12px}
+  .pp{font-size:.82rem}
+  .vid{padding:10px;gap:12px}
+}
 </style>
 </head>
 <body>
@@ -668,7 +735,7 @@ html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
     <div class="eyebrow">AI builder · Learning &amp; Development · Bengaluru</div>
     <h1>I build <em>AI that removes the need for training</em>, with a human making the final call.</h1>
     <p class="typed">I <span id="typed">build AI assistants over learning platforms</span><i class="caret"></i></p>
-    <p class="lead">Most training exists because systems are hard to use and answers are hard to find. I build AI that fixes that, with a named person approving every decision that matters, and quality and security designed in. See it working in five minutes.</p>
+    <p class="lead">AI that puts the right answer in front of people, so training is only used where it truly helps. A named person approves every decision that matters.</p>
     <div class="cta">
       <button class="btn primary" id="tour-start" type="button">Take the 5-minute tour</button>
       <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -696,20 +763,18 @@ html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
     <div class="rv">
       <h2>About</h2>
       <p class="sub">Practitioner first, platform builder second.</p>
-      <p>I started on a BPO floor training voice and accent, then moved through Sony, Groupe SEB, LG and Xiaomi, building and leading frontline capability across thousands of stores and promoters. Today I run learning solutions at Flatworld Solutions, a global IT, BPO and AI services company.</p>
-      <p>I combine hands-on instructional design and facilitation with platform work: implementing and migrating Cornerstone, building a Moodle-based learning platform from scratch, and wrapping it with an AI learning assistant. I like turning learning data into decisions the business can act on.</p>
+      <p>From a BPO training floor to leading frontline learning at Sony, Groupe SEB, LG and Xiaomi, and now building learning and AI platforms at Flatworld Solutions.</p>
     </div>
     <div class="panel rv">
       <h3>At a glance</h3>
       <ul>
         <li>18+ years in L&amp;D</li>
-        <li>Currently: Instructional Design Manager, Flatworld Solutions</li>
+        <li>Instructional Design Manager, Flatworld Solutions</li>
         <li>PG Diploma in Instructional Design (SCDL, Symbiosis)</li>
-        <li>Certified Expert Facilitator · Google Project Management · Six Sigma Yellow Belt</li>
-        <li>Based in Bengaluru, India</li>
+        <li>Certified Expert Facilitator · Google PM · Six Sigma Yellow Belt</li>
+        <li>Bengaluru, India</li>
       </ul>
     </div>
-
   </div>
 </section>
 
@@ -718,19 +783,23 @@ html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
   <div class="wrap">
     <span class="tag rv">AI builder</span>
     <h2 class="rv">I build AI that makes unnecessary training unnecessary, and keeps a human in charge</h2>
-    <p class="sub rv">A lot of training exists only because systems are hard to use and answers are hard to find. I build AI assistants and workflows that put the right answer, or a ready-to-approve action, in front of people at the moment of need. A named person approves every decision that matters. Quality and security are designed in from the first line, not added at the end.</p>
+    <p class="sub rv">The right answer, or a ready-to-approve action, at the moment of need.</p>
 
     <div class="rep pr4 rv">
-      <div class="rb"><span>1. Remove the friction</span><p class="pp">Answer in the flow of work, with the source shown. No course, no ticket, no waiting.</p></div>
-      <div class="rb"><span>2. Human decides</span><p class="pp">AI drafts and proposes. Anything that changes data, access or money waits for a person's approval.</p></div>
-      <div class="rb"><span>3. Quality first</span><p class="pp">Answers come only from approved sources. When the AI is unsure, it says so and routes to the owner.</p></div>
-      <div class="rb"><span>4. Security by design</span><p class="pp">Personal data masked, prompt attacks blocked, least-privilege access, and a full audit trail.</p></div>
+      <div class="rb"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>1. Remove the friction</span><p class="pp">Answers in the flow of work, with the source.</p></div>
+      <div class="rb"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>2. Human decides</span><p class="pp">AI proposes. A person approves anything that matters.</p></div>
+      <div class="rb"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><span>3. Quality first</span><p class="pp">Approved sources only. Unsure means route to the owner.</p></div>
+      <div class="rb"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>4. Security by design</span><p class="pp">Personal data masked. Every action logged.</p></div>
     </div>
-    <p class="rv" style="margin:6px 0 4px"><a class="btn primary" href="#lab" data-lab="d-cop">Try the AI builder demos</a></p>
-    <p class="note rv">Training does not disappear. Skills that need practice still need it. What goes away is the training that only exists because information is hard to find. Separating the two is the first thing I do on any project. This is the same idea behind the emerging "learning engineer" role: build the fix, own its effect on performance, and measure it.</p>
+    <div class="vid rv">
+      <video controls muted playsinline preload="none" poster="walkthrough.jpg" aria-label="Sixty second screen recording of the live demos: an access request waiting for approval, personal data being masked, and a prompt attack being blocked.">
+        <source src="walkthrough.mp4" type="video/mp4">
+      </video>
+      <div class="vcap"><b>Watch: 60 seconds, no sound</b><span>An access request waits for approval, personal data is masked, a prompt attack is blocked.</span><a class="btn primary" href="#lab" data-lab="d-cop">Try it yourself</a></div>
+    </div>
 
-    <div class="demo rv" id="d-ctl">
-      <h3>How my builds are controlled</h3>
+    <details class="more rv"><summary>How my builds are controlled (risk matrix)</summary>
+    <div class="demo" id="d-ctl">
       <p class="why">The OWASP list of top risks for AI applications (2026) keeps prompt injection first and has raised excessive agency, an AI doing more than it should, to third. Here is how I design against the ones that matter most for workplace assistants, and where you can see it above.</p>
       <div class="tw"><table><thead><tr><th>Risk</th><th>What I do</th><th>See it</th></tr></thead><tbody>
         <tr><td>Prompt injection</td><td>Scan inputs, keep credentials and write access in application code and never in the model, treat retrieved text as data</td><td>Guardrails demo</td></tr>
@@ -740,10 +809,11 @@ html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
         <tr><td>Rubber-stamp approvals</td><td>Show the evidence and what will change, require the reviewer to confirm it was read, and log every decision with who and when</td><td>Approval queue</td></tr>
       </tbody></table></div>
       <p class="note">Regulation is moving the same way. The EU AI Act's human oversight rule for high-risk systems expects that people can understand a system's output, override it and stop it. I treat that as a good design standard for any AI that touches people's work, whether or not the law applies.</p>
-    </div>
-
-    <div class="proofline rv"><b>Built, not just described:</b> AI Buddy, my AI assistant over the company LMS (Python, LangChain, RAG, ChromaDB, with a .NET Core abstraction layer); an HRMS built in 2 weeks and a contract lifecycle platform in 3 weeks; a Moodle upgrade with an AI assistant in about a week; and AIME, the CEO-sponsored AI literacy initiative I run twice a month across three offices.</div>
-    <p class="note rv">Sources for the practices above: <a href="https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentsec04-bp02.html" target="_blank" rel="noopener">AWS risk-tiered human approval</a> · <a href="https://www.techtarget.com/searchcio/feature/Human-in-the-loop-shouldnt-rubber-stamp-decisions" target="_blank" rel="noopener">Human-in-the-loop should not be rubber-stamping</a> · <a href="https://cloudsecurityalliance.org/articles/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters" target="_blank" rel="noopener">OWASP Top 10 for LLM Applications 2026</a> · <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14" target="_blank" rel="noopener">EU AI Act, Article 14</a> · <a href="https://trainingindustry.com/articles/strategy-alignment-and-planning/what-ai-enabled-work-means-for-ld/" target="_blank" rel="noopener">What AI-enabled work means for L&amp;D</a></p>
+    </div></details>
+    <details class="more rv"><summary>Why training does not disappear, and sources</summary>
+      <p class="note rv">Training does not disappear. Skills that need practice still need it. What goes away is the training that only exists because information is hard to find. Separating the two is the first thing I do on any project. This is the same idea behind the emerging "learning engineer" role: build the fix, own its effect on performance, and measure it.</p>
+      <p class="note rv">Sources for the practices above: <a href="https://docs.aws.amazon.com/wellarchitected/latest/agentic-ai-lens/agentsec04-bp02.html" target="_blank" rel="noopener">AWS risk-tiered human approval</a> · <a href="https://www.techtarget.com/searchcio/feature/Human-in-the-loop-shouldnt-rubber-stamp-decisions" target="_blank" rel="noopener">Human-in-the-loop should not be rubber-stamping</a> · <a href="https://cloudsecurityalliance.org/articles/the-owasp-top-10-for-llm-applications-2026-what-changed-and-why-it-matters" target="_blank" rel="noopener">OWASP Top 10 for LLM Applications 2026</a> · <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14" target="_blank" rel="noopener">EU AI Act, Article 14</a> · <a href="https://trainingindustry.com/articles/strategy-alignment-and-planning/what-ai-enabled-work-means-for-ld/" target="_blank" rel="noopener">What AI-enabled work means for L&amp;D</a></p>
+    </details>
   </div>
 </section>
 <section id="process">
@@ -762,45 +832,49 @@ html[data-theme=light] .st.o{background:rgba(180,35,24,.1)}
 <section id="proof">
   <div class="wrap">
     <h2 class="rv">Proof: problem, action, result</h2>
-    <p class="sub rv">Work I have already completed, with the human control built into each. Where I don't have a figure, I say so instead of inventing one.</p>
+    <p class="sub rv">Tap a build to see the control and the result. Where I don't have a figure, I say so.</p>
 
-    <h3 class="ph rv">Featured builds</h3>
-    <div class="case rv"><span class="ktag">AI product</span><h3>AI Buddy: a personalised learning assistant</h3>
+        <div class="ftabs rv" role="tablist" aria-label="Featured builds">
+      <button type="button" role="tab" class="ft" id="ft-0" aria-selected="true" aria-controls="fp-0" tabindex="0"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><b>3,500</b><span>employees with access</span><strong>AI Buddy</strong></button>
+      <button type="button" role="tab" class="ft" id="ft-1" aria-selected="false" aria-controls="fp-1" tabindex="-1"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 20c.2-2.4 1.6-4.2 4-4.6"/></svg><b>2 wks</b><span>to build, replaced Zoho</span><strong>HRMS</strong></button>
+      <button type="button" role="tab" class="ft" id="ft-2" aria-selected="false" aria-controls="fp-2" tabindex="-1"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M10 14l2 2 4-4"/></svg><b>3 wks</b><span>Legal approves every contract</span><strong>Contract platform</strong></button>
+      <button type="button" role="tab" class="ft" id="ft-3" aria-selected="false" aria-controls="fp-3" tabindex="-1"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.6L20 9l-4.5 3.8L17 19l-5-3.1L7 19l1.5-6.2L4 9l5.8-.4z"/></svg><b>3 offices</b><span>CEO-sponsored, twice monthly</span><strong>AIME</strong></button>
+      <button type="button" role="tab" class="ft" id="ft-4" aria-selected="false" aria-controls="fp-4" tabindex="-1"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><b>50+</b><span>countries, 170+ courses</span><strong>Cornerstone migration</strong></button>
+    </div>
+    <div class="fpanel" role="tabpanel" id="fp-0" aria-labelledby="ft-0">
+    <div class="case"><span class="ktag">AI product</span><h3>AI Buddy: a personalised learning assistant</h3>
       <div class="par"><div><small>What it does</small>Gives employees personalised learning recommendations, writing help, assessment support and feedback on their learning progress, on top of the company LMS.</div><div><small>Human control</small>Personal data is redacted before it reaches the AI. Names, email addresses and contact details are replaced with anonymised stand-ins, so the model never sees the real ones.</div><div><small>Scale and result</small>About 3,500 employees have access. Adoption is an estimated 80 to 90%; I have not audited it.</div></div>
       <p class="kp"><span class="hlt">~3,500 employees</span> <span class="hlt">80–90% est. adoption</span> <span class="hlt">PII redaction</span> </p></div>
-    <div class="case rv"><span class="ktag">Rapid build</span><h3>In-house HRMS, built in two weeks</h3>
+    </div>
+    <div class="fpanel" role="tabpanel" id="fp-1" aria-labelledby="ft-1" hidden>
+    <div class="case"><span class="ktag">Rapid build</span><h3>In-house HRMS, built in two weeks</h3>
       <div class="par"><div><small>What it does</small>Runs core HR processes in one platform, replacing Zoho People.</div><div><small>Human control</small>Leave transactions, attendance corrections and employee-data changes need approval from the HR and Administration teams. They keep the authority; the system does not decide.</div><div><small>Scale and result</small>Designed for about 3,500 employees. Replacing Zoho People saves roughly ₹15–20 lakh a year (my estimate).</div></div>
       <p class="kp"><span class="hlt">2 weeks to build</span> <span class="hlt">~3,500 employees</span> <span class="hlt">~₹15–20 lakh saved a year</span> </p></div>
-    <div class="case rv"><span class="ktag">Enterprise AI</span><h3>AI-powered contract lifecycle platform</h3>
+    </div>
+    <div class="fpanel" role="tabpanel" id="fp-2" aria-labelledby="ft-2" hidden>
+    <div class="case"><span class="ktag">Enterprise AI</span><h3>AI-powered contract lifecycle platform</h3>
       <div class="par"><div><small>What it does</small>Drafts and reviews contracts, flags risky clauses, compares versions, runs approvals and e-signature.</div><div><small>Human control</small>AI flags the risks; Legal reviews every flagged clause and approves the final version before execution. Signing uses signer authentication, OTP verification, timestamps and an audit trail.</div><div><small>Scale and result</small>Used by about 25 to 30 people across Legal, Sales and Finance. Built in three weeks.</div></div>
       <p class="kp"><span class="hlt">3 weeks to build</span> <span class="hlt">25–30 users</span> <span class="hlt">Legal approves every contract</span> </p></div>
-    <div class="case rv"><span class="ktag">AI adoption</span><h3>AIME: AI for My Excellence</h3>
+    </div>
+    <div class="fpanel" role="tabpanel" id="fp-3" aria-labelledby="ft-3" hidden>
+    <div class="case"><span class="ktag">AI adoption</span><h3>AIME: AI for My Excellence</h3>
       <div class="par"><div><small>What it does</small>A CEO-sponsored AI literacy programme, delivered twice a month across three offices.</div><div><small>Human control</small>Impact is measured, not assumed: a value and impact report tracks AI proficiency, active usage, productivity improvement and session participation.</div><div><small>Scale and result</small>About 3,500 employees have access to AI tools. I am not quoting percentage gains here until I have the report in hand.</div></div>
       <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">3 offices</span> </p></div>
-    <div class="case rv"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
+    </div>
+    <div class="fpanel" role="tabpanel" id="fp-4" aria-labelledby="ft-4" hidden>
+    <div class="case"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
       <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone, delivered under Flatworld's name. I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
       <p class="kp"><span class="hlt">50+ countries</span> <span class="hlt">~3,500 users</span> <span class="hlt">170+ courses</span> <span class="hlt">Ahead of schedule</span> </p></div>
+    </div>
     <h3 class="ph rv">Earlier work</h3>
-    <div class="case rv"><h3>Onboarding took days of classroom time</h3>
-      <div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></div>
-
-    <div class="case rv"><h3>Training spend was tied to face-to-face delivery</h3>
-      <div class="par"><div><small>Problem</small>Sales managers and promoters depended on classroom sessions, which was expensive and slow to scale.</div><div><small>Action</small>Moved 700+ sales team managers to digital delivery and rolled out learning to ~12,500 promoters, integrated with the brand's own apps.</div><div><small>Result</small>About 30% lower training cost, roughly USD 100K a year. At Groupe SEB, moving from vendor-led to in-house online courses cut annual training spend by about 40%.</div></div></div>
-
-    <div class="case rv"><h3>Engineers kept leaving</h3>
-      <div class="par"><div><small>Problem</small>Engineering attrition was high. Interviews had no behavioural assessment, and engineers carried several projects each.</div><div><small>Action</small>Added a DISC behavioural assessment at the first interview stage, so fit with the working style was checked before hiring.</div><div><small>Result</small>Attrition fell and engineers took on several projects at once. I don't have a percentage to quote.</div></div></div>
-
-    <details class="more rv"><summary>Show 3 more examples</summary>
-    <div class="case rv"><h3>Nobody could see who was actually learning</h3>
-      <div class="par"><div><small>Problem</small>Standard LMS reports didn't connect assignment date, score and time spent.</div><div><small>Action</small>Built a SQL-based report builder showing course completion by assigned date against marks scored and completion date, plus time spent per course. Monthly LMS reports are shared with stakeholders.</div><div><small>Result</small>One view of progress, score and effort for each learner. Try the demo below.</div></div></div>
-
-    <div class="case rv"><h3>The upgrade and the AI assistant kept waiting</h3>
-      <div class="par"><div><small>Problem</small>The Moodle upgrade and an AI assistant for learners were pending for almost a year, waiting for developers.</div><div><small>Action</small>Having built an HRMS (2 weeks) and a contract platform (3 weeks) myself, I built both in about a week. Moodle is now on 5.3, upgraded step by step on staging first with full VM and database backups for rollback.</div><div><small>Result</small>AI Buddy is live across the employee environment: Python, LangChain, RAG and ChromaDB, with an abstraction layer so the model provider can change.</div></div></div>
-
-    <div class="case rv"><h3>Product launches needed ready frontline teams</h3>
-      <div class="par"><div><small>Problem</small>Promoters had to know new products before launch day across thousands of stores.</div><div><small>Action</small>Built product e-learning with mandatory certification, plus trainer recertification, store visits and a trainer network I governed.</div><div><small>Result</small>About 98% certification completion before launches at Xiaomi, and 95–98% at Sony. These are certification measures, separate from the LMS completion figures above.</div></div></div>
-
-</details>
+    <div class="elist rv">
+      <details class="ecase"><summary>Onboarding took days of classroom time</summary><div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></details>
+      <details class="ecase"><summary>Training spend was tied to face-to-face delivery</summary><div class="par"><div><small>Problem</small>Sales managers and promoters depended on classroom sessions, which was expensive and slow to scale.</div><div><small>Action</small>Moved 700+ sales team managers to digital delivery and rolled out learning to ~12,500 promoters, integrated with the brand's own apps.</div><div><small>Result</small>About 30% lower training cost, roughly USD 100K a year. At Groupe SEB, moving from vendor-led to in-house online courses cut annual training spend by about 40%.</div></div></details>
+      <details class="ecase"><summary>Engineers kept leaving</summary><div class="par"><div><small>Problem</small>Engineering attrition was high. Interviews had no behavioural assessment, and engineers carried several projects each.</div><div><small>Action</small>Added a DISC behavioural assessment at the first interview stage, so fit with the working style was checked before hiring.</div><div><small>Result</small>Attrition fell and engineers took on several projects at once. I don't have a percentage to quote.</div></div></details>
+      <details class="ecase"><summary>Nobody could see who was actually learning</summary><div class="par"><div><small>Problem</small>Standard LMS reports didn't connect assignment date, score and time spent.</div><div><small>Action</small>Built a SQL-based report builder showing course completion by assigned date against marks scored and completion date, plus time spent per course. Monthly LMS reports are shared with stakeholders.</div><div><small>Result</small>One view of progress, score and effort for each learner. Try the demo below.</div></div></details>
+      <details class="ecase"><summary>The upgrade and the AI assistant kept waiting</summary><div class="par"><div><small>Problem</small>The Moodle upgrade and an AI assistant for learners were pending for almost a year, waiting for developers.</div><div><small>Action</small>Having built an HRMS (2 weeks) and a contract platform (3 weeks) myself, I built both in about a week. Moodle is now on 5.3, upgraded step by step on staging first with full VM and database backups for rollback.</div><div><small>Result</small>AI Buddy is live across the employee environment: Python, LangChain, RAG and ChromaDB, with an abstraction layer so the model provider can change.</div></div></details>
+      <details class="ecase"><summary>Product launches needed ready frontline teams</summary><div class="par"><div><small>Problem</small>Promoters had to know new products before launch day across thousands of stores.</div><div><small>Action</small>Built product e-learning with mandatory certification, plus trainer recertification, store visits and a trainer network I governed.</div><div><small>Result</small>About 98% certification completion before launches at Xiaomi, and 95–98% at Sony. These are certification measures, separate from the LMS completion figures above.</div></div></details>
+    </div>
   </div>
 </section>
 
@@ -2160,6 +2234,52 @@ var PLANS = {
   apply(cur(),false);
   if(btn)btn.addEventListener('click',window.toggleTheme);
 })();
+
+/* proof tabs + experience accordion */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.ftabs .ft'));
+  function sel(i,focus){
+    tabs.forEach(function(t,k){
+      var on=k===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;
+      var p=document.getElementById(t.getAttribute('aria-controls'));if(p){if(on)p.removeAttribute('hidden');else p.setAttribute('hidden','');}
+    });
+    if(focus)tabs[i].focus();
+    if(window.track)window.track('case-'+i);
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(i);});
+    t.addEventListener('keydown',function(e){
+      var k=e.key,n=-1;
+      if(k==='ArrowRight'||k==='ArrowDown')n=(i+1)%tabs.length;
+      else if(k==='ArrowLeft'||k==='ArrowUp')n=(i+tabs.length-1)%tabs.length;
+      else if(k==='Home')n=0;else if(k==='End')n=tabs.length-1;
+      if(n>=0){e.preventDefault();sel(n,true);}
+    });
+  });
+  var jobs=[].slice.call(document.querySelectorAll('.job'));
+  jobs.forEach(function(j,idx){
+    var lis=[].slice.call(j.querySelectorAll('ul > li'));
+    if(lis.length<2)return;
+    lis.slice(1).forEach(function(li){li.classList.add('xtra');});
+    var b=document.createElement('button');b.type='button';b.className='more-b';
+    var n=lis.length-1;
+    function lab(){b.textContent=j.classList.contains('open')?'Show less':'+ '+n+' more';b.setAttribute('aria-expanded',j.classList.contains('open'));}
+    b.addEventListener('click',function(){j.classList.toggle('open');lab();});
+    lab();j._lab=lab;j.appendChild(b);
+  });
+  var tl=document.querySelector('.tl');
+  if(tl&&jobs.length){
+    var x=document.createElement('button');x.type='button';x.className='btn xall';x.textContent='Expand all roles';
+    x.addEventListener('click',function(){
+      var open=x.dataset.o!=='1';x.dataset.o=open?'1':'0';
+      jobs.forEach(function(j){if(j._lab){j.classList.toggle('open',open);j._lab();}});
+      x.textContent=open?'Collapse all roles':'Expand all roles';
+    });
+    tl.parentNode.insertBefore(x,tl);
+  }
+})();
+
+(function(){var v=document.querySelector('.vid video');if(v)v.addEventListener('play',function(){if(window.track)window.track('video-play',true);});})();
 </script>
 </body>
 </html>
