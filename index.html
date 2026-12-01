@@ -717,7 +717,18 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 .labnav:not(.open) .lg:not(:has(.pill:not(.xtra))):not(:has(.pill[aria-pressed="true"])){display:none}
 .moredemos{margin:0 0 18px}
 @media(max-width:700px){.flow{grid-template-columns:1fr 1fr;gap:8px}.flow li{padding:10px 12px}.flow li span{font-size:.8rem;line-height:1.4}.lp-side{padding:16px}.fnote{font-size:.84rem}.quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-20px;padding-right:20px;scrollbar-width:none}.quotes figure{flex:0 0 84%;scroll-snap-align:start}.quotes blockquote{font-size:.92rem}.router{margin-top:14px}}
-.lpfig{margin:0 0 20px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}.lpfig img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 6%}.lpfig figcaption{padding:8px 14px;font-size:.8rem;color:var(--muted)}.kp.tools{display:flex;flex-wrap:wrap;gap:8px;border-top:0;padding-top:0;margin:0 0 18px}
+.wf{list-style:none;display:flex;gap:26px;margin:14px 0 8px;padding:0}
+.wf li{flex:1;position:relative;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:12px;padding:12px 14px}
+.wf li+li::before{content:"\2192";position:absolute;left:-22px;top:50%;transform:translateY(-50%);color:var(--accent2);font-weight:700}
+.wf li b{display:block;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text);margin-bottom:3px}
+.wf li span{color:var(--muted);font-size:.9rem;line-height:1.45}
+.wf li.hum{border-top-color:#f0b35a}
+.wf.flat{gap:12px}.wf.flat li::before{display:none}.wf.flat li{text-align:center}
+.wf.flat li b{font-size:1.15rem;letter-spacing:0;text-transform:none}
+.wfnote{color:var(--muted);font-size:.9rem;margin:6px 0 14px}
+.wfwrap{margin:0 0 20px}.wfh{font-size:1.05rem;margin:0 0 4px}
+@media(max-width:700px){.wf{flex-direction:column;gap:24px}.wf.flat{gap:10px}.wf li+li::before{content:"\2193";left:50%;top:-20px;transform:translateX(-50%)}}
+.kp.tools{display:flex;flex-wrap:wrap;gap:8px;border-top:0;padding-top:0;margin:0 0 18px}
 </style>
 </head>
 <body>
@@ -796,7 +807,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   <div class="wrap">
     <h2 class="rv">LearnPilot: your next course, picked for you</h2>
     <p class="sub rv">A learning guide on top of the LMS. Learners talk to the guide, and the LMS keeps the records underneath.</p>
-    <figure class="lpfig rv"><img src="img/ai-buddy-workspace.jpg" width="1200" height="676" loading="lazy" decoding="async" alt="Concept illustration of a person at a laptop beside an AI learning assistant panel: personal-data redaction, course recommendations, assessments and feedback, progress and insights"><figcaption>Concept illustration (AI-generated). The capabilities are described in the text on this page.</figcaption></figure>
+    <div class="wfwrap rv"><h3 class="wfh">How a request flows through AI Buddy</h3><ol class="wf" aria-label="How AI Buddy handles a request"><li><b>Employee input</b><span>A question, writing need or learning request</span></li><li class="hum"><b>PII redaction</b><span>Names, email addresses and contact details are redacted and replaced before the AI sees them</span></li><li><b>AI Buddy</b><span>Learning recommendations, writing help and assessment support</span></li><li><b>Learning insights</b><span>Progress, feedback and development recommendations</span></li></ol><p class="wfnote">Confirmed control: personal data is redacted before it reaches the AI. The employee reviews and uses what the assistant suggests.</p></div>
     <div class="lp rv">
       <ol class="flow">
         <li><b>1 · Ask</b><span>The learner opens the guide and sees one clear next step, not a catalogue.</span></li>
@@ -905,24 +916,28 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="fpanel" role="tabpanel" id="fp-1" aria-labelledby="ft-1" hidden>
     <div class="case"><span class="ktag">Rapid build</span><h3>In-house HRMS, built in two weeks</h3>
       <p class="sum"><span><small>Problem</small>HR work ran on a paid external tool.</span><span><small>Built</small>An in-house HRMS, built in two weeks.</span><span><small>Result</small>Replaces Zoho People, about ₹15–20 lakh a year (estimate).</span></p>
+      <ol class="wf" aria-label="Approval flow in the in-house HRMS"><li><b>Employee request</b><span>Leave, attendance correction or employee-data change</span></li><li class="hum"><b>HR + Admin review</b><span>HR and Administration teams review the request and keep approval authority</span></li><li><b>Approved update</b><span>Only an approved transaction changes the employee record</span></li></ol><p class="wfnote">A person approves every change. Nothing is approved automatically.</p>
       <div class="par"><div><small>What it does</small>Runs core HR processes in one platform, replacing Zoho People.</div><div><small>Human control</small>Leave transactions, attendance corrections and employee-data changes need approval from the HR and Administration teams. They keep the authority; the system does not decide.</div><div><small>Scale and result</small>Designed for about 3,500 employees. Replacing Zoho People saves roughly ₹15–20 lakh a year (my estimate).</div></div>
       <p class="kp"><span class="hlt">2 weeks to build</span> <span class="hlt">~3,500 employees</span> <span class="hlt">~₹15–20 lakh saved a year</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-2" aria-labelledby="ft-2" hidden>
     <div class="case"><span class="ktag">Enterprise AI</span><h3>AI-powered contract lifecycle platform</h3>
       <p class="sum"><span><small>Problem</small>Contracts moved slowly across Legal, Sales and Finance.</span><span><small>Built</small>An AI contract platform in three weeks.</span><span><small>Result</small>Legal approves every contract; 25–30 users.</span></p>
+      <ol class="wf" aria-label="Approval flow in the contract platform"><li><b>Contract intake</b><span>A contract enters the workflow</span></li><li><b>AI-assisted review</b><span>Clause extraction and risky-clause flags</span></li><li class="hum"><b>Legal approval</b><span>Legal reviews flagged clauses and approves the final version</span></li><li><b>Execution + audit trail</b><span>Signed only after Legal approval, with a record of the steps</span></li></ol><p class="wfnote">AI supports the review. Legal decides.</p>
       <div class="par"><div><small>What it does</small>Drafts and reviews contracts, flags risky clauses, compares versions, runs approvals and e-signature.</div><div><small>Human control</small>AI flags the risks; Legal reviews every flagged clause and approves the final version before execution. Signing uses signer authentication, OTP verification, timestamps and an audit trail.</div><div><small>Scale and result</small>Used by about 25 to 30 people across Legal, Sales and Finance. Built in three weeks.</div></div>
       <p class="kp"><span class="hlt">3 weeks to build</span> <span class="hlt">25–30 users</span> <span class="hlt">Legal approves every contract</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-3" aria-labelledby="ft-3" hidden>
     <div class="case"><span class="ktag">AI adoption</span><h3>AIME: AI for My Excellence</h3>
       <p class="sum"><span><small>Problem</small>People used AI in isolated, basic ways.</span><span><small>Built</small>A CEO-sponsored AI literacy programme.</span><span><small>Result</small>A value and impact report measured the outcomes.</span></p>
+      <ol class="wf flat" aria-label="What the AIME value and impact report measured"><li><b>AI proficiency</b><span>Capability and practical understanding</span></li><li><b>Active usage</b><span>Use of AI tools in day-to-day work</span></li><li><b>Productivity</b><span>Productivity improvement</span></li><li class="hum"><b>Participation</b><span>Session participation and programme reach</span></li></ol><p class="wfnote">All four dimensions were measured in the report. The figures are company-confidential and not published.</p>
       <div class="par"><div><small>What I did</small>Led the programme end to end: designed the sessions, onboarded and briefed facilitators, and ran the internal communications.</div><div><small>Approach</small>Moved people from basic prompts to structured, responsible use of AI in their own day-to-day work.</div><div><small>Scale and result</small>Twice a month across three offices. A value and impact report measured proficiency, active usage, productivity and participation. The figures are company-confidential, so I do not publish them.</div></div>
       <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">3 offices</span> <span class="hlt">Value and impact report</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-4" aria-labelledby="ft-4" hidden>
     <div class="case"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
       <p class="sum"><span><small>Problem</small>A global client had to move LMS platforms.</span><span><small>Built</small>I owned the learning-side migration workstream.</span><span><small>Result</small>50+ countries, delivered ahead of schedule.</span></p>
+      <ol class="wf flat" aria-label="Scale of the Cornerstone migration"><li><b>~3,500</b><span>users</span></li><li><b>50+</b><span>countries</span></li><li><b>170+</b><span>courses</span></li></ol><p class="wfnote">Confidential client, not named. Delivered ahead of schedule.</p>
       <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone. I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
       <p class="kp"><span class="hlt">50+ countries</span> <span class="hlt">~3,500 users</span> <span class="hlt">170+ courses</span> <span class="hlt">Ahead of schedule</span> </p></div>
     </div>
