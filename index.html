@@ -717,6 +717,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 .labnav:not(.open) .lg:not(:has(.pill:not(.xtra))):not(:has(.pill[aria-pressed="true"])){display:none}
 .moredemos{margin:0 0 18px}
 @media(max-width:700px){.flow{grid-template-columns:1fr 1fr;gap:8px}.flow li{padding:10px 12px}.flow li span{font-size:.8rem;line-height:1.4}.lp-side{padding:16px}.fnote{font-size:.84rem}.quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-20px;padding-right:20px;scrollbar-width:none}.quotes figure{flex:0 0 84%;scroll-snap-align:start}.quotes blockquote{font-size:.92rem}.router{margin-top:14px}}
+.lpfig{margin:0 0 20px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}.lpfig img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;object-position:center 6%}.lpfig figcaption{padding:8px 14px;font-size:.8rem;color:var(--muted)}.kp.tools{display:flex;flex-wrap:wrap;gap:8px;border-top:0;padding-top:0;margin:0 0 18px}
 </style>
 </head>
 <body>
@@ -795,6 +796,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   <div class="wrap">
     <h2 class="rv">LearnPilot: your next course, picked for you</h2>
     <p class="sub rv">A learning guide on top of the LMS. Learners talk to the guide, and the LMS keeps the records underneath.</p>
+    <figure class="lpfig rv"><img src="img/ai-buddy-workspace.jpg" width="1200" height="676" loading="lazy" decoding="async" alt="Concept illustration of a person at a laptop beside an AI learning assistant panel: personal-data redaction, course recommendations, assessments and feedback, progress and insights"><figcaption>Concept illustration (AI-generated). The capabilities are described in the text on this page.</figcaption></figure>
     <div class="lp rv">
       <ol class="flow">
         <li><b>1 · Ask</b><span>The learner opens the guide and sees one clear next step, not a catalogue.</span></li>
@@ -851,10 +853,10 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
       <div class="vcap"><b>Watch: 60 seconds, no sound</b><span>An access request waits for approval, personal data is masked, a prompt attack is blocked.</span><a class="btn primary" href="#lab" data-lab="d-cop">Try it yourself</a></div>
     </div>
 
-    <details class="more rv"><summary>How my builds are controlled (risk matrix)</summary>
+    <details class="more rv"><summary>How I design AI builds for control (design principles)</summary>
     <div class="demo" id="d-ctl">
-      <p class="why">The OWASP list of top risks for AI applications (2026) keeps prompt injection first and has raised excessive agency, an AI doing more than it should, to third. Here is how I design against the ones that matter most for workplace assistants, and where you can see it above.</p>
-      <div class="tw"><table><thead><tr><th>Risk</th><th>What I do</th><th>See it</th></tr></thead><tbody>
+      <p class="why">The OWASP list of top risks for AI applications (2026) keeps prompt injection first and has raised excessive agency, an AI doing more than it should, to third. Here is how I design against the ones that matter most for workplace assistants, and where you can see the pattern above. These are design principles, not a list of audited production controls. The one I have confirmed in AI Buddy is personal-data redaction before the AI.</p>
+      <div class="tw"><table><thead><tr><th>Risk</th><th>Design principle</th><th>See it</th></tr></thead><tbody>
         <tr><td>Prompt injection</td><td>Scan inputs, keep credentials and write access in application code and never in the model, treat retrieved text as data</td><td>Guardrails demo</td></tr>
         <tr><td>Sensitive data disclosure</td><td>Mask personal data before the model, role-based access to each data class, least privilege</td><td>Guardrails demo</td></tr>
         <tr><td>Excessive agency</td><td>Risk tiers: AI acts alone only on low-risk, reversible tasks; everything else needs a person's approval, with a reason for high-risk</td><td>Approval queue</td></tr>
@@ -914,14 +916,14 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     </div>
     <div class="fpanel" role="tabpanel" id="fp-3" aria-labelledby="ft-3" hidden>
     <div class="case"><span class="ktag">AI adoption</span><h3>AIME: AI for My Excellence</h3>
-      <p class="sum"><span><small>Problem</small>People used AI in isolated, basic ways.</span><span><small>Built</small>A CEO-sponsored AI literacy programme.</span><span><small>Result</small>Twice a month across three offices.</span></p>
-      <div class="par"><div><small>What I did</small>Led the programme end to end: designed the sessions, onboarded and briefed facilitators, and ran the internal communications.</div><div><small>Approach</small>Moved people from basic prompts to structured, responsible use of AI in their own day-to-day work.</div><div><small>Scale</small>Twice a month across three offices. Outcomes belong to the company, so I do not publish them.</div></div>
-      <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">3 offices</span> </p></div>
+      <p class="sum"><span><small>Problem</small>People used AI in isolated, basic ways.</span><span><small>Built</small>A CEO-sponsored AI literacy programme.</span><span><small>Result</small>A value and impact report measured the outcomes.</span></p>
+      <div class="par"><div><small>What I did</small>Led the programme end to end: designed the sessions, onboarded and briefed facilitators, and ran the internal communications.</div><div><small>Approach</small>Moved people from basic prompts to structured, responsible use of AI in their own day-to-day work.</div><div><small>Scale and result</small>Twice a month across three offices. A value and impact report measured proficiency, active usage, productivity and participation. The figures are company-confidential, so I do not publish them.</div></div>
+      <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">3 offices</span> <span class="hlt">Value and impact report</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-4" aria-labelledby="ft-4" hidden>
     <div class="case"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
       <p class="sum"><span><small>Problem</small>A global client had to move LMS platforms.</span><span><small>Built</small>I owned the learning-side migration workstream.</span><span><small>Result</small>50+ countries, delivered ahead of schedule.</span></p>
-      <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone, . I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
+      <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone. I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
       <p class="kp"><span class="hlt">50+ countries</span> <span class="hlt">~3,500 users</span> <span class="hlt">170+ courses</span> <span class="hlt">Ahead of schedule</span> </p></div>
     </div>
         <h3 class="ph rv">What colleagues say</h3>
@@ -932,6 +934,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     </div>
     <h3 class="ph rv">Earlier work</h3>
     <div class="elist rv">
+      <details class="ecase" open><summary>Project managers needed a structured skills path</summary><div class="par"><div><small>Problem</small>Project managers had no structured, assessed route to build their skills.</div><div><small>Action</small>Designed a four-phase programme: courses in each phase, a passed assessment to unlock the next, then a certificate and a development report. Try the demo below.</div><div><small>Result</small>25 project managers completed all four phases, with an average assessment score above 85%.</div></div></details>
       <details class="ecase"><summary>Onboarding took days of classroom time</summary><div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></details>
       <details class="ecase"><summary>Training spend was tied to face-to-face delivery</summary><div class="par"><div><small>Problem</small>Sales managers and promoters depended on classroom sessions, which was expensive and slow to scale.</div><div><small>Action</small>Moved 700+ sales team managers to digital delivery and rolled out learning to ~12,500 promoters, integrated with the brand's own apps.</div><div><small>Result</small>About 30% lower training cost, roughly USD 100K a year. At Groupe SEB, moving from vendor-led to in-house online courses cut annual training spend by about 40%.</div></div></details>
 
@@ -951,8 +954,11 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
       <div class="stat rv"><b data-n="3500" data-suffix="">3,500</b><span>employees on the iThrive Moodle platform I built, across ~14 departments</span></div>
       <div class="stat rv"><b data-n="85" data-suffix="–90%">85–90%</b><span>course completion on iThrive</span></div>
       <div class="stat rv"><b data-n="50" data-suffix="+">50+</b><span>countries in the Cornerstone client environment I migrated (~3,500 users, ~170 courses)</span></div>
+      <div class="stat rv"><b data-n="25" data-suffix=" PMs">25 PMs</b><span>project managers completed all four phases of the programme I designed, with an average assessment score above 85%</span></div>
+      <div class="stat rv"><b data-n="95" data-suffix="–98%">95–98%</b><span>mandatory product-certification completion among Sony promoters (a separate measure from the LMS completion above)</span></div>
       <div class="stat rv"><b data-pre="~" data-n="98" data-suffix="%">~98%</b><span>mandatory product-certification completion among Xiaomi promoters before launches</span></div>
       <div class="stat rv"><b data-pre="~" data-n="30" data-suffix="%">~30%</b><span>training-cost reduction at LG (~USD 100K a year) by moving to digital delivery</span></div>
+      <div class="stat rv"><b>₹15–20 lakh</b><span>estimated annual saving from the in-house HRMS replacing an external people platform (my estimate)</span></div>
       <div class="stat rv"><b data-n="25" data-suffix="%">25%</b><span>cut in onboarding time after redesigning induction into a ~5-hour self-paced module</span></div>
     </div>
   </div>
@@ -989,7 +995,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 
     <div class="demo rv" id="d-guard">
       <h3>Security guardrails, live <span class="badge">Live</span></h3>
-      <p class="why">Every message passes four checks before the AI sees it. Paste or type anything (please use fake data), or load a sample. Nothing is sent anywhere.</p>
+      <p class="why">Every message passes four checks before the AI sees it. Paste or type anything (please use fake data), or load a sample. Nothing is sent anywhere. This shows the pattern in your browser; personal-data redaction is the check I have confirmed in AI Buddy, and the others show the design I would apply.</p>
       <div class="pills" id="gd-pills">
         <button class="pill" data-s="pii">Sample: personal data</button>
         <button class="pill" data-s="inj">Sample: prompt attack</button>
@@ -1111,7 +1117,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     </div>
 
     <div class="demo rv" id="d-hr">
-      <h3>iPeople360: in-house HRMS &amp; talent suite <span class="badge">Simulated</span></h3>
+      <h3>In-house HRMS &amp; talent suite <span class="badge">Simulated</span></h3>
       <p class="why">I built this HRMS in-house to replace an external people platform. It is a full HRMS I built in-house. This demo replays the main flows with sample people so you can click through them.</p>
       <div class="pills" id="hr-tabs">
         <button class="pill on" data-t="hire">Hiring pipeline</button>
@@ -1246,6 +1252,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   <div class="wrap">
     <h2 class="rv">Skills &amp; credentials</h2>
     <p class="sub rv">The toolkit behind the work.</p>
+    <p class="kp tools rv"><span class="hlt">Python</span> <span class="hlt">LangChain</span> <span class="hlt">ChromaDB</span> <span class="hlt">.NET Core</span> <span class="hlt">Moodle</span> <span class="hlt">Cornerstone</span> <span class="hlt">Claude</span> <span class="hlt">Claude Code</span> <span class="hlt">SQL</span> <span class="hlt">SSO &amp; APIs</span></p>
     <div class="skills">
       <div class="panel rv"><h3>Learning strategy &amp; leadership</h3><p>L&amp;D operating models, TNA and capability frameworks, first-time manager programmes, Train-the-Trainer, national trainer networks, vendor and stakeholder management.</p></div>
       <div class="panel rv"><h3>Learning technology</h3><p>Cornerstone OnDemand, Moodle (design, administration, integration), SCORM, xAPI, assessments, certification and learning analytics.</p></div>
@@ -1578,7 +1585,7 @@ var PLANS = {
 })();
 
 
-/* iPeople360 HRMS demo */
+/* In-house HRMS demo */
 (function () {
   var body = document.getElementById('hr-body'), tabs = document.getElementById('hr-tabs'), toast = document.getElementById('hr-toast');
   var stages = ['Applied', 'Screening', 'Interview', 'Offer', 'Joined'];
