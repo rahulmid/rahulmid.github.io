@@ -687,6 +687,37 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   .vid{padding:10px;gap:12px}
 }
 </style>
+<style id="v12">
+.router{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:18px;font-size:.92rem}
+.router span{color:var(--muted)}
+.router a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.router a:hover{border-color:var(--accent)}
+#flagship{padding-top:56px}
+.lp{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.lp{grid-template-columns:1fr}}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.flow li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.flow li b{display:block;color:var(--accent2);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.flow li span{color:var(--muted)}
+.lp-side{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.lp-side .kp{margin-top:0;border-top:0;padding-top:0}
+.fnote{color:var(--muted);font-size:.92rem;margin:12px 0 4px}
+.sum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 14px}
+.sum span{font-weight:600;line-height:1.35}
+.sum small{display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin-bottom:2px}
+@media(max-width:820px){.sum{grid-template-columns:1fr;gap:8px}}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 28px}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}}
+.quotes figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.quotes blockquote{margin:0 0 10px;line-height:1.5}
+.quotes blockquote:before{content:"\201C";color:var(--accent2);font-size:1.6rem;line-height:0;vertical-align:-.35em;margin-right:4px}
+.quotes figcaption{color:var(--muted);font-size:.85rem}
+.quotes figcaption b{color:var(--text)}
+.labnav:not(.open) .pill.xtra:not([aria-pressed="true"]){display:none}
+.labnav:not(.open) .lg:not(:has(.pill:not(.xtra))):not(:has(.pill[aria-pressed="true"])){display:none}
+.moredemos{margin:0 0 18px}
+@media(max-width:700px){.flow{grid-template-columns:1fr 1fr;gap:8px}.flow li{padding:10px 12px}.flow li span{font-size:.8rem;line-height:1.4}.lp-side{padding:16px}.fnote{font-size:.84rem}.quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-20px;padding-right:20px;scrollbar-width:none}.quotes figure{flex:0 0 84%;scroll-snap-align:start}.quotes blockquote{font-size:.92rem}.router{margin-top:14px}}
+</style>
 </head>
 <body>
 <a class="skiplink" href="#main">Skip to content</a>
@@ -718,6 +749,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">Menu</button>
     <button class="kbtn" id="pal-open" type="button" aria-label="Open quick navigation">Jump <kbd id="kbd">Ctrl K</kbd></button>
     <ul id="nav-links">
+      <li><a href="#flagship">LearnPilot</a></li>
       <li><a href="#builder">AI builder</a></li>
       <li><a href="#process">How I work</a></li>
       <li><a href="#proof">Proof</a></li>
@@ -740,6 +772,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
       <button class="btn primary" id="tour-start" type="button">Take the 5-minute tour</button>
       <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
+    <nav class="router" aria-label="Where to start"><span>Start here:</span><a href="#proof">I'm hiring</a><a href="#flagship">I have a learning problem</a><a href="#lab">Just looking, show me</a></nav>
     <div class="hv" aria-hidden="true">
       <div class="hv-in" id="hv">
         <div class="hv-top"><i></i><i></i><i></i><span>Approval flow · sample</span></div>
@@ -757,6 +790,26 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <p class="prev">18+ years across <b>Flatworld</b><i>/</i><b>Xiaomi</b><i>/</i><b>LG Electronics</b><i>/</i><b>Groupe SEB</b><i>/</i><b>Sony India</b></p>
   </div>
 </header>
+
+<section id="flagship">
+  <div class="wrap">
+    <h2 class="rv">LearnPilot: your next course, picked for you</h2>
+    <p class="sub rv">A learning guide on top of the LMS. Learners talk to the guide, and the LMS keeps the records underneath.</p>
+    <div class="lp rv">
+      <ol class="flow">
+        <li><b>1 · Ask</b><span>The learner opens the guide and sees one clear next step, not a catalogue.</span></li>
+        <li><b>2 · Match</b><span>It picks the next course from their role, activity and results.</span></li>
+        <li><b>3 · Learn</b><span>They start, resume and finish assigned courses from the guide.</span></li>
+        <li><b>4 · Approve</b><span>A named owner approves what the guide may recommend. Every suggestion is logged.</span></li>
+      </ol>
+      <div class="lp-side">
+        <p class="kp"><span class="hlt">Built on AI Buddy, live at Flatworld</span> <span class="hlt">~3,500 employees with access</span> <span class="hlt">Personal data redacted before the AI</span></p>
+        <p class="fnote">Under the hood: Python, LangChain, retrieval over ChromaDB and the Moodle API, with a provider layer so the AI model can be swapped. Today at Flatworld the assistant sits inside the LMS environment; the guide-first experience is the version I am packaging as LearnPilot.</p>
+        <div class="cta"><button class="btn primary" type="button" data-open-demo="d-ai">Try the AI Buddy demo</button><a class="btn" href="#contact">Talk to me about it</a></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="about">
   <div class="wrap about">
@@ -843,28 +896,39 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     </div>
     <div class="fpanel" role="tabpanel" id="fp-0" aria-labelledby="ft-0">
     <div class="case"><span class="ktag">AI product</span><h3>AI Buddy: a personalised learning assistant</h3>
+      <p class="sum"><span><small>Problem</small>Employees did not know what to learn next.</span><span><small>Built</small>A personal assistant on top of the LMS.</span><span><small>Result</small>About 3,500 employees have access.</span></p>
       <div class="par"><div><small>What it does</small>Gives employees personalised learning recommendations, writing help, assessment support and feedback on their learning progress, on top of the company LMS.</div><div><small>Human control</small>Personal data is redacted before it reaches the AI. Names, email addresses and contact details are replaced with anonymised stand-ins, so the model never sees the real ones.</div><div><small>Scale and result</small>About 3,500 employees have access. Adoption is an estimated 80 to 90%; I have not audited it.</div></div>
       <p class="kp"><span class="hlt">~3,500 employees</span> <span class="hlt">80–90% est. adoption</span> <span class="hlt">PII redaction</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-1" aria-labelledby="ft-1" hidden>
     <div class="case"><span class="ktag">Rapid build</span><h3>In-house HRMS, built in two weeks</h3>
+      <p class="sum"><span><small>Problem</small>HR work ran on a paid external tool.</span><span><small>Built</small>An in-house HRMS, built in two weeks.</span><span><small>Result</small>Replaces Zoho People, about ₹15–20 lakh a year (estimate).</span></p>
       <div class="par"><div><small>What it does</small>Runs core HR processes in one platform, replacing Zoho People.</div><div><small>Human control</small>Leave transactions, attendance corrections and employee-data changes need approval from the HR and Administration teams. They keep the authority; the system does not decide.</div><div><small>Scale and result</small>Designed for about 3,500 employees. Replacing Zoho People saves roughly ₹15–20 lakh a year (my estimate).</div></div>
       <p class="kp"><span class="hlt">2 weeks to build</span> <span class="hlt">~3,500 employees</span> <span class="hlt">~₹15–20 lakh saved a year</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-2" aria-labelledby="ft-2" hidden>
     <div class="case"><span class="ktag">Enterprise AI</span><h3>AI-powered contract lifecycle platform</h3>
+      <p class="sum"><span><small>Problem</small>Contracts moved slowly across Legal, Sales and Finance.</span><span><small>Built</small>An AI contract platform in three weeks.</span><span><small>Result</small>Legal approves every contract; 25–30 users.</span></p>
       <div class="par"><div><small>What it does</small>Drafts and reviews contracts, flags risky clauses, compares versions, runs approvals and e-signature.</div><div><small>Human control</small>AI flags the risks; Legal reviews every flagged clause and approves the final version before execution. Signing uses signer authentication, OTP verification, timestamps and an audit trail.</div><div><small>Scale and result</small>Used by about 25 to 30 people across Legal, Sales and Finance. Built in three weeks.</div></div>
       <p class="kp"><span class="hlt">3 weeks to build</span> <span class="hlt">25–30 users</span> <span class="hlt">Legal approves every contract</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-3" aria-labelledby="ft-3" hidden>
     <div class="case"><span class="ktag">AI adoption</span><h3>AIME: AI for My Excellence</h3>
-      <div class="par"><div><small>What it does</small>A CEO-sponsored AI literacy programme, delivered twice a month across three offices.</div><div><small>Human control</small>Impact is measured, not assumed: a value and impact report tracks AI proficiency, active usage, productivity improvement and session participation.</div><div><small>Scale and result</small>About 3,500 employees have access to AI tools. I am not quoting percentage gains here until I have the report in hand.</div></div>
+      <p class="sum"><span><small>Problem</small>People used AI in isolated, basic ways.</span><span><small>Built</small>A CEO-sponsored AI literacy programme.</span><span><small>Result</small>Twice a month across three offices.</span></p>
+      <div class="par"><div><small>What I did</small>Led the programme end to end: designed the sessions, onboarded and briefed facilitators, and ran the internal communications.</div><div><small>Approach</small>Moved people from basic prompts to structured, responsible use of AI in their own day-to-day work.</div><div><small>Scale</small>Twice a month across three offices. About 3,500 employees have access to AI tools (access, not measured use). Results are company-level, so I do not publish them.</div></div>
       <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">3 offices</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-4" aria-labelledby="ft-4" hidden>
     <div class="case"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
+      <p class="sum"><span><small>Problem</small>A global client had to move LMS platforms.</span><span><small>Built</small>I owned the learning-side migration workstream.</span><span><small>Result</small>50+ countries, delivered ahead of schedule.</span></p>
       <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone, delivered under Flatworld's name. I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
       <p class="kp"><span class="hlt">50+ countries</span> <span class="hlt">~3,500 users</span> <span class="hlt">170+ courses</span> <span class="hlt">Ahead of schedule</span> </p></div>
+    </div>
+        <h3 class="ph rv">What colleagues say</h3>
+    <div class="quotes rv" tabindex="0" role="group" aria-label="Quotes from colleagues">
+      <figure><blockquote>Having worked closely with Rahul, I can confidently say that his expertise in scaling learning operations and driving AI adoption is truly exceptional. His ability to build future proof AI-enabled native platforms and develop comprehensive assessment roadmaps sets him apart as a visionary leader in the L&amp;D space.</blockquote><figcaption><b>Shraman Banerjee</b>, Associate Vice President · LinkedIn comment</figcaption></figure>
+      <figure><blockquote>Understanding the core problem and listening to the people involved is always the most important first step.</blockquote><figcaption><b>Shraman Banerjee</b>, Associate Vice President · LinkedIn comment on my first-LMS story</figcaption></figure>
+      <figure><blockquote>One thing that particularly stands out is his ability to understand people, listen to what they're trying to communicate, and find practical ways to help.</blockquote><figcaption><b>Johnston Aranha</b>, Account Manager · LinkedIn recommendation</figcaption></figure>
     </div>
     <h3 class="ph rv">Earlier work</h3>
     <div class="elist rv">
@@ -898,7 +962,8 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   <div class="wrap">
     <h2 class="rv">Demo lab: working tools</h2>
     <p class="sub rv">Pick one. Everything runs in your browser on sample data, not real employee or client data. Not sure where to start? <button class="linkbtn" id="tour-start2" type="button">Take the 5-minute tour</button></p>
-    <div class="labnav rv" id="labnav"><div class="lg"><span>AI builder</span><button type="button" class="pill" data-d="d-cop" aria-pressed="false">Copilot and approvals</button><button type="button" class="pill" data-d="d-guard" aria-pressed="false">Security guardrails</button><button type="button" class="pill" data-d="d-tri" aria-pressed="false">Train, support or automate?</button><button type="button" class="pill" data-d="d-roi" aria-pressed="false">Time and cost freed</button></div><div class="lg"><span>Learning design</span><button type="button" class="pill" data-d="d-planner" aria-pressed="false">Solution planner</button><button type="button" class="pill" data-d="d-plan" aria-pressed="false">First 90 days</button><button type="button" class="pill" data-d="d-calc" aria-pressed="false">Training cost estimator</button><button type="button" class="pill" data-d="d-disc" aria-pressed="false">DISC assessment</button><button type="button" class="pill" data-d="d-pm" aria-pressed="false">PM skills programme</button></div><div class="lg"><span>Platforms and data</span><button type="button" class="pill" data-d="d-ai" aria-pressed="false">AI Buddy</button><button type="button" class="pill" data-d="d-rep" aria-pressed="false">Report builder</button><button type="button" class="pill" data-d="d-hr" aria-pressed="false">HRMS</button><button type="button" class="pill" data-d="d-suite" aria-pressed="false">CLM, journey and 360°</button></div></div>
+    <div class="labnav rv" id="labnav"><div class="lg"><span>AI builder</span><button type="button" class="pill" data-d="d-cop" aria-pressed="false">Copilot and approvals</button><button type="button" class="pill xtra" data-d="d-guard" aria-pressed="false">Security guardrails</button><button type="button" class="pill xtra" data-d="d-tri" aria-pressed="false">Train, support or automate?</button><button type="button" class="pill xtra" data-d="d-roi" aria-pressed="false">Time and cost freed</button></div><div class="lg"><span>Learning design</span><button type="button" class="pill xtra" data-d="d-planner" aria-pressed="false">Solution planner</button><button type="button" class="pill xtra" data-d="d-plan" aria-pressed="false">First 90 days</button><button type="button" class="pill xtra" data-d="d-calc" aria-pressed="false">Training cost estimator</button><button type="button" class="pill" data-d="d-disc" aria-pressed="false">DISC assessment</button><button type="button" class="pill xtra" data-d="d-pm" aria-pressed="false">PM skills programme</button></div><div class="lg"><span>Platforms and data</span><button type="button" class="pill" data-d="d-ai" aria-pressed="false">AI Buddy</button><button type="button" class="pill xtra" data-d="d-rep" aria-pressed="false">Report builder</button><button type="button" class="pill xtra" data-d="d-hr" aria-pressed="false">HRMS</button><button type="button" class="pill xtra" data-d="d-suite" aria-pressed="false">CLM, journey and 360°</button></div></div>
+    <p class="moredemos rv"><button class="btn" type="button" id="demo-more" aria-expanded="false" aria-controls="labnav">Show all 13 demos</button></p>
     <div class="labtools rv"><button class="linkbtn" id="lab-copy" type="button">Copy link to this demo</button> <span class="hint2">Press <kbd class="k2">Ctrl K</kbd> to jump to any demo.</span></div>
     <div id="labbody">
     <div class="demo rv" id="d-cop">
@@ -2112,7 +2177,7 @@ var PLANS = {
   });
 
   /* section spy: nav links + rail */
-  var SEC = [['about', 'About'], ['builder', 'AI builder'], ['process', 'How I work'], ['proof', 'Proof'], ['impact', 'Impact'], ['lab', 'Demo lab'], ['experience', 'Experience'], ['skills', 'Skills'], ['contact', 'Contact']];
+  var SEC = [['flagship', 'LearnPilot'], ['about', 'About'], ['builder', 'AI builder'], ['process', 'How I work'], ['proof', 'Proof'], ['impact', 'Impact'], ['lab', 'Demo lab'], ['experience', 'Experience'], ['skills', 'Skills'], ['contact', 'Contact']];
   var rail = $('rail');
   rail.innerHTML = SEC.map(function (x) { return '<a href="#' + x[0] + '" aria-label="' + x[1] + '"><span>' + x[1] + '</span><i></i></a>'; }).join('');
   var navA = {}; Array.prototype.forEach.call(document.querySelectorAll('nav ul a'), function (a) { navA[a.getAttribute('href')] = a; });
@@ -2280,6 +2345,20 @@ var PLANS = {
 })();
 
 (function(){var v=document.querySelector('.vid video');if(v)v.addEventListener('play',function(){if(window.track)window.track('video-play',true);});})();
+
+  /* v12: demo toggle and demo links */
+  (function () {
+    var nav = document.getElementById('labnav'), b = document.getElementById('demo-more');
+    if (b && nav) b.addEventListener('click', function () {
+      var o = nav.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false');
+      b.textContent = o ? 'Show fewer demos' : 'Show all 13 demos';
+    });
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-open-demo]'); if (!t) return;
+      var pill = document.querySelector('.pill[data-d="' + t.getAttribute('data-open-demo') + '"]');
+      if (pill) { pill.click(); var l = document.getElementById('lab'); if (l) l.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  })();
 </script>
 </body>
 </html>
