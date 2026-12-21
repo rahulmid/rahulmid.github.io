@@ -748,6 +748,17 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 .vz-g b{display:block;font-size:1.7rem;color:var(--c);margin-bottom:6px}.vz-g span{display:block;color:#AFC2DB;font-size:.82rem;line-height:1.4}
 @media(max-width:760px){.vz-row{flex-direction:column;gap:30px}.vz-row.flat{gap:12px}.vz-row li+li::after{content:"\2193";left:50%;top:-28px;transform:translateX(-50%)}.vz-st{grid-template-columns:repeat(2,1fr);row-gap:18px}.vz-st li+li::before{display:none}.vz-g{grid-template-columns:repeat(2,1fr)}}
 .kp.tools{display:flex;flex-wrap:wrap;gap:8px;border-top:0;padding-top:0;margin:0 0 18px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:22px}
+@media(min-width:900px){.offers{grid-template-columns:repeat(3,1fr)}}
+.offers .panel p{color:var(--muted);font-size:.92rem}
+.par a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.pains,.steps3{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pains li,.steps3 li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.pains b,.steps3 b{display:block;margin-bottom:4px}
+.steps3 b{color:var(--accent2);font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+.pains span,.steps3 span{color:var(--muted);font-size:.92rem}
+.faq{display:grid;gap:10px;margin:0 0 22px}
+.role{margin:0 0 14px;color:var(--muted);font-size:.92rem}.role b{color:var(--text)}
 </style>
 </head>
 <body>
@@ -803,6 +814,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <p class="lead">18+ years leading learning at Sony, Groupe SEB, LG and Xiaomi. I run Moodle and Cornerstone end to end and build AI learning tools myself, with a person approving every decision that matters.</p>
     <div class="cta">
       <button class="btn primary" id="tour-start" type="button">Take the 5-minute tour</button>
+      <a class="btn" href="#services">Work with me</a>
       <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
     <nav class="router" aria-label="Where to start"><span>Start here:</span><a href="#proof">I'm hiring</a><a href="#services">I need Moodle or e-learning help</a><a href="#flagship">I have a learning problem</a><a href="#lab">Just looking, show me</a></nav>
@@ -830,13 +842,28 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   <div class="wrap">
     <h2 class="rv">Work with me</h2>
     <p class="sub rv">Five fixed-scope offers for organisations that need learning or LMS help without a long hire. Each starts with a free 20-minute call, and the price is fixed once we've agreed the scope.</p>
-    <div class="skills">
+    <ul class="pains rv">
+      <li><b>Nobody is sure what's safe to change</b><span>The LMS is out of date, the person who set it up has left, and every upgrade feels risky.</span></li>
+      <li><b>The numbers don't add up</b><span>Learners drop off, completion reports don't match reality, and managers can't see their team's progress.</span></li>
+      <li><b>AI with no plan</b><span>People want to use AI at work, but there is no rule, no practice and no measure of what it changes.</span></li>
+    </ul>
+    <div class="offers">
       <div class="panel rv"><h3>LMS Health Check</h3><p>A 25-point review of your Moodle, Totara or Cornerstone set-up: platform and security, catalogue, learner experience, reporting and AI readiness. A 60-minute call and read-only access; you get the scored report, screenshots of each issue and a 30-day fix plan within two working days.</p><p class="kp"><a class="hlt" href="samples/LMS_Health_Check_Rahul_Mishra.pdf" target="_blank" rel="noopener">See the checklist (PDF)</a></p></div>
       <div class="panel rv"><h3>Moodle upgrade, theme and AI assistant</h3><p>Move to the current Moodle release, branded to you, with an AI learning assistant that keeps personal data out of the model, and a handover your team can run.</p></div>
       <div class="panel rv"><h3>Role skills assessment engine</h3><p>Scenario-based question pools mapped to one job family, a results dashboard and a personal learning path for each person.</p></div>
       <div class="panel rv"><h3>AI literacy programme for staff</h3><p>A workshop series with practice tasks and a short assessment, run live or online, that moves people from basic prompts to safe, structured use of AI in their own work.</p><p class="kp"><a class="hlt" href="samples/ai-at-work/" target="_blank" rel="noopener">Try the 5-minute sample</a></p></div>
       <div class="panel rv"><h3>Fractional Head of L&amp;D</h3><p>4 to 6 days a month: a learning plan, vendor and LMS ownership, a manager programme and a monthly report, for companies not ready for a full-time head.</p></div>
       <div class="panel rv"><h3>Freelance and contract work</h3><p>Remote, worldwide. From India I overlap with UK and Europe afternoons, US East evenings and Australian mornings. Typical work: Moodle builds, upgrades, plugins and themes; Storyline and Rise courses; assessments; AI in learning.</p></div>
+    </div>
+    <ol class="steps3 rv">
+      <li><b>1 · A free 20-minute call</b><span>You tell me the problem; I tell you the first three things I'd check.</span></li>
+      <li><b>2 · A fixed scope and price</b><span>One page: what I'll do, what you get, by when and what it costs.</span></li>
+      <li><b>3 · Delivery and handover</b><span>Work in small, reviewable steps, ending with a walkthrough and notes your team can run with.</span></li>
+    </ol>
+    <div class="faq rv">
+      <details class="ecase"><summary>Which platforms do you work with?</summary><div class="par"><div>Moodle end to end, including upgrades, themes and plugins, plus Cornerstone. The Health Check also covers Moodle Workplace, Totara, Docebo and most other platforms.</div></div></details>
+      <details class="ecase"><summary>Do you need access to our live platform?</summary><div class="par"><div>For a Health Check, a 60-minute call and read-only admin access are enough. Upgrades and builds start on a staging copy with full backups, so the live site is never the test bed.</div></div></details>
+      <details class="ecase"><summary>Can you work with teams outside India?</summary><div class="par"><div>Yes. I've supported rollouts across several countries since my Sony days. From Bengaluru I overlap with UK and Europe afternoons, US East evenings and Australian mornings.</div></div></details>
     </div>
     <div class="cta rv"><a class="btn primary" href="mailto:rahulmishrafinds@gmail.com?subject=20-minute%20call%20about%20a%20project&amp;body=Hi%20Rahul%2C%0A%0AI%27d%20like%2020%20minutes%20to%20talk%20about%3A%0A">Book a free 20-minute call</a><a class="btn" href="#contact">Other ways to reach me</a></div>
   </div>
@@ -952,12 +979,14 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="fpanel" role="tabpanel" id="fp-0" aria-labelledby="ft-0">
     <div class="case"><span class="ktag">AI product</span><h3>A personalised AI learning assistant</h3>
       <p class="sum"><span><small>Problem</small>Employees did not know what to learn next.</span><span><small>Built</small>A personal assistant on top of the LMS.</span><span><small>Result</small>About 3,500 employees have access.</span></p>
+      <p class="role"><b>My role and tools:</b> designed and built it myself with Python, LangChain, ChromaDB and the Moodle API.</p>
       <div class="par"><div><small>What it does</small>Gives employees personalised learning recommendations, writing help, assessment support and feedback on their learning progress, on top of an LMS.</div><div><small>Human control</small>Personal data is redacted before it reaches the AI. Names, email addresses and contact details are replaced with anonymised stand-ins, so the model never sees the real ones.</div><div><small>Scale and result</small>Designed for about 3,500 employees with access. Adoption is an estimated 80 to 90%; I have not audited it.</div></div>
       <p class="kp"><span class="hlt">~3,500 employees</span> <span class="hlt">80–90% est. adoption</span> <span class="hlt">PII redaction</span> </p></div>
     </div>
     <div class="fpanel" role="tabpanel" id="fp-1" aria-labelledby="ft-1" hidden>
     <div class="case"><span class="ktag">Rapid build</span><h3>In-house HRMS, built in two weeks</h3>
       <p class="sum"><span><small>Problem</small>HR work ran on a paid external tool.</span><span><small>Built</small>An in-house HRMS, built in two weeks.</span><span><small>Result</small>Replaces a paid HR platform, about ₹15–20 lakh a year (estimate).</span></p>
+      <p class="role"><b>My role and tools:</b> built it myself in two weeks with generative AI tools; HR and Administration kept approval authority.</p>
       <figure class="vz rv" aria-label="HRMS approval workflow"><p class="vz-t">In-house HRMS | Human-approved employee workflows</p><p class="vz-s">The platform supports HR operations while approval authority remains with HR and Administration</p><i class="vz-line"></i><ol class="vz-row"><li style="--c:#36A7FF"><b>Employee request</b><span>Leave request<br>Attendance correction<br>Employee-data change</span></li><li style="--c:#F3B65B"><b>HR + Admin review</b><span>Teams review the request<br>and retain approval authority</span></li><li style="--c:#20BFA6"><b>Approved HRMS update</b><span>Approved transaction is<br>reflected in the employee<br>record or workflow</span></li></ol><p class="vz-f"><span class="vz-hl">Developed in 2 weeks</span></p><p class="vz-f"><strong>Approx. ₹15–20 lakh annual savings from replacing a paid HR platform (my estimate)</strong></p></figure>
       <div class="par"><div><small>What it does</small>Runs core HR processes in one platform, replacing a paid external HR tool.</div><div><small>Human control</small>Leave transactions, attendance corrections and employee-data changes need approval from the HR and Administration teams. They keep the authority; the system does not decide.</div><div><small>Scale and result</small>Designed for about 3,500 employees. Replacing the external tool saves roughly ₹15–20 lakh a year (my estimate).</div></div>
       <p class="kp"><span class="hlt">2 weeks to build</span> <span class="hlt">~3,500 employees</span> <span class="hlt">~₹15–20 lakh saved a year</span> </p></div>
@@ -965,6 +994,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="fpanel" role="tabpanel" id="fp-2" aria-labelledby="ft-2" hidden>
     <div class="case"><span class="ktag">Enterprise AI</span><h3>AI-powered contract lifecycle platform</h3>
       <p class="sum"><span><small>Problem</small>Contracts moved slowly across Legal, Sales and Finance.</span><span><small>Built</small>An AI contract platform in three weeks.</span><span><small>Result</small>Legal approves every contract; 25–30 users.</span></p>
+      <p class="role"><b>My role and tools:</b> built it myself in three weeks with generative AI tools, working with Legal, Sales and Finance.</p>
       <figure class="vz rv" aria-label="Contract platform approval workflow"><p class="vz-t">Contract platform | AI-assisted review with Legal approval</p><p class="vz-s">AI supports contract work; Legal approves risky clauses and final versions before execution</p><i class="vz-line"></i><ol class="vz-row"><li style="--c:#36A7FF"><b>Contract intake</b><span>Client or vendor<br>contract enters workflow</span></li><li style="--c:#35D6D0"><b>AI-assisted review</b><span>Clause extraction<br>Risky-clause flags<br>Comparison and review</span></li><li style="--c:#F3B65B"><b>Legal approval</b><span>Legal reviews flagged<br>clauses and approves<br>the final version</span></li><li style="--c:#20BFA6"><b>Execution + audit</b><span>E-signature workflow<br>OTP verification<br>Timestamp and audit trail</span></li></ol><p class="vz-f"><strong>25–30 users across Legal, Sales and Finance</strong></p><p class="vz-f">Developed in 3 weeks | Human approval remains mandatory before execution</p></figure>
       <div class="par"><div><small>What it does</small>Drafts and reviews contracts, flags risky clauses, compares versions, runs approvals and e-signature.</div><div><small>Human control</small>AI flags the risks; Legal reviews every flagged clause and approves the final version before execution. Signing uses signer authentication, OTP verification, timestamps and an audit trail.</div><div><small>Scale and result</small>Used by about 25 to 30 people across Legal, Sales and Finance. Built in three weeks.</div></div>
       <p class="kp"><span class="hlt">3 weeks to build</span> <span class="hlt">25–30 users</span> <span class="hlt">Legal approves every contract</span> </p></div>
@@ -972,6 +1002,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="fpanel" role="tabpanel" id="fp-3" aria-labelledby="ft-3" hidden>
     <div class="case"><span class="ktag">AI adoption</span><h3>A CEO-sponsored AI literacy programme</h3>
       <p class="sum"><span><small>Problem</small>People used AI in isolated, basic ways.</span><span><small>Built</small>A CEO-sponsored AI literacy programme.</span><span><small>Result</small>A value and impact report measured the outcomes.</span></p>
+      <p class="role"><b>My role:</b> led it end to end: session design, recruiting and briefing co-facilitators, and internal communications.</p>
       <figure class="vz rv" aria-label="AI literacy programme value and impact report dimensions"><p class="vz-t">AI literacy programme | Measured through value and impact reporting</p><p class="vz-s">CEO-sponsored programme | Twice monthly, company-wide</p><i class="vz-line"></i><ol class="vz-row flat"><li style="--c:#36A7FF"><b>AI proficiency</b><span>Capability development<br>and practical understanding</span></li><li style="--c:#35D6D0"><b>Active usage</b><span>Use of AI tools in<br>day-to-day work</span></li><li style="--c:#20BFA6"><b>Productivity</b><span>Productivity improvement<br>measured in the report</span></li><li style="--c:#F3B65B"><b>Participation</b><span>Session participation<br>and programme reach</span></li></ol><div class="vz-box" style="--c:#F3B65B"><b>Value + impact report</b><span>All four dimensions were tracked and reported. Numerical results have not been supplied for publication.</span></div></figure>
       <div class="par"><div><small>What I did</small>Led the programme end to end: designed the sessions, onboarded and briefed facilitators, and ran the internal communications.</div><div><small>Approach</small>Moved people from basic prompts to structured, responsible use of AI in their own day-to-day work.</div><div><small>Scale and result</small>Twice a month, company-wide. A value and impact report measured proficiency, active usage, productivity and participation. The figures are company-confidential, so I do not publish them.</div></div>
       <p class="kp"><span class="hlt">CEO-sponsored</span> <span class="hlt">Twice a month</span> <span class="hlt">Company-wide</span> <span class="hlt">Value and impact report</span> </p></div>
@@ -979,6 +1010,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="fpanel" role="tabpanel" id="fp-4" aria-labelledby="ft-4" hidden>
     <div class="case"><span class="ktag">Global delivery</span><h3>Enterprise LMS migration to Cornerstone</h3>
       <p class="sum"><span><small>Problem</small>A global client had to move LMS platforms.</span><span><small>Built</small>I owned the learning-side migration workstream.</span><span><small>Result</small>50+ countries, delivered ahead of schedule.</span></p>
+      <p class="role"><b>My role:</b> owned the learning-side workstream, working with the client's IT team and the implementation partner.</p>
       <figure class="vz rv" aria-label="Cornerstone global migration scale"><p class="vz-t">Global Cornerstone migration | Confidential client</p><p class="vz-s">Enterprise learning migration for a confidential client; client identity remains confidential</p><i class="vz-line"></i><ol class="vz-row flat big"><li style="--c:#36A7FF"><b>~3,500</b><span>USERS</span></li><li style="--c:#36A7FF"><b>50+</b><span>COUNTRIES</span></li><li style="--c:#36A7FF"><b>170+</b><span>COURSES</span></li></ol><p class="vz-f"><strong>Delivered ahead of schedule | Client identity not disclosed</strong></p></figure>
       <div class="par"><div><small>What it does</small>Moved a confidential global enterprise client onto Cornerstone. I owned the learning-side workstream: data mapping and cleanup, user and course structures, SSO and feed coordination, test migrations and go-live support.</div><div><small>Human control</small>Functional testing and user acceptance testing came before go-live, with close coordination between the client's IT team and the implementation partner.</div><div><small>Scale and result</small>About 3,500 users in 50+ countries and 170+ courses. Delivered ahead of schedule, with positive client feedback.</div></div>
       <p class="kp"><span class="hlt">50+ countries</span> <span class="hlt">~3,500 users</span> <span class="hlt">170+ courses</span> <span class="hlt">Ahead of schedule</span> </p></div>
