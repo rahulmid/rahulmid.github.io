@@ -18,8 +18,9 @@
 <meta property="og:image" content="https://rahulmid.github.io/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rahul Mishra | L&amp;D leader who builds the learning technology too">
+<meta name="twitter:description" content="18+ years leading L&amp;D (Sony, Groupe SEB, LG, Xiaomi) and building Moodle, Cornerstone &amp; human-in-the-loop AI learning tools.">
 <meta name="twitter:image" content="https://rahulmid.github.io/og.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Rahul Mishra", "url": "https://rahulmid.github.io/", "jobTitle": "Learning & Development leader and learning-technology builder", "email": "mailto:rahulmishrafinds@gmail.com", "telephone": "+91-7892035236", "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/rahulmishra121"], "knowsAbout": ["Learning and development", "AI-enabled learning", "Learning management systems", "Moodle", "Moodle plugin and theme development", "Cornerstone", "Instructional design", "Articulate Storyline and Rise", "Human-in-the-loop AI"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "LMS Health Check"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Moodle upgrade, theme and AI learning assistant"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Role skills assessment engine"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI literacy programme for staff"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fractional Head of L&D"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Rahul Mishra", "url": "https://rahulmid.github.io/", "image": "https://rahulmid.github.io/img/rahul-mishra.jpg", "jobTitle": "Learning & Development leader and learning-technology builder", "email": "mailto:rahulmishrafinds@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"}, "sameAs": ["https://www.linkedin.com/in/rahulmishra121", "https://github.com/rahulmid"], "knowsAbout": ["Learning and development", "AI-enabled learning", "Learning management systems", "Moodle", "Moodle plugin and theme development", "Cornerstone", "Instructional design", "Articulate Storyline and Rise", "Human-in-the-loop AI"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "LMS Health Check"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Moodle upgrade, theme and AI learning assistant"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Role skills assessment engine"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI literacy programme for staff"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fractional Head of L&D"}}]}</script>
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
 @font-face{font-family:Sora;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/sora-latin.woff2) format("woff2")}
@@ -48,7 +49,9 @@ h1{font-size:clamp(2.3rem,6vw,3.8rem);line-height:1.1;margin:14px 0 18px;letter-
 h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{max-width:680px;color:var(--muted);font-size:1.12rem}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--card);transition:.2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:var(--card);transition:.2s}
+.curbar{display:flex;align-items:center;gap:8px;margin-bottom:14px;font-size:.88rem;color:var(--muted)}
+.curbar .pill{padding:5px 12px;min-height:34px;font-size:.84rem}
 .btn:hover{border-color:var(--accent);transform:translateY(-1px)}
 .btn.primary{background:var(--accent);color:#06211d;border-color:var(--accent)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
@@ -260,7 +263,7 @@ tr:last-child td{border:0}
 html{background:var(--bg)}
 body{background:transparent;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 body.lock{overflow:hidden}
-h1,h2,h3,.logo,.stat b,.rb b,.intro-logo,.fl b{font-family:Sora,Inter,system-ui,sans-serif}
+h1,h2,h3,.logo,.stat b,.rb b,.fl b{font-family:Sora,Inter,system-ui,sans-serif}
 option{background:#101a2e;color:#eef2fb}
 ::selection{background:rgba(126,166,255,.35)}
 
@@ -372,26 +375,12 @@ input,select,textarea{background:rgba(255,255,255,.05);border-color:rgba(255,255
 .job::before{box-shadow:0 0 0 4px rgba(67,224,203,.14),0 0 18px rgba(67,224,203,.65);border-color:var(--accent)}
 .job{padding:2px 0}
 
-/* intro */
-#intro{display:none}
-.js #intro{display:flex;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;background:radial-gradient(900px 600px at 50% 40%,#101a3a,#05080f);transition:opacity .8s ease,transform .8s ease,visibility .8s}
-#intro.out{opacity:0;visibility:hidden;transform:scale(1.04)}
-.intro-in{width:min(440px,88vw)}
-.intro-logo{font-size:2rem;font-weight:800;letter-spacing:-.02em}
-.intro-logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.intro-line{color:var(--muted);margin:4px 0 22px;font-size:.95rem}
-.intro-list{list-style:none;margin-bottom:22px}
-.intro-list li{display:flex;gap:12px;align-items:center;padding:7px 0;font-size:.95rem;color:#c9d4ec;opacity:0;transform:translateX(-14px);transition:.5s}
-.intro-list li::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--grad);color:#04131a;font-size:.875rem;font-weight:800;flex:none}
-.intro-list li.on{opacity:1;transform:none}
-.intro-bar{height:3px;background:rgba(255,255,255,.1);border-radius:3px;overflow:hidden}
-.intro-bar i{display:block;height:100%;width:0;background:var(--grad);animation:fill 3s linear forwards}
 @keyframes fill{to{width:100%}}
 #skip{margin-top:18px;background:none;border:0;color:var(--muted);font:inherit;font-size:.875rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 #skip:hover{color:var(--text)}
 
 footer{background:linear-gradient(180deg,transparent,rgba(67,224,203,.05));border-top:0}
-@media(prefers-reduced-motion:reduce){.o,.track,h1 em,.fl,.btn.primary::after,.caret{animation:none}.js .hl{opacity:1;transform:none}#intro{display:none!important}}
+@media(prefers-reduced-motion:reduce){.o,.track,h1 em,.fl,.btn.primary::after,.caret{animation:none}.js .hl{opacity:1;transform:none}}
 
 
 /* hrms demo */
@@ -778,22 +767,6 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 <div id="glow" aria-hidden="true"></div>
 <div id="prog" aria-hidden="true"></div>
 
-<div id="intro" role="dialog" aria-label="Intro">
-  <div class="intro-in">
-    <div class="intro-logo">Rahul<span>.</span>Mishra</div>
-    <div class="intro-line">L&amp;D Leader · Moodle and AI Learning Builder · Bengaluru, working worldwide</div>
-    <ul class="intro-list">
-      <li>18+ years in L&amp;D, from a BPO floor to national roles</li>
-      <li>A learning platform for ~3,500 people, built from scratch</li>
-      <li>Cornerstone migration live across 50+ countries</li>
-      <li>A 289-person trainer network: 25 direct reports and 264 partner trainers</li>
-      <li>An AI learning assistant, an HRMS and a contract platform, built hands-on</li>
-    </ul>
-    <div class="intro-bar"><i></i></div>
-    <button id="skip" type="button">Skip intro</button>
-  </div>
-</div>
-
 <nav aria-label="Main">
   <div class="wrap">
     <a class="logo" href="#top">Rahul<span>.</span>Mishra</a>
@@ -801,8 +774,8 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">Menu</button>
     <button class="kbtn" id="pal-open" type="button" aria-label="Open quick navigation">Jump <kbd id="kbd">Ctrl K</kbd></button>
     <ul id="nav-links">
-      <li><a href="#services">Work with me</a></li>
       <li><a href="#proof">Proof</a></li>
+      <li><a href="#services">Work with me</a></li>
       <li><a href="case-studies/moodle-upgrade-ai-assistant/">Case study</a></li>
       <li><a href="#lab">Demo lab</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -820,26 +793,13 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="eyebrow">L&amp;D leader · Moodle and AI learning builder · Bengaluru, working worldwide</div>
     <h1>L&amp;D leader who <em>builds the learning technology too</em>.</h1>
     <p class="typed">I <span id="typed">build AI assistants over learning platforms</span><i class="caret"></i></p>
-    <p class="lead">18+ years leading learning at Sony, Groupe SEB, LG and Xiaomi. I run Moodle and Cornerstone end to end and build AI learning tools myself, with a person approving every decision that matters.</p>
+    <p class="lead">18+ years leading learning at Sony, Groupe SEB, LG and Xiaomi. I run Moodle and Cornerstone end to end and build human-in-the-loop AI learning tools, with a person approving every decision that matters.</p>
     <div class="cta">
-      <button class="btn primary" id="tour-start" type="button">Take the 5-minute tour</button>
+      <a class="btn primary" href="#proof">See proof &amp; outcomes</a>
+      <button class="btn" id="tour-start" type="button">Guided demo tour (5 min)</button>
       <a class="btn" href="#services">Work with me</a>
-      <a class="btn" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV</a>
     </div>
-    <nav class="router" aria-label="Where to start"><span>Start here:</span><a href="#proof">I'm hiring</a><a href="#services">I need Moodle or e-learning help</a><a href="case-studies/moodle-upgrade-ai-assistant/">Show me a full case study</a><a href="#flagship">I have a learning problem</a><a href="#lab">Just looking, show me</a></nav>
-    <div class="hv" aria-hidden="true">
-      <div class="hv-in" id="hv">
-        <div class="hv-top"><i></i><i></i><i></i><span>Approval flow · sample</span></div>
-        <ol class="hv-steps">
-          <li><b>1 · Request</b><span>“I need VPN access for the Pune project”</span></li>
-          <li><b>2 · Guardrails</b><span>Attack scan clear · personal data masked</span></li>
-          <li><b>3 · AI drafts</b><span>From approved source KB-03 · proposal only</span></li>
-          <li><b>4 · Human decides</b><span>Approver reads the evidence and gives a reason</span></li>
-          <li><b>5 · Logged</b><span>Who, what, when. Reversible.</span></li>
-        </ol>
-        <div class="hv-bar"><i></i></div>
-      </div>
-    </div>
+    <p class="role" style="margin-top:16px"><b>Hiring for a senior L&amp;D or Learning Tech role?</b> <a class="inl" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a> · <a class="inl" href="case-studies/moodle-upgrade-ai-assistant/">Read flagship case study</a></p>
     <p class="built">Built in-house: <span class="hlt">an AI learning assistant on the LMS</span><span class="sr-sep">, </span> <span class="hlt">an HRMS in 2 weeks</span><span class="sr-sep">, </span> <span class="hlt">a contract platform in 3 weeks</span></p>
     <p class="prev">18+ years across <b>Flatworld</b><i>/</i><b>Xiaomi</b><i>/</i><b>LG Electronics</b><i>/</i><b>Groupe SEB</b><i>/</i><b>Sony India</b></p>
     <p class="prev">Industries: <b>Consumer electronics and appliance retail</b><i>/</i><b>IT and BPO services</b><i>/</i><b>Healthcare</b><i>/</i><b>US mortgage</b><i>/</i><b>Engineering services</b><i>/</i><b>Finance and accounting</b></p>
@@ -848,41 +808,6 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   <figure class="hphoto hl real"><img src="img/rahul-mishra.jpg" width="640" height="640" decoding="async" fetchpriority="high" alt="Rahul Mishra"></figure>
   </div>
 </header>
-
-<section id="services">
-  <div class="wrap">
-    <h2 class="rv">Work with me</h2>
-    <p class="sub rv">Five fixed-scope offers for organisations that need learning or LMS help without a long hire. Each starts with a free 20-minute call, and the price is fixed once we've agreed the scope.</p>
-    <ul class="pains rv">
-      <li><b>Nobody is sure what's safe to change</b><span>The LMS is out of date, the person who set it up has left, and every upgrade feels risky.</span></li>
-      <li><b>The numbers don't add up</b><span>Learners drop off, completion reports don't match reality, and managers can't see their team's progress.</span></li>
-      <li><b>AI with no plan</b><span>People want to use AI at work, but there is no rule, no practice and no measure of what it changes.</span></li>
-    </ul>
-    <div class="offers">
-      <div class="panel rv"><h3>LMS Health Check</h3><p class="price" data-price="healthCheck" hidden></p><p>A 25-point review of your Moodle, Totara or Cornerstone set-up: platform and security, catalogue, learner experience, reporting and AI readiness. A 60-minute call and read-only access; you get the scored report, screenshots of each issue and a 30-day fix plan within two working days.</p><p class="kp"><a class="hlt" href="samples/LMS_Health_Check_Rahul_Mishra.pdf" target="_blank" rel="noopener">Score your own LMS: free 25-point checklist (PDF)</a></p></div>
-      <div class="panel rv"><h3>Moodle upgrade, theme and AI assistant</h3><p>Move to the current Moodle release, branded to you, with an AI learning assistant that keeps personal data out of the model, and a handover your team can run.</p></div>
-      <div class="panel rv"><h3>Role skills assessment engine</h3><p>Scenario-based question pools mapped to one job family, a results dashboard and a personal learning path for each person.</p></div>
-      <div class="panel rv"><h3>AI literacy programme for staff</h3><p>A workshop series with practice tasks and a short assessment, run live or online, that moves people from basic prompts to safe, structured use of AI in their own work.</p><p class="kp"><a class="hlt" href="samples/ai-at-work/" target="_blank" rel="noopener">Try the 5-minute sample</a></p></div>
-      <div class="panel rv"><h3>Fractional Head of L&amp;D</h3><p class="price" data-price="fractional" hidden></p><p>4 to 6 days a month: a learning plan, vendor and LMS ownership, a manager programme and a monthly report, for companies not ready for a full-time head.</p></div>
-      <div class="panel rv"><h3>Freelance and contract work</h3><p>Remote, worldwide. From India I overlap with UK and Europe afternoons, US East evenings and Australian mornings. Typical work: Moodle builds, upgrades, plugins and themes; Storyline and Rise courses; assessments; AI in learning.</p></div>
-    </div>
-    <ol class="steps3 rv">
-      <li><b>1 · A free 20-minute call</b><span>You tell me the problem; I tell you the first three things I'd check.</span></li>
-      <li><b>2 · A fixed scope and price</b><span>One page: what I'll do, what you get, by when and what it costs.</span></li>
-      <li><b>3 · Delivery and handover</b><span>Work in small, reviewable steps, ending with a walkthrough and notes your team can run with.</span></li>
-    </ol>
-    <div class="faq rv">
-      <details class="ecase"><summary>Which platforms do you work with?</summary><div class="par"><div>Moodle end to end, including upgrades, themes and plugins, plus Cornerstone. The Health Check also covers Moodle Workplace, Totara, Docebo and most other platforms.</div></div></details>
-      <details class="ecase"><summary>Do you need access to our live platform?</summary><div class="par"><div>For a Health Check, a 60-minute call and read-only admin access are enough. Upgrades and builds start on a staging copy with full backups, so the live site is never the test bed.</div></div></details>
-      <details class="ecase"><summary>How do you price work?</summary><div class="par"><div>A fixed price per project, agreed after a free 20-minute call and written on one page with the scope, what you get and the timeline. Longer support can be a monthly retainer.</div></div></details>
-      <details class="ecase"><summary>What happens after a Health Check?</summary><div class="par"><div>You keep the scored report, the screenshots and the 30-day plan. Your team can work through it, hand it to another developer, or ask me to quote for the fixes.</div></div></details>
-      <details class="ecase"><summary>How do you handle our data?</summary><div class="par"><div>Reviews use read-only access. Builds start on a staging copy with full backups. In AI work, personal data is masked before it reaches the model, and a person approves anything that changes data, access or money.</div></div></details>
-      <details class="ecase"><summary>Are you open to full-time roles too?</summary><div class="par"><div>Yes: senior L&amp;D and learning-technology roles in Bengaluru, remote, or in the Gulf. The CV is one click away at the top of the page.</div></div></details>
-      <details class="ecase"><summary>Can you work with teams outside India?</summary><div class="par"><div>Yes. I've supported rollouts across several countries since my Sony days. From Bengaluru I overlap with UK and Europe afternoons, US East evenings and Australian mornings.</div></div></details>
-    </div>
-    <div class="cta rv"><a class="btn primary" data-slot="booking" target="_blank" rel="noopener" hidden>Book a free 20-minute call</a><a class="btn primary" data-slot-fallback="booking" href="#contact">Tell me about your project</a><a class="btn" href="mailto:rahulmishrafinds@gmail.com?subject=20-minute%20call%20about%20a%20project&amp;body=Hi%20Rahul%2C%0A%0AI%27d%20like%2020%20minutes%20to%20talk%20about%3A%0A">Email me instead</a></div>
-  </div>
-</section>
 
 <section id="proof">
   <div class="wrap">
@@ -946,7 +871,9 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
       <details class="ecase" open><summary>Project managers needed a structured skills path</summary><div class="par"><div><small>Problem</small>Project managers had no structured, assessed route to build their skills.</div><div><small>Action</small>Designed a four-phase programme: courses in each phase, a passed assessment to unlock the next, then a certificate and a development report. Try the demo below.</div><div><small>Result</small>25 project managers completed all four phases, with an average assessment score above 85%.</div></div></details>
       <details class="ecase"><summary>Onboarding took days of classroom time</summary><div class="par"><div><small>Problem</small>Induction ran as a two-to-three-day classroom experience.</div><div><small>Action</small>Redesigned it as a self-paced module of about five hours, covering the same ground.</div><div><small>Result</small>About 25% reduction in onboarding time.</div></div></details>
       <details class="ecase"><summary>Training spend was tied to face-to-face delivery</summary><div class="par"><div><small>Problem</small>Sales managers and promoters depended on classroom sessions, which was expensive and slow to scale.</div><div><small>Action</small>Moved 700+ sales team managers to digital delivery and rolled out learning to ~12,500 promoters, integrated with the brand's own apps.</div><div><small>Result</small>About 30% lower training cost, roughly USD 100K a year. At Groupe SEB, moving from vendor-led to in-house online courses cut annual training spend by about 40%.</div></div></details>
-
+    </div>
+    <details class="more rv"><summary>See 6 more earlier outcomes (Moodle upgrade, leadership, retail rollouts)</summary>
+    <div class="elist">
       <details class="ecase"><summary>Nobody could see who was actually learning</summary><div class="par"><div><small>Problem</small>Standard LMS reports didn't connect assignment date, score and time spent.</div><div><small>Action</small>Built a SQL-based report builder showing course completion by assigned date against marks scored and completion date, plus time spent per course. Monthly LMS reports are shared with stakeholders.</div><div><small>Result</small>One view of progress, score and effort for each learner. Try the demo below.</div></div></details>
       <details class="ecase"><summary>The upgrade and the AI assistant kept waiting</summary><div class="par"><div><small>Problem</small>The Moodle upgrade and an AI assistant for learners were pending for almost a year, waiting for developers.</div><div><small>Action</small>Having built an HRMS (2 weeks) and a contract platform (3 weeks) myself, I built both in about a week. I took Moodle from 4.0.5 to 4.5 LTS and then to 5.3 step by step, on staging first, with full VM and database backups for rollback. I also built a custom theme and a content-protection plugin (watermarking, audit logging and a GDPR privacy provider).</div><div><small>Result</small>A current, branded Moodle with Microsoft 365 single sign-on, and an AI assistant built with Python, LangChain, RAG and ChromaDB, with an abstraction layer so the model provider can change.</div><div><small>What I'd do for you</small><a href="#services">Moodle upgrade, theme and AI assistant</a> · <a href="case-studies/moodle-upgrade-ai-assistant/">Full case study</a></div></div></details>
       <details class="ecase"><summary>Managers were promoted into roles they weren't ready for</summary><div class="par"><div><small>Problem</small>New and first-time managers had no structured preparation for leading people.</div><div><small>Action</small>Designed and ran a two-week management development programme for 24 managers at Xiaomi, and a four-week first-time manager programme for 15 managers (delegation, coaching, feedback, performance conversations, conflict) with readiness measured before and after.</div><div><small>Result</small>20 of the 24 managers and 11 of the 15 first-time managers were later promoted.</div><div><small>What I'd do for you</small><a href="#services">Fractional Head of L&amp;D</a></div></div></details>
@@ -954,6 +881,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
       <details class="ecase"><summary>Training had to work across several countries</summary><div class="par"><div><small>Problem</small>Product and sales training had to reach teams outside India, in their own languages.</div><div><small>Action</small>Since my Sony days I have supported rollouts across several countries, adapting content into local languages and coordinating with regional teams.</div><div><small>Result</small>Content each market could use in its own language, delivered with local teams.</div></div></details>
       <details class="ecase"><summary>Product launches needed ready frontline teams</summary><div class="par"><div><small>Problem</small>Promoters had to know new products before launch day across thousands of stores.</div><div><small>Action</small>Built product e-learning with mandatory certification, plus trainer recertification, store visits and a trainer network I governed.</div><div><small>Result</small>About 98% certification completion before launches at Xiaomi, and 95–98% at Sony. These are certification measures, separate from the LMS completion figures above.</div></div></details>
     </div>
+    </details>
   </div>
 </section>
 
@@ -975,7 +903,41 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
       <div class="stat rv"><b>11 of 15</b><span>first-time managers promoted after my four-week programme</span></div>
       <div class="stat rv"><b data-n="289" data-suffix="">289</b><span>trainers in the national network I led: 25 direct reports and 264 partner trainers (Xiaomi)</span></div>
     </div>
-    <figure class="vz rv" aria-label="Selected outcomes"><p class="vz-t">Selected learning and transformation outcomes</p><p class="vz-s">Each metric keeps its own definition</p><i class="vz-line"></i><ul class="vz-g"><li style="--c:#35D6D0"><b>3,500</b><span>Moodle LMS<br>employees</span></li><li style="--c:#35D6D0"><b>85–90%</b><span>Moodle course<br>completion</span></li><li style="--c:#35D6D0"><b>25</b><span>PMs completed all<br>four phases</span></li><li style="--c:#35D6D0"><b>85%+</b><span>PM programme average<br>score</span></li><li style="--c:#35D6D0"><b>98%</b><span>Xiaomi product<br>certification</span></li></ul><ul class="vz-g"><li style="--c:#20BFA6"><b>95–98%</b><span>Sony product<br>certification</span></li><li style="--c:#20BFA6"><b>12,500</b><span>LG promoters reached</span></li><li style="--c:#20BFA6"><b>700+</b><span>LG managers shifted<br>to digital</span></li><li style="--c:#20BFA6"><b>50+</b><span>Cornerstone countries</span></li><li style="--c:#20BFA6"><b>₹15–20L</b><span>Annual HRMS savings (my estimate)</span></li></ul><p class="vz-f">Metrics retain their original definitions; completion, certification, reach and savings are not combined.</p></figure>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="rv">Work with me</h2>
+    <p class="sub rv">Five fixed-scope offers for organisations that need learning or LMS help without a long hire. Each starts with a free 20-minute call, and the price is fixed once we've agreed the scope.</p>
+    <ul class="pains rv">
+      <li><b>Nobody is sure what's safe to change</b><span>The LMS is out of date, the person who set it up has left, and every upgrade feels risky.</span></li>
+      <li><b>The numbers don't add up</b><span>Learners drop off, completion reports don't match reality, and managers can't see their team's progress.</span></li>
+      <li><b>AI with no plan</b><span>People want to use AI at work, but there is no rule, no practice and no measure of what it changes.</span></li>
+    </ul>
+    <div class="offers">
+      <div class="panel rv"><h3>LMS Health Check</h3><p class="price" data-price="healthCheck" hidden></p><p>A 25-point review of your Moodle, Totara or Cornerstone set-up: platform and security, catalogue, learner experience, reporting and AI readiness. A 60-minute call and read-only access; you get the scored report, screenshots of each issue and a 30-day fix plan within two working days.</p><p class="kp"><a class="hlt" href="samples/LMS_Health_Check_Rahul_Mishra.pdf" target="_blank" rel="noopener">Score your own LMS: free 25-point checklist (PDF)</a></p></div>
+      <div class="panel rv"><h3>Moodle upgrade, theme and AI assistant</h3><p>Move to the current Moodle release, branded to you, with an AI learning assistant that keeps personal data out of the model, and a handover your team can run.</p></div>
+      <div class="panel rv"><h3>Role skills assessment engine</h3><p>Scenario-based question pools mapped to one job family, a results dashboard and a personal learning path for each person.</p></div>
+      <div class="panel rv"><h3>AI literacy programme for staff</h3><p>A workshop series with practice tasks and a short assessment, run live or online, that moves people from basic prompts to safe, structured use of AI in their own work.</p><p class="kp"><a class="hlt" href="samples/ai-at-work/" target="_blank" rel="noopener">Try the 5-minute sample</a></p></div>
+      <div class="panel rv"><h3>Fractional Head of L&amp;D</h3><p class="price" data-price="fractional" hidden></p><p>4 to 6 days a month: a learning plan, vendor and LMS ownership, a manager programme and a monthly report, for companies not ready for a full-time head.</p></div>
+      <div class="panel rv"><h3>Freelance and contract work</h3><p>Remote, worldwide. From India I overlap with UK and Europe afternoons, US East evenings and Australian mornings. Typical work: Moodle builds, upgrades, plugins and themes; Storyline and Rise courses; assessments; AI in learning.</p></div>
+    </div>
+    <ol class="steps3 rv">
+      <li><b>1 · A free 20-minute call</b><span>You tell me the problem; I tell you the first three things I'd check.</span></li>
+      <li><b>2 · A fixed scope and price</b><span>One page: what I'll do, what you get, by when and what it costs.</span></li>
+      <li><b>3 · Delivery and handover</b><span>Work in small, reviewable steps, ending with a walkthrough and notes your team can run with.</span></li>
+    </ol>
+    <div class="faq rv">
+      <details class="ecase"><summary>Which platforms do you work with?</summary><div class="par"><div>Moodle end to end, including upgrades, themes and plugins, plus Cornerstone. The Health Check also covers Moodle Workplace, Totara, Docebo and most other platforms.</div></div></details>
+      <details class="ecase"><summary>Do you need access to our live platform?</summary><div class="par"><div>For a Health Check, a 60-minute call and read-only admin access are enough. Upgrades and builds start on a staging copy with full backups, so the live site is never the test bed.</div></div></details>
+      <details class="ecase"><summary>How do you price work?</summary><div class="par"><div>A fixed price per project, agreed after a free 20-minute call and written on one page with the scope, what you get and the timeline. Longer support can be a monthly retainer.</div></div></details>
+      <details class="ecase"><summary>What happens after a Health Check?</summary><div class="par"><div>You keep the scored report, the screenshots and the 30-day plan. Your team can work through it, hand it to another developer, or ask me to quote for the fixes.</div></div></details>
+      <details class="ecase"><summary>How do you handle our data?</summary><div class="par"><div>Reviews use read-only access. Builds start on a staging copy with full backups. In AI work, personal data is masked before it reaches the model, and a person approves anything that changes data, access or money.</div></div></details>
+      <details class="ecase"><summary>Are you open to full-time roles too?</summary><div class="par"><div>Yes: senior L&amp;D and learning-technology roles in Bengaluru, remote, or in the Gulf. The CV is one click away at the top of the page.</div></div></details>
+      <details class="ecase"><summary>Can you work with teams outside India?</summary><div class="par"><div>Yes. I've supported rollouts across several countries since my Sony days. From Bengaluru I overlap with UK and Europe afternoons, US East evenings and Australian mornings.</div></div></details>
+    </div>
+    <div class="cta rv"><a class="btn primary" data-slot="booking" target="_blank" rel="noopener" hidden>Book a free 20-minute call</a><a class="btn primary" data-slot-fallback="booking" href="#contact">Request a 20-min scoping call</a><a class="btn" href="mailto:rahulmishrafinds@gmail.com?subject=20-minute%20call%20about%20a%20project&amp;body=Hi%20Rahul%2C%0A%0AI%27d%20like%2020%20minutes%20to%20talk%20about%3A%0A">Email me instead</a></div>
   </div>
 </section>
 
@@ -1037,10 +999,11 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="demo rv" id="d-roi">
       <h3>Time and cost freed, from your own numbers <span class="badge">Calculator</span></h3>
       <p class="why">Enter your figures. The shares in the last two fields are assumptions you can change. A real estimate starts with measuring how much of your training and support load is information people simply cannot find.</p>
+      <div class="curbar"><span>Currency:</span><button type="button" class="pill on" data-cur="INR">₹ INR</button><button type="button" class="pill" data-cur="USD">$ USD</button></div>
       <div class="frm">
         <div><label for="ro-e">Employees</label><input id="ro-e" type="number" min="1" value="1000"></div>
         <div><label for="ro-h">Training hours per person per year</label><input id="ro-h" type="number" min="0" value="20"></div>
-        <div><label for="ro-c">Loaded cost per hour (₹)</label><input id="ro-c" type="number" min="0" value="600"></div>
+        <div><label for="ro-c">Loaded cost per hour (<span class="cur-sym">₹</span>)</label><input id="ro-c" type="number" min="0" value="600"></div>
       </div>
       <div class="frm">
         <div><label for="ro-q">Helpdesk and HR queries per month</label><input id="ro-q" type="number" min="0" value="800"></div>
@@ -1074,12 +1037,13 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <div class="demo rv" id="d-calc">
       <h3>Training cost-saving estimator <span class="badge">Interactive</span></h3>
       <p class="why">A quick estimate of what moving part of your training to digital could save. Change the numbers to match your organisation.</p>
+      <div class="curbar"><span>Currency:</span><button type="button" class="pill on" data-cur="INR">₹ INR</button><button type="button" class="pill" data-cur="USD">$ USD</button></div>
       <div class="frm">
         <div><label for="c-l">Learners</label><input id="c-l" type="number" min="1" value="1000"></div>
         <div><label for="c-s">Training sessions per learner per year</label><input id="c-s" type="number" min="1" value="4"></div>
-        <div><label for="c-c">Classroom cost per learner per session (₹)</label><input id="c-c" type="number" min="0" value="1500"></div>
+        <div><label for="c-c">Classroom cost per learner per session (<span class="cur-sym">₹</span>)</label><input id="c-c" type="number" min="0" value="1500"></div>
         <div><label for="c-p">Share moved to digital (%)</label><input id="c-p" type="number" min="0" max="100" value="60"></div>
-        <div><label for="c-d">Digital cost per learner per session (₹)</label><input id="c-d" type="number" min="0" value="300"></div>
+        <div><label for="c-d">Digital cost per learner per session (<span class="cur-sym">₹</span>)</label><input id="c-d" type="number" min="0" value="300"></div>
       </div>
       <div class="res3" id="calc-out"></div>
       <p class="note">An illustration, not a quote. At LG, moving to digital cut training cost by about 30%. Your result depends on how much content can move and what your build cost is.</p>
@@ -1418,7 +1382,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 </section>
 
 </main>
-<footer>© <span id="yr"></span> Rahul Mishra · Bengaluru, India · <a href="tel:+917892035236" style="text-decoration:underline">+91 78920 35236</a> · <a href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener" style="text-decoration:underline">CV (PDF)</a> · <a href="mailto:rahulmishrafinds@gmail.com" style="text-decoration:underline">Email</a> · <a href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener" style="text-decoration:underline">LinkedIn</a></footer>
+<footer>© <span id="yr">2026</span> Rahul Mishra · Bengaluru, India · <a href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener" style="text-decoration:underline">CV (PDF)</a> · <a href="mailto:rahulmishrafinds@gmail.com" style="text-decoration:underline">Email</a> · <a href="https://www.linkedin.com/in/rahulmishra121" target="_blank" rel="noopener" style="text-decoration:underline">LinkedIn</a> · <a href="https://github.com/rahulmid" target="_blank" rel="noopener" style="text-decoration:underline">GitHub</a></footer>
 
 <div class="mbar" role="region" aria-label="Quick actions"><a class="btn primary" href="Rahul_Mishra_CV.pdf" target="_blank" rel="noopener">CV</a><a class="btn" href="mailto:rahulmishrafinds@gmail.com">Email</a><a class="btn" href="#lab">Demos</a></div>
 <div id="tour" role="dialog" aria-label="Guided tour" hidden>
@@ -1467,7 +1431,8 @@ function count(el) {
 }
 
 /* ---------- demos ---------- */
-var inr = function (n) { return '₹' + Math.round(n).toLocaleString('en-IN'); };
+var CUR = 'INR';
+var inr = function (n) { return (CUR === 'USD' ? '$' : '₹') + Math.round(n).toLocaleString(CUR === 'USD' ? 'en-US' : 'en-IN'); };
 
 /* 90-day plans */
 var PLANS = {
@@ -1622,7 +1587,7 @@ var PLANS = {
 /* ---------- premium motion layer ---------- */
 (function () {
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var body = document.body, intro = document.getElementById('intro');
+  var body = document.body;
 
   /* stagger reveals; clear delay afterwards so hover/tilt stay snappy */
   Array.prototype.forEach.call(document.querySelectorAll('.grid,.acts,.stats,.skills,.tl'), function (par) {
@@ -1659,25 +1624,9 @@ var PLANS = {
     })();
   }
 
-  /* intro: milestones tick in, then reveal the site */
-  function start() { body.classList.add('ready'); body.classList.remove('lock'); setTimeout(startTyped, 2600); }
-  var seen = false; try { seen = sessionStorage.getItem('intro') === '1'; } catch (e) {}
-  function end() {
-    if (!intro || intro.dataset.done) return; intro.dataset.done = 1; intro.classList.add('out');
-    setTimeout(function () { intro.style.display = 'none'; }, 900);
-    try { sessionStorage.setItem('intro', '1'); } catch (e) {}
-    start();
-  }
-  if (!intro || seen || reduce) { if (intro) intro.style.display = 'none'; start(); }
-  else {
-    body.classList.add('lock');
-    var lis = intro.querySelectorAll('.intro-list li');
-    Array.prototype.forEach.call(lis, function (li, i) { setTimeout(function () { li.classList.add('on'); }, 450 + i * 480); });
-    var total = 450 + lis.length * 480 + 650;
-    intro.querySelector('.intro-bar i').style.animationDuration = total + 'ms';
-    setTimeout(end, total);
-    document.getElementById('skip').addEventListener('click', end);
-  }
+  /* reveal the site (the intro splash was removed) */
+  function start() { body.classList.add('ready'); body.classList.remove('lock'); setTimeout(startTyped, 600); }
+  start();
 
   /* scroll progress + active nav */
   var prog = document.getElementById('prog');
@@ -2189,11 +2138,27 @@ var PLANS = {
     var g = function (id) { return Math.max(parseFloat($(id).value) || 0, 0); };
     var e = g('ro-e'), h = g('ro-h'), c = g('ro-c'), q = g('ro-q'), m = g('ro-m'), a = Math.min(g('ro-a'), 100) / 100, d = Math.min(g('ro-d'), 100) / 100;
     var th = e * h * a, qh = q * 12 * m / 60 * d, tot = th + qh, cost = tot * c, days = tot / 8;
-    var f = function (n) { return Math.round(n).toLocaleString('en-IN'); };
-    $('ro-out').innerHTML = '<div class="rb"><span>Training hours freed per year</span><b>' + f(th) + '</b></div><div class="rb"><span>Query-handling hours freed</span><b>' + f(qh) + '</b></div><div class="rb"><span>Total hours freed</span><b>' + f(tot) + '</b></div><div class="rb"><span>Working days (8h)</span><b>' + f(days) + '</b></div><div class="rb"><span>Value at your hourly cost</span><b>₹' + f(cost) + '</b></div>';
+    var loc = CUR === 'USD' ? 'en-US' : 'en-IN';
+    var f = function (n) { return Math.round(n).toLocaleString(loc); };
+    $('ro-out').innerHTML = '<div class="rb"><span>Training hours freed per year</span><b>' + f(th) + '</b></div><div class="rb"><span>Query-handling hours freed</span><b>' + f(qh) + '</b></div><div class="rb"><span>Total hours freed</span><b>' + f(tot) + '</b></div><div class="rb"><span>Working days (8h)</span><b>' + f(days) + '</b></div><div class="rb"><span>Value at your hourly cost</span><b>' + (CUR === 'USD' ? '$' : '₹') + f(cost) + '</b></div>';
   }
   ['ro-e', 'ro-h', 'ro-c', 'ro-q', 'ro-m', 'ro-a', 'ro-d'].forEach(function (id) { $(id).addEventListener('input', roi); });
   roi();
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.curbar [data-cur]');
+    if (!b || b.dataset.cur === CUR) return;
+    CUR = b.dataset.cur;
+    var toUsd = CUR === 'USD';
+    Array.prototype.forEach.call(document.querySelectorAll('.curbar [data-cur]'), function (x) { x.classList.toggle('on', x.dataset.cur === CUR); });
+    Array.prototype.forEach.call(document.querySelectorAll('.cur-sym'), function (s) { s.textContent = toUsd ? '$' : '₹'; });
+    [['ro-c', 600, 25], ['c-c', 1500, 30], ['c-d', 300, 6]].forEach(function (m) {
+      var el = $(m[0]); if (!el) return;
+      var v = parseFloat(el.value) || 0;
+      if (toUsd) el.value = (v === m[1]) ? m[2] : Math.max(1, Math.round(v / 85));
+      else el.value = (v === m[2]) ? m[1] : Math.round(v * 85);
+      el.dispatchEvent(new Event('input'));
+    });
+  });
 })();
 
 
@@ -2319,7 +2284,7 @@ var PLANS = {
   });
 
   /* section spy: nav links + rail */
-  var SEC = [['services', 'Work with me'], ['proof', 'Proof'], ['impact', 'Impact'], ['lab', 'Demo lab'], ['flagship', 'LearnPilot'], ['about', 'About'], ['experience', 'Experience'], ['skills', 'Skills'], ['builder', 'AI builder'], ['process', 'How I work'], ['contact', 'Contact']];
+  var SEC = [['proof', 'Proof'], ['impact', 'Impact'], ['services', 'Work with me'], ['lab', 'Demo lab'], ['flagship', 'LearnPilot'], ['about', 'About'], ['experience', 'Experience'], ['skills', 'Skills'], ['builder', 'AI builder'], ['process', 'How I work'], ['contact', 'Contact']];
   var rail = $('rail');
   rail.innerHTML = SEC.map(function (x) { return '<a href="#' + x[0] + '" aria-label="' + x[1] + '"><span>' + x[1] + '</span><i></i></a>'; }).join('');
   var navA = {}; Array.prototype.forEach.call(document.querySelectorAll('nav ul a'), function (a) { navA[a.getAttribute('href')] = a; });
