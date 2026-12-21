@@ -1,7 +1,7 @@
 /* Site settings. Fill a value in and the matching part of the page appears.
    Anything left empty stays hidden, so the live site never shows a blank slot. */
 window.SITE = {
-  booking: '',            // your booking page, e.g. a Calendly or Google Calendar booking link
+  booking: 'https://calendly.com/rahulmishrafinds/30min',            // your booking page, e.g. a Calendly or Google Calendar booking link
   photo: '',              // a real photo of you, e.g. 'img/rahul.jpg' (replaces the AI-made hero picture)
   upwork: '',             // your Upwork profile link
   linkedinServices: '',   // your LinkedIn Services page link
