@@ -2,7 +2,7 @@
    Anything left empty stays hidden, so the live site never shows a blank slot. */
 window.SITE = {
   booking: 'https://calendly.com/rahulmishrafinds/30min',            // your booking page, e.g. a Calendly or Google Calendar booking link
-  photo: '',              // a real photo of you, e.g. 'img/rahul.jpg' (replaces the AI-made hero picture)
+  photo: 'img/rahul-mishra.jpg', // your photo in the top section (from your LinkedIn profile picture)
   upwork: '',             // your Upwork profile link
   linkedinServices: '',   // your LinkedIn Services page link
   prices: {

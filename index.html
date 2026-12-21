@@ -722,6 +722,9 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
 .hcopy{min-width:0}.hphoto{margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
 .hphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center}
 .hphoto figcaption{padding:6px 12px;font-size:.78rem;color:var(--muted)}
+.hphoto.real{border:0;background:none;border-radius:50%;width:100%;max-width:400px;justify-self:center;box-shadow:0 0 0 1px var(--line),0 20px 60px rgba(67,224,203,.12)}
+.hphoto.real img{aspect-ratio:1/1;border-radius:50%}
+@media(max-width:900px){.hphoto.real{max-width:280px}.hphoto.real img{aspect-ratio:1/1}}
 @media(max-width:900px){.hgrid{grid-template-columns:1fr;gap:24px}.hphoto img{aspect-ratio:16/9}}
 .vz{margin:16px 0 22px;padding:clamp(16px,3vw,30px);border-radius:20px;color:#F4F8FF;border:1px solid rgba(54,167,255,.25);background:radial-gradient(circle at 92% 6%,rgba(54,167,255,.09),transparent 28%),radial-gradient(circle at 5% 95%,rgba(53,214,208,.07),transparent 30%),linear-gradient(135deg,#0B1730,#10284A)}
 .vz-t{margin:0;font-weight:700;font-size:clamp(1.05rem,2.3vw,1.55rem);line-height:1.25;color:#F4F8FF}
@@ -841,7 +844,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
     <p class="prev">Industries: <b>Consumer electronics and appliance retail</b><i>/</i><b>IT and BPO services</b><i>/</i><b>Healthcare</b><i>/</i><b>US mortgage</b><i>/</i><b>Engineering services</b><i>/</i><b>Finance and accounting</b></p>
     <p class="prev">Platforms: <b>Moodle</b><i>/</i><b>Cornerstone</b><i>/</i><b>SAP S/4HANA-based LMS</b><i>/</i><b>D2L</b><i>/</i><b>Articulate 360</b></p>
   </div>
-  <figure class="hphoto hl"><img src="img/hero-ai-builder.jpg" width="1200" height="676" decoding="async" fetchpriority="high" alt="Rahul working on an AI-enabled learning solution"><figcaption>Illustration (AI-generated)</figcaption></figure>
+  <figure class="hphoto hl real"><img src="img/rahul-mishra.jpg" width="640" height="640" decoding="async" fetchpriority="high" alt="Rahul Mishra"></figure>
   </div>
 </header>
 
@@ -1432,7 +1435,7 @@ html[data-theme=light] .vid{background:rgba(255,255,255,.85);border-color:rgba(1
   </div>
 </div>
 
-<script src="site-config.js?v=2"></script>
+<script src="site-config.js?v=3"></script>
 <script>
 document.documentElement.classList.add('js');
 document.getElementById('yr').textContent = new Date().getFullYear();
@@ -2496,7 +2499,7 @@ var PLANS = {
     Array.prototype.forEach.call(document.querySelectorAll('[data-price]'), function (el) { var v = pr[el.getAttribute('data-price')]; if (v) { el.textContent = v; el.hidden = false; } });
     if (ok(S.photo)) {
       var img = document.querySelector('.hphoto img'), cap = document.querySelector('.hphoto figcaption');
-      if (img) { img.src = S.photo; img.alt = 'Rahul Mishra'; img.removeAttribute('width'); img.removeAttribute('height'); }
+      if (img) { img.src = S.photo; img.alt = 'Rahul Mishra'; img.parentNode.classList.add('real'); }
       if (cap) cap.remove();
     }
     var box = document.querySelector('.quotes');
